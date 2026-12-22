@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.vercel/
+.venv/
+*.blend1
+*.log
+.DS_Store
+__pycache__/
+docs/source/.*.html

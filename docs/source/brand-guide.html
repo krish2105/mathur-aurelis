@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Mathur brand guide</title>
+<style>
+/*FONTS*/
+@page { margin: 0 }
+* { margin: 0; box-sizing: border-box }
+body { font: 17px/1.55 Hanken; color: #1b1a19; background: #e8e9e7 }
+section { width: 1280px; height: 720px; position: relative; overflow: hidden; break-after: page; padding: 64px 72px }
+h1, h2 { font-family: Marcellus; font-weight: 400; line-height: 1.12; text-wrap: balance }
+h2 { font-size: 42px; max-width: 14em } h3 { font: 600 17px/1.4 Hanken }
+p { max-width: 34em } .soft { color: #5b5854 }
+.dark { background: #14110f; color: #f3eee6 } .dark .soft { color: #b9aea1 }
+.full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+.cover .word { position: absolute; left: 72px; top: 60px } .cover p { position: absolute; left: 72px; bottom: 56px; font-size: 19px }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; height: 100% }
+.mid { display: grid; place-items: center }
+.swatches { position: absolute; inset: 210px 0 0; display: grid; grid-template-columns: 2.2fr 2.2fr 1.2fr 1.2fr .7fr }
+.swatches div { padding: 26px 24px; display: flex; flex-direction: column; justify-content: flex-end }
+.shots { position: absolute; inset: 0; display: grid; grid-template: 1fr 1fr / 1.25fr 1fr 1fr; gap: 3px; background: #14110f } .shots figure { position: relative; overflow: hidden }
+.shots img { width: 100%; height: 100%; object-fit: cover; display: block } .shots figcaption { position: absolute; left: 20px; bottom: 14px; color: #f3eee6; font-weight: 600; font-size: 15px; text-shadow: 0 1px 8px #000 }
+.shots .say { background: #14110f; color: #f3eee6; padding: 40px 34px }
+.rules { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 72px; margin-top: 44px } .rules li { padding: 12px 0; border-bottom: 1px solid #cfd0cd } ul { list-style: none; padding: 0 }
+</style></head><body>
+
+<section class="cover dark"><img class="full" src="../../blender/renders/final/front34.png" alt="">{{word 26}}<p>Brand guide</p></section>
+
+<section><div class="two"><div><h2>Two peaks and a rising sun</h2>
+<p style="margin-top:30px">The emblem is an M whose arms are cut square, like the pillars of a gate. Between them sits a diamond: the sun coming up behind two peaks. Aurelis comes from the Latin for golden.</p>
+<p class="soft" style="margin-top:18px">The same twin peak shapes the top of the grille, each grille bar, the M of the wordmark and the crease in the bonnet. It is the only motif. Nothing else on the car is decorated.</p></div>
+<div class="mid">{{emblem 400 #c9a877}}</div></div></section>
+
+<section class="dark"><h2>Wordmark and emblem</h2>
+<div class="two" style="height:auto;margin-top:64px"><div>{{word 58}}<h3 style="margin-top:56px">Wordmark</h3><p class="soft">Drawn by hand on a cap height of 32 units. Keep clear space of one cap height on every side. Never set it smaller than 12 pixels or 3 millimetres high.</p></div>
+<div>{{emblem 150}}<h3 style="margin-top:32px">Emblem</h3><p class="soft">Used alone on the bonnet, wheel centres, steering wheel, head restraints and screens. Keep clear space of a quarter of its width. Below 20 pixels wide, use one colour.</p></div></div></section>
+
+<section style="background:#f4f4f2"><h2>Colour</h2><p class="soft" style="margin-top:14px;max-width:46em">Black and pearl do the work. Metal tones appear where the car has metal. Gold is a point of light, about one part in fifty.</p>
+<div class="swatches"><div style="background:#101114;color:#f3eee6"><h3>Black</h3>#101114</div><div style="background:#e8e9e7"><h3>Pearl white</h3>#E8E9E7</div><div style="background:#bfc2c5"><h3>Brushed silver</h3>#BFC2C5</div><div style="background:#c9a877"><h3>Champagne metallic</h3>#C9A877</div><div style="background:#d9b37c"><h3>Warm gold</h3>#D9B37C</div></div></section>
+
+<section><div class="two"><div><h2 style="font-size:92px">Marcellus</h2><p style="margin-top:26px">For titles and names. One weight, sentence case, set large with plenty of air. Never bold it, never track it wide.</p>
+<p style="font:400 34px/1.3 Marcellus;margin-top:44px">A quiet room at any speed</p></div>
+<div><h2 style="font:600 92px/1.12 Hanken;letter-spacing:-.03em">Hanken</h2><p style="margin-top:26px">Hanken Grotesk is for everything you read or press: labels, figures, panels and instructions. Regular for text, semibold for headings.</p>
+<p style="font-size:34px;line-height:1.3;margin-top:44px;font-variant-numeric:tabular-nums">3,996 cc, 90-degree V8</p></div></div>
+<p class="soft" style="position:absolute;left:72px;bottom:56px">Both typefaces are free under the SIL Open Font License.</p></section>
+
+<section class="dark" style="padding:0"><div class="shots">
+<figure><img src="../../blender/renders/final/front.png" alt=""><figcaption>Grille: the peaks, repeated nine times</figcaption></figure>
+<figure><img src="../../blender/renders/final/wheel.png" alt=""><figcaption>Wheel centre</figcaption></figure>
+<figure><img src="../../blender/renders/final/headlamp.png" alt=""><figcaption>Lamps: three upright blades</figcaption></figure>
+<figure><img src="../../blender/renders/final/cabin_driver.png" alt=""><figcaption>Steering wheel</figcaption></figure>
+<figure><img src="../../blender/renders/final/cabin_rear.png" alt=""><figcaption>Head restraints, stitched in champagne</figcaption></figure>
+<div class="say"><h2 style="font-size:32px">On the car</h2><p style="margin-top:16px">MATHUR sits across the boot lid. AURELIS is smaller, to its left. The bonnet carries only the emblem.</p></div></div></section>
+
+<section style="background:#f4f4f2"><h2>How it behaves</h2><div class="rules"><div><h3>Welcome</h3><p class="soft">When you enter the cabin the screens wake from black: the sun rises between the peaks, the name appears, then the dials sweep once and settle. It takes about four seconds.</p></div>
+<div><h3>Voice</h3><p class="soft">Plain words, short sentences, true figures. Say what a part does before what it is made of. Always mark invented figures as concept figures.</p></div>
+<ul><li><b>Do</b> put the emblem on calm surfaces.</li><li><b>Do</b> let one light source shape the car in pictures.</li><li><b>Do</b> keep gold for the sun and one accent.</li></ul>
+<ul><li><b>Don't</b> outline, tilt or add glow to the emblem.</li><li><b>Don't</b> put the emblem and wordmark on one line.</li><li><b>Don't</b> use another maker's shapes or slogans.</li></ul></div></section>
+</body></html>

@@ -1,0 +1,64 @@
+{
+  "note": "Mathur Aurelis is a fictional concept car. Sizes are measured from the 3D model. Everything under \"concept\" is an invented target, not a tested or certified figure.",
+  "units": "millimetres unless stated",
+  "measured": {
+    "length": 5280,
+    "width_body": 1978,
+    "width_with_mirrors": 2251,
+    "height": 1515,
+    "wheelbase": 3200,
+    "front_overhang": 893,
+    "rear_overhang": 1187,
+    "tyre_outer_diameter": 747,
+    "doors": 4,
+    "seats": 5
+  },
+  "model": {
+    "scale": "1:1, one unit is one metre",
+    "clickable_parts": 244,
+    "objects": 245,
+    "triangles": 664269
+  },
+  "concept": {
+    "engine_block": {
+      "name": "Engine block",
+      "Displacement": "3,996 cc",
+      "Bore x stroke": "84.0 x 90.1 mm",
+      "Layout": "90-degree V8",
+      "Bore spacing": "93.5 mm"
+    },
+    "crankshaft_and_pistons": {
+      "name": "Crankshaft and pistons",
+      "Stroke": "90.1 mm",
+      "Crank type": "Cross-plane, 5 main bearings",
+      "Peak torque": "800 Nm (concept figure)"
+    },
+    "belt_starter_generator": {
+      "name": "48-volt belt starter generator",
+      "System voltage": "48 V",
+      "Added power": "Up to 17 kW",
+      "Added torque": "Up to 200 Nm"
+    },
+    "transmission": {
+      "name": "9-speed automatic transmission",
+      "Forward gears": "9",
+      "Coupling": "Torque converter with lock-up",
+      "Torque rating": "1,000 Nm (concept figure)"
+    },
+    "battery_48v": {
+      "name": "48-volt battery",
+      "Nominal voltage": "48 V",
+      "Energy": "1.0 kWh (concept figure)",
+      "Position": "Under the boot floor"
+    },
+    "fuel_tank": {
+      "name": "Fuel tank",
+      "Capacity": "82 litres",
+      "Shape": "Saddle, two linked chambers"
+    },
+    "brake_disc": {
+      "name": "Brake disc",
+      "Diameter": "404 mm"
+    }
+  }
+}

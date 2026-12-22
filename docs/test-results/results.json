@@ -1,0 +1,823 @@
+{
+ "date": "2026-12-22T21:06:55.734Z",
+ "system": "darwin 27.3.0, Apple M4 Pro",
+ "build": "index-C2OYwrRR.js",
+ "speed": {
+  "emptyPage": 30,
+  "Browser held back": {
+   "fps": 30,
+   "median": 33.3,
+   "p95": 33.4,
+   "worst": 33.5,
+   "dpr": 1.64,
+   "calls": 86,
+   "triangles": 533263,
+   "programs": 21,
+   "textures": 151,
+   "geometries": 87,
+   "level": "high",
+   "beat": 33.3,
+   "frames": 193,
+   "batches": 67,
+   "parts": 135
+  },
+  "Computer, 1440 x 810, turning the car": {
+   "fps": 244,
+   "median": 4.4,
+   "p95": 5.3,
+   "worst": 17.7,
+   "dpr": 2,
+   "calls": 86,
+   "triangles": 533263,
+   "programs": 21,
+   "textures": 151,
+   "geometries": 87,
+   "level": "high",
+   "beat": 16.7,
+   "frames": 1517,
+   "batches": 67,
+   "parts": 135
+  },
+  "Computer, 1440 x 810, turning the car taken apart": {
+   "fps": 207,
+   "median": 4.9,
+   "p95": 5.7,
+   "worst": 17.8,
+   "dpr": 2,
+   "calls": 103,
+   "triangles": 599232,
+   "programs": 21,
+   "textures": 151,
+   "geometries": 87,
+   "level": "high",
+   "beat": 16.7,
+   "frames": 2647,
+   "batches": 67,
+   "parts": 250
+  },
+  "Phone size, 390 x 844 (emulated), turning the car": {
+   "fps": 474,
+   "median": 2,
+   "p95": 2.7,
+   "worst": 17.7,
+   "dpr": 1.5,
+   "calls": 86,
+   "triangles": 533263,
+   "programs": 21,
+   "textures": 151,
+   "geometries": 87,
+   "level": "balanced",
+   "beat": 16.7,
+   "frames": 2862,
+   "batches": 67,
+   "parts": 135
+  },
+  "Phone size, 390 x 844 (emulated), turning the car taken apart": {
+   "fps": 431,
+   "median": 2.2,
+   "p95": 3.6,
+   "worst": 17.9,
+   "dpr": 1.5,
+   "calls": 104,
+   "triangles": 580877,
+   "programs": 21,
+   "textures": 151,
+   "geometries": 87,
+   "level": "balanced",
+   "beat": 16.7,
+   "frames": 4948,
+   "batches": 67,
+   "parts": 250
+  }
+ },
+ "results": [
+  {
+   "group": "two-tone",
+   "what": "Eight finishes of one colour all look different",
+   "pass": true,
+   "note": "8"
+  },
+  {
+   "group": "two-tone",
+   "what": "Roof, mirror caps and accents take their own paint",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "two-tone",
+   "what": "One panel can be painted by itself",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "two-tone",
+   "what": "Factory white restores the whole car",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "two-tone",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "Clicking the bonnet selects it",
+   "pass": true,
+   "note": "bonnet"
+  },
+  {
+   "group": "selection",
+   "what": "Clicking the door front left selects it",
+   "pass": true,
+   "note": "door_front_left"
+  },
+  {
+   "group": "selection",
+   "what": "Clicking the door rear left selects it",
+   "pass": true,
+   "note": "door_rear_left"
+  },
+  {
+   "group": "selection",
+   "what": "Clicking the headlamp left selects it",
+   "pass": true,
+   "note": "headlamp_left"
+  },
+  {
+   "group": "selection",
+   "what": "Clicking the boot lid selects it",
+   "pass": true,
+   "note": "boot_lid"
+  },
+  {
+   "group": "selection",
+   "what": "Clicking the windscreen selects it",
+   "pass": true,
+   "note": "windscreen"
+  },
+  {
+   "group": "selection",
+   "what": "Clicking the background selects nothing",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "All 250 selectable parts open an information panel and move the camera",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "Every selectable part is in the parts list",
+   "pass": true,
+   "note": "250 of 250"
+  },
+  {
+   "group": "selection",
+   "what": "Every selectable part has its own shape",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "Search finds the turbocharger",
+   "pass": true,
+   "note": "turbocharger_left"
+  },
+  {
+   "group": "selection",
+   "what": "A part hidden under the bodywork turns the body see-through",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "\"Show on its own\" leaves one part",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "Back shows the full car again",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "A part can be hidden and shown again",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "\"Show all\" brings it back",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "selection",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "The car and saved cars survive a reload",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "Factory reset restores white",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "A saved car can be compared, listing what differs",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "A saved car loads",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "Export copies the same text",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "Export downloads a file",
+   "pass": true,
+   "note": "mathur-aurelis.json"
+  },
+  {
+   "group": "saving",
+   "what": "Broken text is refused with a reason",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "An exported car comes back exactly",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "A saved car can be deleted",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "saving",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "Factory white looks white, not grey, cream or burnt out",
+   "pass": true,
+   "note": "rgb 200,197,191 clipped 0.0%"
+  },
+  {
+   "group": "paint",
+   "what": "18 factory paints are offered",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "Each of the 18 paints changes the car on screen",
+   "pass": true,
+   "note": "18"
+  },
+  {
+   "group": "paint",
+   "what": "Undo and redo step through paints",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "HEX, RGB and HSV fields agree for #284C7D",
+   "pass": true,
+   "note": "40,76,125,215,68,49"
+  },
+  {
+   "group": "paint",
+   "what": "The car shows the colour while it is being mixed",
+   "pass": true,
+   "note": "rgb 8,40,74"
+  },
+  {
+   "group": "paint",
+   "what": "A colour without a name is refused",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "The new colour is saved and applied",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "Cancel leaves the car as it was",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "A saved colour can be renamed and changed",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "Compare draws two different cars side by side, with names",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "A saved colour can be removed",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "interior",
+   "what": "Seat leather: 8 choices, each changes the car",
+   "pass": true,
+   "note": "8 of 8"
+  },
+  {
+   "group": "interior",
+   "what": "Contrast leather: 8 choices, each changes the car",
+   "pass": true,
+   "note": "8 of 8"
+  },
+  {
+   "group": "interior",
+   "what": "Dashboard: 8 choices, each changes the car",
+   "pass": true,
+   "note": "8 of 8"
+  },
+  {
+   "group": "interior",
+   "what": "Door panels: 8 choices, each changes the car",
+   "pass": true,
+   "note": "8 of 8"
+  },
+  {
+   "group": "interior",
+   "what": "Steering wheel: 8 choices, each changes the car",
+   "pass": true,
+   "note": "8 of 8"
+  },
+  {
+   "group": "interior",
+   "what": "Carpet: 5 choices, each changes the car",
+   "pass": true,
+   "note": "5 of 5"
+  },
+  {
+   "group": "interior",
+   "what": "Headliner: 4 choices, each changes the car",
+   "pass": true,
+   "note": "4 of 4"
+  },
+  {
+   "group": "interior",
+   "what": "Trim: 8 choices, each changes the car",
+   "pass": true,
+   "note": "8 of 8"
+  },
+  {
+   "group": "interior",
+   "what": "Stitching: 6 choices, each changes the car",
+   "pass": true,
+   "note": "6 of 6"
+  },
+  {
+   "group": "interior",
+   "what": "Ambient light: 6 choices, each changes the car",
+   "pass": true,
+   "note": "6 of 6"
+  },
+  {
+   "group": "interior",
+   "what": "The ready-made cabins draw different cabins",
+   "pass": true,
+   "note": "5"
+  },
+  {
+   "group": "interior",
+   "what": "Four wheel designs swap the wheel shape",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "interior",
+   "what": "Each wheel has a picture",
+   "pass": true,
+   "note": "4"
+  },
+  {
+   "group": "interior",
+   "what": "Wheel finish: 5 choices, each changes the car",
+   "pass": true,
+   "note": "5 of 5"
+  },
+  {
+   "group": "interior",
+   "what": "Brake calipers: 6 choices, each changes the car",
+   "pass": true,
+   "note": "6 of 6"
+  },
+  {
+   "group": "interior",
+   "what": "Brightwork: 4 choices, each changes the car",
+   "pass": true,
+   "note": "4 of 4"
+  },
+  {
+   "group": "interior",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "studios",
+   "what": "Eight studios draw eight different pictures",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "studios",
+   "what": "White paint keeps its shading in every studio",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "studios",
+   "what": "No loading errors",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "studios",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "quality",
+   "what": "Performance draws under half the triangles of High",
+   "pass": true,
+   "note": "533263 / 533263 / 119076"
+  },
+  {
+   "group": "quality",
+   "what": "Changing quality again and again does not use more and more memory",
+   "pass": true,
+   "note": "97/152 97/152 97/152"
+  },
+  {
+   "group": "quality",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "care",
+   "what": "With reduced motion the camera cuts instead of flying",
+   "pass": true,
+   "note": "0.00"
+  },
+  {
+   "group": "care",
+   "what": "Every control has a name for screen readers",
+   "pass": true,
+   "note": "0"
+  },
+  {
+   "group": "care",
+   "what": "The configurator can be reached with the Tab key",
+   "pass": true,
+   "note": "after 9 presses"
+  },
+  {
+   "group": "care",
+   "what": "A failed download is explained and the rest keeps working",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "care",
+   "what": "\"Try again\" loads the missing part",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "care",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "Story fits the screen",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "Configurator fits the screen",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "Buttons are at least 40 px high for a finger",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "A tap changes the paint",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "The panel folds away to show the car",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "A tap on the car selects the part",
+   "pass": true,
+   "note": "door_front_left"
+  },
+  {
+   "group": "phone",
+   "what": "Turned sideways, the page still fits",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "A tablet fits",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "14 hinged and sliding parts open, and close exactly where they started",
+   "pass": true,
+   "note": "bonnet, boot_lid, door_front_left, door_front_right, door_rear_left, door_rear_right, mirror_left, mirror_right, sunroof, front_armrest, rear_armrest, sunroof_shade, sun_visor_left, sun_visor_right"
+  },
+  {
+   "group": "movement",
+   "what": "The Open menu opens four doors and the boot",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "Steering turns the front wheels only",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "The wheels spin",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "Headlights and brake lights switch on and off",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "The left indicator blinks and the right one stays off",
+   "pass": true,
+   "note": "{\"l\":[0,0.999987197531118],\"r\":0}"
+  },
+  {
+   "group": "movement",
+   "what": "Whole car: 250 parts stand apart inside the picture, with 14 labels",
+   "pass": true,
+   "note": "0 outside"
+  },
+  {
+   "group": "movement",
+   "what": "Exterior: 63 parts stand apart inside the picture, with 14 labels",
+   "pass": true,
+   "note": "0 outside"
+  },
+  {
+   "group": "movement",
+   "what": "Cabin: 55 parts stand apart inside the picture, with 14 labels",
+   "pass": true,
+   "note": "0 outside"
+  },
+  {
+   "group": "movement",
+   "what": "Engine: 27 parts stand apart inside the picture, with 13 labels",
+   "pass": true,
+   "note": "0 outside"
+  },
+  {
+   "group": "movement",
+   "what": "Chassis: 96 parts stand apart inside the picture, with 14 labels",
+   "pass": true,
+   "note": "0 outside"
+  },
+  {
+   "group": "movement",
+   "what": "Reset puts the car together",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "The building animation runs and finishes",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "Dragging turns the car and the mouse wheel zooms",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "movement",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "no-3d",
+   "what": "Computer: the page says that 3D is off, on top of everything else",
+   "pass": true,
+   "note": "{\"gl\":false,\"says\":true,\"again\":true,\"picture\":true,\"wide\":false}"
+  },
+  {
+   "group": "no-3d",
+   "what": "Computer: a picture of the car stands in for it",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "no-3d",
+   "what": "Small pane: the page says that 3D is off, on top of everything else",
+   "pass": true,
+   "note": "{\"gl\":false,\"says\":true,\"again\":true,\"picture\":true,\"wide\":false}"
+  },
+  {
+   "group": "no-3d",
+   "what": "Small pane: a picture of the car stands in for it",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "no-3d",
+   "what": "Phone size: the page says that 3D is off, on top of everything else",
+   "pass": true,
+   "note": "{\"gl\":false,\"says\":true,\"again\":true,\"picture\":true,\"wide\":false}"
+  },
+  {
+   "group": "no-3d",
+   "what": "Phone size: a picture of the car stands in for it",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "speed",
+   "what": "Detail stays high when a battery saver limits the browser",
+   "pass": true,
+   "note": "empty page 30, car 30 frames a second, high, 1.64 pixels per point"
+  },
+  {
+   "group": "speed",
+   "what": "Computer, 1440 x 810: turning the car is smooth",
+   "pass": true,
+   "note": "244 frames a second, 95% within 5.3 ms, 533,263 triangles, 86 draw calls, high, with the browser's 30-a-second battery limit lifted"
+  },
+  {
+   "group": "speed",
+   "what": "Computer, 1440 x 810: turning the car taken apart is smooth",
+   "pass": true,
+   "note": "207 frames a second, 95% within 5.7 ms, 599,232 triangles, 103 draw calls, high, with the browser's 30-a-second battery limit lifted"
+  },
+  {
+   "group": "speed",
+   "what": "Computer, 1440 x 810: the car is on screen quickly from this computer",
+   "pass": true,
+   "note": "263 ms"
+  },
+  {
+   "group": "speed",
+   "what": "Phone size, 390 x 844 (emulated): turning the car is smooth",
+   "pass": true,
+   "note": "474 frames a second, 95% within 2.7 ms, 533,263 triangles, 86 draw calls, balanced, with the browser's 30-a-second battery limit lifted"
+  },
+  {
+   "group": "speed",
+   "what": "Phone size, 390 x 844 (emulated): turning the car taken apart is smooth",
+   "pass": true,
+   "note": "431 frames a second, 95% within 3.6 ms, 580,877 triangles, 104 draw calls, balanced, with the browser's 30-a-second battery limit lifted"
+  },
+  {
+   "group": "speed",
+   "what": "Phone size, 390 x 844 (emulated): the car is on screen quickly from this computer",
+   "pass": true,
+   "note": "236 ms"
+  },
+  {
+   "group": "story",
+   "what": "Opens on the story with the car in Arctic Pearl White",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "story",
+   "what": "Cabin section opens the doors and moves the camera inside",
+   "pass": true,
+   "note": "door 0.93"
+  },
+  {
+   "group": "story",
+   "what": "Engineering section opens the bonnet",
+   "pass": true,
+   "note": "0.92"
+  },
+  {
+   "group": "story",
+   "what": "Exploded section takes the car apart",
+   "pass": true,
+   "note": "0.92"
+  },
+  {
+   "group": "story",
+   "what": "Ten sections each draw a different picture",
+   "pass": true,
+   "note": "10"
+  },
+  {
+   "group": "story",
+   "what": "The car can be turned by hand during the story",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "story",
+   "what": "\"Explore freely\" leaves the story",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "story",
+   "what": "The way back returns to the same section",
+   "pass": true,
+   "note": "5"
+  },
+  {
+   "group": "story",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "passed": 121,
+ "failed": 0
+}
