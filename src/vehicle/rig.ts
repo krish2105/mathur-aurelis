@@ -82,9 +82,10 @@ export class Rig {
     this.root.add(this.marks)
   }
 
-  /** All parts of one file that share a material become a single draw call. */
-  add(file: PartFile, prims: Prim[]) {
+  /** All parts of one file that share a material become a single draw call. They stay hidden until `ready` is called on them. */
+  add(file: PartFile, prims: Prim[]): BatchedMesh[] {
     this.remove(file)
+    const fresh: BatchedMesh[] = []
     const inner = file !== 'exterior'
     const by = new Map<string, Prim[]>()
     for (const p of prims) { // left and right indicators flash on their own
@@ -107,10 +108,12 @@ export class Rig {
       mesh.castShadow = !glass && !name.startsWith('light_'); mesh.receiveShadow = !glass
       mesh.renderOrder = glass ? 2 : 0
       mesh.layers.enable(file === 'exterior' || file === 'wheels' ? 1 : 2) // layer 1 is what the floor reflects
-      this.batches.push(batch); this.root.add(mesh)
+      mesh.visible = false; fresh.push(mesh); this.batches.push(batch); this.root.add(mesh)
     }
     this.lastKey = ''
+    return fresh
   }
+  ready(fresh: BatchedMesh[]) { for (const m of fresh) m.visible = true; this.shadowsDirty = true }
 
   remove(file: PartFile) {
     const gone = this.batches.filter((b) => b.file === file)

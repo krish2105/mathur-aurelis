@@ -1,4 +1,4 @@
-import { BufferAttribute, BufferGeometry, Matrix4, Mesh, Vector3, type InterleavedBufferAttribute, type Object3D } from 'three'
+import { BufferAttribute, BufferGeometry, Matrix4, Mesh, type Vector3, type InterleavedBufferAttribute, type Object3D } from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import sizes from '../data/models.json'
@@ -12,20 +12,29 @@ export type PrimBox = { min: Vector3; max: Vector3 }
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
 type Attr = BufferAttribute | InterleavedBufferAttribute
 
-/** Copy a compressed mesh into plain arrays in car space. `flip` mirrors it and turns the faces round. */
-function bake(mesh: Mesh, matrix: Matrix4): BufferGeometry {
-  const g = mesh.geometry, pos = g.getAttribute('position') as Attr, nor = g.getAttribute('normal') as Attr
-  const uv = g.getAttribute('uv') as Attr | undefined, col = g.getAttribute('color') as Attr | undefined
-  const n = pos.count, P = new Float32Array(n * 3), N = new Float32Array(n * 3), T = new Float32Array(n * 2), C = new Uint8Array(n * 4).fill(255)
-  const v = new Vector3()
-  for (let i = 0; i < n; i++) {
-    v.fromBufferAttribute(pos, i).applyMatrix4(matrix).toArray(P, i * 3)
-    v.fromBufferAttribute(nor, i).transformDirection(matrix).toArray(N, i * 3)
-    if (uv) { T[i * 2] = uv.getX(i); T[i * 2 + 1] = uv.getY(i) }
-    if (col) C[i * 4] = C[i * 4 + 1] = C[i * 4 + 2] = Math.round(col.getX(i) * 255)
+/** Where an attribute keeps its numbers, and what turns them into real values. Compressed models store whole numbers. */
+function raw(a: Attr) {
+  const inter = (a as InterleavedBufferAttribute).isInterleavedBufferAttribute, d = (inter ? (a as InterleavedBufferAttribute).data.array : (a as BufferAttribute).array) as unknown as Float32Array & { BYTES_PER_ELEMENT: number }
+  const signed = d instanceof (Int8Array as never) || d instanceof (Int16Array as never), bits = d.BYTES_PER_ELEMENT * 8
+  return { d, step: inter ? (a as InterleavedBufferAttribute).data.stride : a.itemSize, at: inter ? (a as InterleavedBufferAttribute).offset : 0, k: !a.normalized || (d as unknown) instanceof Float32Array ? 1 : 1 / (2 ** (signed ? bits - 1 : bits) - 1) }
+}
+
+/** Copy a compressed mesh into plain arrays in car space. `flip` mirrors it and turns the faces round. Works on the arrays directly: this runs for every vertex of the car while the page is opening. */
+export function bake(mesh: Mesh, matrix: Matrix4): BufferGeometry {
+  const g = mesh.geometry, uv = g.getAttribute('uv') as Attr | undefined, col = g.getAttribute('color') as Attr | undefined
+  const p = raw(g.getAttribute('position') as Attr), q = raw(g.getAttribute('normal') as Attr), n = g.getAttribute('position').count
+  const P = new Float32Array(n * 3), N = new Float32Array(n * 3), T = new Float32Array(n * 2), C = new Uint8Array(n * 4).fill(255), m = matrix.elements
+  for (let i = 0, a = p.at, b = q.at, o = 0; i < n; i++, a += p.step, b += q.step, o += 3) {
+    let x = Math.max(p.d[a] * p.k, p.k < 1 ? -1 : -Infinity), y = Math.max(p.d[a + 1] * p.k, p.k < 1 ? -1 : -Infinity), z = Math.max(p.d[a + 2] * p.k, p.k < 1 ? -1 : -Infinity)
+    P[o] = m[0] * x + m[4] * y + m[8] * z + m[12]; P[o + 1] = m[1] * x + m[5] * y + m[9] * z + m[13]; P[o + 2] = m[2] * x + m[6] * y + m[10] * z + m[14]
+    x = q.d[b]; y = q.d[b + 1]; z = q.d[b + 2]
+    const u = m[0] * x + m[4] * y + m[8] * z, v = m[1] * x + m[5] * y + m[9] * z, w = m[2] * x + m[6] * y + m[10] * z, l = 1 / (Math.sqrt(u * u + v * v + w * w) || 1)
+    N[o] = u * l; N[o + 1] = v * l; N[o + 2] = w * l
   }
-  const src = g.index!, I = new Uint32Array(src.count), flip = matrix.determinant() < 0
-  for (let i = 0; i < I.length; i += 3) { I[i] = src.getX(i); I[i + 1] = src.getX(i + (flip ? 2 : 1)); I[i + 2] = src.getX(i + (flip ? 1 : 2)) }
+  if (uv) { const r = raw(uv); for (let i = 0, a = r.at; i < n; i++, a += r.step) { T[i * 2] = r.d[a] * r.k; T[i * 2 + 1] = r.d[a + 1] * r.k } }
+  if (col) { const r = raw(col); for (let i = 0, a = r.at; i < n; i++, a += r.step) C[i * 4] = C[i * 4 + 1] = C[i * 4 + 2] = Math.round(r.d[a] * r.k * 255) }
+  const src = g.index!.array, I = new Uint32Array(src), flip = matrix.determinant() < 0
+  if (flip) for (let i = 0; i < I.length; i += 3) { I[i + 1] = src[i + 2]; I[i + 2] = src[i + 1] }
   const out = new BufferGeometry()
   out.setAttribute('position', new BufferAttribute(P, 3)).setAttribute('normal', new BufferAttribute(N, 3))
   out.setAttribute('uv', new BufferAttribute(T, 2)).setAttribute('color', new BufferAttribute(C, 4, true))

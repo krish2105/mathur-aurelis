@@ -1,0 +1,5 @@
+[
+ { "value": 60, "text": "frames a second", "note": "in ten test scenes, on an M4 Pro Mac" },
+ { "value": 250, "text": "parts to explore", "note": "tap any one to learn about it" },
+ { "value": 1.6, "digits": 1, "unit": "s", "text": "to see the car", "note": "first visit, on a 10 megabit line" }
+]

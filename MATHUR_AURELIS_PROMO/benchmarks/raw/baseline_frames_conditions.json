@@ -1,0 +1,24 @@
+{
+ "label": "baseline",
+ "part": "frames",
+ "other_load": 12.3,
+ "date": "2026-12-22T22:19:03.095Z",
+ "chrome": "159.0.8154.113",
+ "power": "mains",
+ "battery": 28,
+ "chip": "Apple M4 Pro",
+ "memory_gb": 24,
+ "os": "macOS 27.3",
+ "viewport": "1440 x 900, 2 pixels per point",
+ "build": "index-C2OYwrRR.js",
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+ "memory": {
+  "geometry_mb": 19.807584,
+  "textures_mb": 37.74165333333334,
+  "picture_mb": 186.624,
+  "shadow_mb": 16.777216,
+  "js_heap_mb": 81.442289
+ },
+ "seconds": 555,
+ "order": "old and new by turns"
+}

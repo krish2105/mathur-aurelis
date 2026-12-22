@@ -1,0 +1,32 @@
+MATHUR AURELIS: THE ART OF REDEFINING LUXURY
+Credits and disclosure
+
+Concept & digital experience: Krishna Mathur
+Brand: Mathur Automotive (fictional)
+
+WHAT IS REAL
+The 3D car, the configurator and the measured speeds are real work. The app scenes show the actual app, filmed frame by frame with real taps. The cinematic scenes are renders of the same car in Blender.
+
+WHAT IS NOT
+Mathur Automotive and Mathur Aurelis are fictional. No such car is made or sold. Power, weight and other engineering figures are invented. The project is not connected with, approved by or modelled on any car maker.
+
+BEFORE YOU POST ON INSTAGRAM
+1. Switch on Instagram's AI label (Meta calls it "AI content"). The narration is a realistic computer voice. Meta's help page, read on 23 December 2026, says it may require the label for realistic-sounding audio made with AI, and that there may be penalties for leaving it off when it is required.
+   https://www.meta.com/help/artificial-intelligence/1783222608822690/
+2. If you call the car real, for sale or in production, that would be untrue. The caption avoids it on purpose.
+
+VOICE
+Kokoro-82M, an open voice model under the Apache 2.0 licence, run on the maker's own computer. It is not a copy of any person's voice made for this film.
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+
+MUSIC AND SOUND
+Composed and generated for this film with the program film/score.py. No samples and no recordings are used, so there is nothing to license.
+
+TYPE
+Marcellus and Hanken Grotesk, both under the SIL Open Font License.
+
+CAR SURFACES
+Wood, leather and carpet textures and studio lighting from Poly Haven (CC0). The full list is in docs/credits.md.
+
+TOOLS
+Blender, Three.js, React, Chrome, FFmpeg, Matplotlib.

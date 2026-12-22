@@ -1,0 +1,16 @@
+{
+ "label": "final",
+ "part": "clicks",
+ "other_load": 14.4,
+ "date": "2026-12-22T22:10:17.948Z",
+ "chrome": "159.0.8154.113",
+ "power": "mains",
+ "battery": 26,
+ "chip": "Apple M4 Pro",
+ "memory_gb": 24,
+ "os": "macOS 27.3",
+ "viewport": "1440 x 900, 2 pixels per point",
+ "build": "index-Ci0M7DIj.js",
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+ "seconds": 437
+}

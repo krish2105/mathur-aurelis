@@ -1,0 +1,133 @@
+action,trial,response_ms,settled_ms
+Click the headlight,1,32.5,2604.3
+Click a wheel,1,20.9,2605.0
+Open an information panel,1,22.1,2605.5
+Camera starts moving to a part,1,22.6,2606.3
+Enter the exploded view,1,21.8,2569.5
+Return to the whole car,1,37.8,2403.4
+Apply a paint colour,1,22.0,1220.8
+Change the paint finish,1,38.1,937.7
+Change the seat leather,1,21.4,2605.3
+Open the bonnet,1,-1.0,-1.0
+Type a colour code,1,25.8,
+Click the headlight,2,21.8,2603.7
+Click a wheel,2,22.2,2604.3
+Open an information panel,2,22.2,2605.8
+Camera starts moving to a part,2,22.9,2605.4
+Enter the exploded view,2,21.4,2569.0
+Return to the whole car,2,37.7,2404.2
+Apply a paint colour,2,21.8,836.5
+Change the paint finish,2,37.0,803.8
+Change the seat leather,2,20.8,2604.8
+Open the bonnet,2,-1.0,-1.0
+Type a colour code,2,20.5,
+Click the headlight,3,22.3,2604.7
+Click a wheel,3,22.9,2605.9
+Open an information panel,3,22.1,2605.2
+Camera starts moving to a part,3,22.5,2605.7
+Enter the exploded view,3,22.3,2569.8
+Return to the whole car,3,37.0,2403.9
+Apply a paint colour,3,21.8,1186.9
+Change the paint finish,3,37.3,953.6
+Change the seat leather,3,21.5,2604.9
+Open the bonnet,3,-1.0,-1.0
+Type a colour code,3,31.3,
+Click the headlight,4,22.6,2604.6
+Click a wheel,4,22.1,2605.3
+Open an information panel,4,22.5,2605.1
+Camera starts moving to a part,4,22.3,2605.5
+Enter the exploded view,4,21.7,2569.6
+Return to the whole car,4,38.3,2404.8
+Apply a paint colour,4,22.1,1154.1
+Change the paint finish,4,37.6,1054.0
+Change the seat leather,4,21.9,2605.2
+Open the bonnet,4,-1.0,-1.0
+Type a colour code,4,20.2,
+Click the headlight,5,22.2,2605.7
+Click a wheel,5,22.3,2605.3
+Open an information panel,5,22.2,2605.3
+Camera starts moving to a part,5,22.7,2605.7
+Enter the exploded view,5,23.6,2571.0
+Return to the whole car,5,38.1,2404.4
+Apply a paint colour,5,22.8,1170.7
+Change the paint finish,5,37.0,953.7
+Change the seat leather,5,20.6,2604.5
+Open the bonnet,5,-1.0,-1.0
+Type a colour code,5,29.8,
+Click the headlight,6,22.0,2605.0
+Click a wheel,6,21.2,2604.8
+Open an information panel,6,21.9,2604.8
+Camera starts moving to a part,6,22.7,2606.0
+Enter the exploded view,6,21.8,2569.3
+Return to the whole car,6,37.2,2403.4
+Apply a paint colour,6,21.2,1154.2
+Change the paint finish,6,39.3,938.8
+Change the seat leather,6,22.3,2605.0
+Open the bonnet,6,-1.0,-1.0
+Type a colour code,6,30.5,
+Click the headlight,7,22.1,2605.4
+Click a wheel,7,21.7,2604.8
+Open an information panel,7,21.5,2604.4
+Camera starts moving to a part,7,22.3,2605.2
+Enter the exploded view,7,21.8,2569.6
+Return to the whole car,7,37.7,2404.2
+Apply a paint colour,7,22.0,854.0
+Change the paint finish,7,37.3,803.1
+Change the seat leather,7,19.9,2603.2
+Open the bonnet,7,-1.0,-1.0
+Type a colour code,7,36.2,
+Click the headlight,8,21.8,2605.0
+Click a wheel,8,22.0,2604.9
+Open an information panel,8,22.1,2605.4
+Camera starts moving to a part,8,22.3,2606.2
+Enter the exploded view,8,22.3,2569.9
+Return to the whole car,8,37.3,2404.1
+Apply a paint colour,8,21.6,1020.1
+Change the paint finish,8,38.5,954.9
+Change the seat leather,8,21.8,2605.3
+Open the bonnet,8,-1.0,-1.0
+Type a colour code,8,36.2,
+Click the headlight,9,22.4,2605.3
+Click a wheel,9,22.8,2605.8
+Open an information panel,9,23.0,2606.1
+Camera starts moving to a part,9,22.1,2605.4
+Enter the exploded view,9,22.1,2570.0
+Return to the whole car,9,38.8,2404.8
+Apply a paint colour,9,21.7,970.9
+Change the paint finish,9,35.3,1051.1
+Change the seat leather,9,20.7,2605.4
+Open the bonnet,9,-1.0,-1.0
+Type a colour code,9,35.3,
+Click the headlight,10,22.2,2604.5
+Click a wheel,10,22.7,2606.1
+Open an information panel,10,22.7,2605.9
+Camera starts moving to a part,10,22.0,2605.1
+Enter the exploded view,10,22.1,2569.9
+Return to the whole car,10,36.4,2402.1
+Apply a paint colour,10,21.7,1103.0
+Change the paint finish,10,49.2,915.8
+Change the seat leather,10,21.0,2605.1
+Open the bonnet,10,-1.0,-1.0
+Type a colour code,10,31.1,
+Click the headlight,11,24.0,2607.0
+Click a wheel,11,22.7,2605.2
+Open an information panel,11,22.8,2605.5
+Camera starts moving to a part,11,21.7,2605.2
+Enter the exploded view,11,21.3,2569.1
+Return to the whole car,11,36.7,2404.0
+Apply a paint colour,11,20.1,1035.1
+Change the paint finish,11,37.5,937.3
+Change the seat leather,11,21.3,2604.6
+Open the bonnet,11,-1.0,-1.0
+Type a colour code,11,30.3,
+Click the headlight,12,23.6,2606.7
+Click a wheel,12,22.5,2605.5
+Open an information panel,12,22.4,2604.6
+Camera starts moving to a part,12,21.9,2605.2
+Enter the exploded view,12,21.0,2569.2
+Return to the whole car,12,37.6,2404.0
+Apply a paint colour,12,20.9,1052.9
+Change the paint finish,12,37.2,970.4
+Change the seat leather,12,21.6,2604.8
+Open the bonnet,12,-1.0,-1.0
+Type a colour code,12,31.8,

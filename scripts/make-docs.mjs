@@ -89,7 +89,7 @@ if (on('report') && existsSync('docs/test-results/results.json')) {
   const r = json('docs/test-results/results.json'), by = {}
   for (const t of r.results) (by[t.group] ??= []).push(t)
   const ok = r.results.filter((t) => t.pass).length, cell = (s) => String(s ?? '').replace(/\|/g, '/').replace(/\n/g, ' ')
-  const lines = ['# Test report', '', `Run on ${r.date.slice(0, 10)} (${r.system}) in Chrome, against the production build.`, '',
+  const lines = ['# Test report', '', `Run on ${new Date(r.date).toLocaleDateString('sv')} (${r.system}) in Chrome, against the production build.`, '',
     `**${ok} of ${r.results.length} browser checks passed.** Phone checks use Chrome's phone emulation on this computer. They were not run on a real phone.`, '',
     'Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run test:browser`. Screenshots are in [test-results](test-results/).', '']
   for (const [g, list] of Object.entries(by)) lines.push(`## ${g[0].toUpperCase() + g.slice(1)}`, '', '| Check | Result | Measured |', '|---|---|---|', ...list.map((t) => `| ${cell(t.what)} | ${t.pass ? 'Pass' : '**Fail**'} | ${cell(t.note)} |`), '')

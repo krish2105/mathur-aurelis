@@ -1,0 +1,1774 @@
+{
+ "about": "Medians and percentiles over all trials. interval = time between animation callbacks in Chrome (not a reading from the display). complete = time to draw one frame and wait for the graphics chip, including about 2.4 ms that the waiting itself costs.",
+ "conditions": {
+  "baseline": {
+   "frames": {
+    "label": "baseline",
+    "part": "frames",
+    "other_load": 12.3,
+    "date": "2026-12-22T22:19:03.095Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 28,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-C2OYwrRR.js",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "memory": {
+     "geometry_mb": 19.807584,
+     "textures_mb": 37.74165333333334,
+     "picture_mb": 186.624,
+     "shadow_mb": 16.777216,
+     "js_heap_mb": 81.442289
+    },
+    "seconds": 555,
+    "order": "old and new by turns"
+   },
+   "levels": {
+    "label": "baseline",
+    "part": "levels",
+    "other_load": 15.7,
+    "date": "2026-12-22T21:51:32.539Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 19,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-C2OYwrRR.js",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "memory": {
+     "geometry_mb": 19.807584,
+     "textures_mb": 37.74165333333334,
+     "picture_mb": 186.624,
+     "shadow_mb": 16.777216,
+     "js_heap_mb": 76.61699
+    },
+    "seconds": 198
+   },
+   "load": {
+    "label": "baseline",
+    "part": "load",
+    "other_load": 13.6,
+    "date": "2026-12-22T22:18:35.011Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 28,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-C2OYwrRR.js",
+    "seconds": 20,
+    "order": "old and new by turns"
+   },
+   "clicks": {
+    "label": "baseline",
+    "part": "clicks",
+    "other_load": 8.8,
+    "date": "2026-12-22T21:43:47.440Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 17,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-C2OYwrRR.js",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "seconds": 464
+   }
+  },
+  "final": {
+   "frames": {
+    "label": "final",
+    "part": "frames",
+    "other_load": 12.3,
+    "date": "2026-12-22T22:19:03.095Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 28,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-Ci0M7DIj.js",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "memory": {
+     "geometry_mb": 19.807584,
+     "textures_mb": 37.74165333333334,
+     "picture_mb": 186.624,
+     "shadow_mb": 16.777216,
+     "js_heap_mb": 81.442289
+    },
+    "seconds": 555,
+    "order": "old and new by turns"
+   },
+   "levels": {
+    "label": "final",
+    "part": "levels",
+    "other_load": 13.2,
+    "date": "2026-12-22T22:06:58.833Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 26,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-Ci0M7DIj.js",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "memory": {
+     "geometry_mb": 19.807584,
+     "textures_mb": 37.74165333333334,
+     "picture_mb": 186.624,
+     "shadow_mb": 16.777216,
+     "js_heap_mb": 66.05688
+    },
+    "seconds": 198
+   },
+   "load": {
+    "label": "final",
+    "part": "load",
+    "other_load": 13.6,
+    "date": "2026-12-22T22:18:35.011Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 28,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-Ci0M7DIj.js",
+    "seconds": 20,
+    "order": "old and new by turns"
+   },
+   "clicks": {
+    "label": "final",
+    "part": "clicks",
+    "other_load": 14.4,
+    "date": "2026-12-22T22:10:17.948Z",
+    "chrome": "159.0.8154.113",
+    "power": "mains",
+    "battery": 26,
+    "chip": "Apple M4 Pro",
+    "memory_gb": 24,
+    "os": "macOS 27.3",
+    "viewport": "1440 x 900, 2 pixels per point",
+    "build": "index-Ci0M7DIj.js",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "seconds": 437
+   }
+  }
+ },
+ "scenes": {
+  "baseline": {
+   "high | Full car": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.79,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.0,
+    "complete_median_ms": 6.0,
+    "complete_p95_ms": 7.01,
+    "complete_p99_ms": 7.7
+   },
+   "high | Front close-up": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 6.9,
+    "complete_p95_ms": 7.9,
+    "complete_p99_ms": 8.2
+   },
+   "high | Side": {
+    "frames": 722,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.4,
+    "complete_p95_ms": 7.31,
+    "complete_p99_ms": 8.24
+   },
+   "high | Rear": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.8,
+    "complete_p95_ms": 7.6,
+    "complete_p99_ms": 8.54
+   },
+   "high | Interior": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.6,
+    "complete_median_ms": 5.5,
+    "complete_p95_ms": 6.4,
+    "complete_p99_ms": 7.08
+   },
+   "high | Paint configurator": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 6.0,
+    "complete_p95_ms": 8.61,
+    "complete_p99_ms": 8.98
+   },
+   "high | Part selection": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.0,
+    "complete_median_ms": 6.7,
+    "complete_p95_ms": 8.6,
+    "complete_p99_ms": 8.88
+   },
+   "high | Exploded view": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.5,
+    "complete_median_ms": 6.8,
+    "complete_p95_ms": 8.5,
+    "complete_p99_ms": 9.28
+   },
+   "high | Scroll story": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.4,
+    "complete_median_ms": 8.5,
+    "complete_p95_ms": 10.61,
+    "complete_p99_ms": 11.4
+   },
+   "high | Wheel close-up": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.0,
+    "complete_median_ms": 7.8,
+    "complete_p95_ms": 9.1,
+    "complete_p99_ms": 10.56
+   }
+  },
+  "final": {
+   "high | Full car": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.3,
+    "complete_p95_ms": 6.3,
+    "complete_p99_ms": 7.6
+   },
+   "high | Front close-up": {
+    "frames": 723,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 6.5,
+    "complete_p95_ms": 7.81,
+    "complete_p99_ms": 9.28
+   },
+   "high | Side": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.6,
+    "complete_p95_ms": 6.91,
+    "complete_p99_ms": 7.68
+   },
+   "high | Rear": {
+    "frames": 722,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.8,
+    "complete_p95_ms": 7.6,
+    "complete_p99_ms": 8.64
+   },
+   "high | Interior": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.6,
+    "complete_median_ms": 5.4,
+    "complete_p95_ms": 6.5,
+    "complete_p99_ms": 7.87
+   },
+   "high | Paint configurator": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.4,
+    "complete_p95_ms": 6.61,
+    "complete_p99_ms": 7.58
+   },
+   "high | Part selection": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.79,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.5,
+    "complete_p95_ms": 6.61,
+    "complete_p99_ms": 7.96
+   },
+   "high | Exploded view": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.3,
+    "complete_median_ms": 6.2,
+    "complete_p95_ms": 7.3,
+    "complete_p99_ms": 8.88
+   },
+   "high | Scroll story": {
+    "frames": 723,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.3,
+    "complete_median_ms": 7.9,
+    "complete_p95_ms": 10.4,
+    "complete_p99_ms": 11.36
+   },
+   "high | Wheel close-up": {
+    "frames": 724,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 7.4,
+    "complete_p95_ms": 9.2,
+    "complete_p99_ms": 10.54
+   }
+  }
+ },
+ "quality_levels": {
+  "baseline": {
+   "high | Full car": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.1,
+    "complete_median_ms": 6.2,
+    "complete_p95_ms": 7.0,
+    "complete_p99_ms": 7.42
+   },
+   "high | Interior": {
+    "frames": 542,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.7,
+    "complete_median_ms": 5.8,
+    "complete_p95_ms": 6.5,
+    "complete_p99_ms": 6.8
+   },
+   "high | Exploded view": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.4,
+    "complete_median_ms": 6.8,
+    "complete_p95_ms": 7.8,
+    "complete_p99_ms": 8.44
+   },
+   "balanced | Full car": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.0,
+    "complete_median_ms": 5.8,
+    "complete_p95_ms": 7.4,
+    "complete_p99_ms": 7.96
+   },
+   "balanced | Interior": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.7,
+    "complete_median_ms": 4.7,
+    "complete_p95_ms": 7.0,
+    "complete_p99_ms": 7.88
+   },
+   "balanced | Exploded view": {
+    "frames": 542,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.5,
+    "complete_median_ms": 5.7,
+    "complete_p95_ms": 7.6,
+    "complete_p99_ms": 8.06
+   },
+   "performance | Full car": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.0,
+    "complete_p95_ms": 6.2,
+    "complete_p99_ms": 6.9
+   },
+   "performance | Interior": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.5,
+    "complete_median_ms": 4.3,
+    "complete_p95_ms": 5.3,
+    "complete_p99_ms": 6.3
+   },
+   "performance | Exploded view": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.2,
+    "complete_median_ms": 5.5,
+    "complete_p95_ms": 7.1,
+    "complete_p99_ms": 7.56
+   }
+  },
+  "final": {
+   "high | Full car": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.1,
+    "complete_median_ms": 6.3,
+    "complete_p95_ms": 8.8,
+    "complete_p99_ms": 9.16
+   },
+   "high | Interior": {
+    "frames": 541,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.8,
+    "complete_median_ms": 5.9,
+    "complete_p95_ms": 7.0,
+    "complete_p99_ms": 7.36
+   },
+   "high | Exploded view": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.5,
+    "complete_median_ms": 7.8,
+    "complete_p95_ms": 9.0,
+    "complete_p99_ms": 9.6
+   },
+   "balanced | Full car": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.1,
+    "complete_median_ms": 5.6,
+    "complete_p95_ms": 8.8,
+    "complete_p99_ms": 9.96
+   },
+   "balanced | Interior": {
+    "frames": 542,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.7,
+    "complete_median_ms": 5.3,
+    "complete_p95_ms": 7.7,
+    "complete_p99_ms": 8.5
+   },
+   "balanced | Exploded view": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.5,
+    "complete_median_ms": 6.6,
+    "complete_p95_ms": 8.7,
+    "complete_p99_ms": 9.94
+   },
+   "performance | Full car": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.9,
+    "complete_median_ms": 5.1,
+    "complete_p95_ms": 6.1,
+    "complete_p99_ms": 6.96
+   },
+   "performance | Interior": {
+    "frames": 542,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.8,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 0.5,
+    "complete_median_ms": 4.2,
+    "complete_p95_ms": 5.0,
+    "complete_p99_ms": 5.8
+   },
+   "performance | Exploded view": {
+    "frames": 543,
+    "fps": 60.0,
+    "low1_fps": 59.5,
+    "interval_median_ms": 16.7,
+    "interval_p95_ms": 16.7,
+    "interval_p99_ms": 16.8,
+    "late_share": 0.0,
+    "over_33": 0,
+    "longest_ms": 16.8,
+    "cpu_median_ms": 1.3,
+    "complete_median_ms": 5.55,
+    "complete_p95_ms": 8.1,
+    "complete_p99_ms": 8.66
+   }
+  }
+ },
+ "rendering": {
+  "baseline": {
+   "high | Full car": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 21,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Front close-up": {
+    "draw_calls": 81,
+    "triangles": 513736,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 21,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Side": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 21,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Rear": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 21,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Interior": {
+    "draw_calls": 71,
+    "triangles": 292298,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 21,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Paint configurator": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 21,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Part selection": {
+    "draw_calls": 86,
+    "triangles": 485514,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 22,
+    "meshes": 80,
+    "objects": 87,
+    "materials": 68,
+    "picture": "2880x1800"
+   },
+   "high | Exploded view": {
+    "draw_calls": 104,
+    "triangles": 613601,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 22,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Scroll story": {
+    "draw_calls": 126,
+    "triangles": 818254,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 22,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Wheel close-up": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 22,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   }
+  },
+  "final": {
+   "high | Full car": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 23,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Front close-up": {
+    "draw_calls": 81,
+    "triangles": 513736,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 23,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Side": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 23,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Rear": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 23,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Interior": {
+    "draw_calls": 71,
+    "triangles": 292298,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 23,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Paint configurator": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 87,
+    "textures": 151,
+    "programs": 23,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Part selection": {
+    "draw_calls": 86,
+    "triangles": 485514,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 24,
+    "meshes": 80,
+    "objects": 87,
+    "materials": 68,
+    "picture": "2880x1800"
+   },
+   "high | Exploded view": {
+    "draw_calls": 104,
+    "triangles": 613601,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 24,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Scroll story": {
+    "draw_calls": 126,
+    "triangles": 818254,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 24,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   },
+   "high | Wheel close-up": {
+    "draw_calls": 86,
+    "triangles": 533263,
+    "geometries": 105,
+    "textures": 151,
+    "programs": 24,
+    "meshes": 77,
+    "objects": 84,
+    "materials": 67,
+    "picture": "2880x1800"
+   }
+  }
+ },
+ "rendering_by_level": {
+  "high | Full car": {
+   "draw_calls": 86,
+   "triangles": 533263,
+   "geometries": 87,
+   "textures": 151,
+   "programs": 23,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "2880x1800"
+  },
+  "high | Interior": {
+   "draw_calls": 71,
+   "triangles": 292298,
+   "geometries": 87,
+   "textures": 151,
+   "programs": 23,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "2880x1800"
+  },
+  "high | Exploded view": {
+   "draw_calls": 104,
+   "triangles": 613601,
+   "geometries": 87,
+   "textures": 151,
+   "programs": 23,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "2880x1800"
+  },
+  "balanced | Full car": {
+   "draw_calls": 86,
+   "triangles": 533263,
+   "geometries": 97,
+   "textures": 153,
+   "programs": 38,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "2160x1350"
+  },
+  "balanced | Interior": {
+   "draw_calls": 71,
+   "triangles": 292298,
+   "geometries": 97,
+   "textures": 153,
+   "programs": 38,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "2160x1350"
+  },
+  "balanced | Exploded view": {
+   "draw_calls": 104,
+   "triangles": 613601,
+   "geometries": 97,
+   "textures": 153,
+   "programs": 38,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "2160x1350"
+  },
+  "performance | Full car": {
+   "draw_calls": 57,
+   "triangles": 119076,
+   "geometries": 97,
+   "textures": 151,
+   "programs": 39,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "1440x900"
+  },
+  "performance | Interior": {
+   "draw_calls": 49,
+   "triangles": 76838,
+   "geometries": 97,
+   "textures": 151,
+   "programs": 39,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "1440x900"
+  },
+  "performance | Exploded view": {
+   "draw_calls": 75,
+   "triangles": 177949,
+   "geometries": 97,
+   "textures": 151,
+   "programs": 39,
+   "meshes": 77,
+   "objects": 84,
+   "materials": 67,
+   "picture": "1440x900"
+  }
+ },
+ "loading": {
+  "baseline": {
+   "This computer | cold": {
+    "first_paint_ms": {
+     "median": 76.0,
+     "low": 72.0,
+     "high": 88.0,
+     "trials": 6
+    },
+    "car_visible_ms": {
+     "median": 360.5,
+     "low": 349.0,
+     "high": 369.0,
+     "trials": 6
+    },
+    "interactive_ms": {
+     "median": 360.5,
+     "low": 349.0,
+     "high": 369.0,
+     "trials": 6
+    },
+    "cabin_ready_ms": {
+     "median": 398.0,
+     "low": 389.0,
+     "high": 410.0,
+     "trials": 6
+    },
+    "everything_ms": {
+     "median": 516.0,
+     "low": 509.0,
+     "high": 533.0,
+     "trials": 6
+    },
+    "models_ms": {
+     "median": 308.0,
+     "low": 296.0,
+     "high": 321.0,
+     "trials": 6
+    },
+    "textures_ms": {
+     "median": 240.5,
+     "low": 233.0,
+     "high": 257.0,
+     "trials": 6
+    },
+    "longest_task_ms": {
+     "median": 104.5,
+     "low": 79.0,
+     "high": 117.0,
+     "trials": 6
+    },
+    "blocked_ms": {
+     "median": 54.5,
+     "low": 29.0,
+     "high": 67.0,
+     "trials": 6
+    },
+    "transferred_mb": {
+     "median": 3.97,
+     "low": 3.97,
+     "high": 3.97,
+     "trials": 6
+    }
+   },
+   "This computer | warm": {
+    "first_paint_ms": {
+     "median": 40.0,
+     "low": 32.0,
+     "high": 48.0,
+     "trials": 6
+    },
+    "car_visible_ms": {
+     "median": 281.5,
+     "low": 276.0,
+     "high": 298.0,
+     "trials": 6
+    },
+    "interactive_ms": {
+     "median": 281.5,
+     "low": 276.0,
+     "high": 298.0,
+     "trials": 6
+    },
+    "cabin_ready_ms": {
+     "median": 315.0,
+     "low": 310.0,
+     "high": 336.0,
+     "trials": 6
+    },
+    "everything_ms": {
+     "median": 415.0,
+     "low": 407.0,
+     "high": 430.0,
+     "trials": 6
+    },
+    "models_ms": {
+     "median": 278.0,
+     "low": 273.0,
+     "high": 289.0,
+     "trials": 6
+    },
+    "textures_ms": {
+     "median": 223.0,
+     "low": 220.0,
+     "high": 238.0,
+     "trials": 6
+    },
+    "longest_task_ms": {
+     "median": 97.0,
+     "low": 70.0,
+     "high": 101.0,
+     "trials": 6
+    },
+    "blocked_ms": {
+     "median": 47.0,
+     "low": 20.0,
+     "high": 51.0,
+     "trials": 6
+    },
+    "transferred_mb": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 6
+    }
+   },
+   "10 megabits a second | cold": {
+    "first_paint_ms": {
+     "median": 516.0,
+     "low": 504.0,
+     "high": 568.0,
+     "trials": 5
+    },
+    "car_visible_ms": {
+     "median": 1783.0,
+     "low": 1775.0,
+     "high": 1849.0,
+     "trials": 5
+    },
+    "interactive_ms": {
+     "median": 1783.0,
+     "low": 1775.0,
+     "high": 1849.0,
+     "trials": 5
+    },
+    "cabin_ready_ms": {
+     "median": 2619.0,
+     "low": 2611.0,
+     "high": 2686.0,
+     "trials": 5
+    },
+    "everything_ms": {
+     "median": 3600.0,
+     "low": 3590.0,
+     "high": 3677.0,
+     "trials": 5
+    },
+    "models_ms": {
+     "median": 2989.0,
+     "low": 2986.0,
+     "high": 3008.0,
+     "trials": 5
+    },
+    "textures_ms": {
+     "median": 2334.0,
+     "low": 2330.0,
+     "high": 2347.0,
+     "trials": 5
+    },
+    "longest_task_ms": {
+     "median": 66.0,
+     "low": 64.0,
+     "high": 76.0,
+     "trials": 5
+    },
+    "blocked_ms": {
+     "median": 16.0,
+     "low": 14.0,
+     "high": 47.0,
+     "trials": 5
+    },
+    "transferred_mb": {
+     "median": 3.97,
+     "low": 3.97,
+     "high": 3.97,
+     "trials": 5
+    }
+   },
+   "10 megabits a second | warm": {
+    "first_paint_ms": {
+     "median": 88.0,
+     "low": 88.0,
+     "high": 92.0,
+     "trials": 5
+    },
+    "car_visible_ms": {
+     "median": 365.0,
+     "low": 346.0,
+     "high": 378.0,
+     "trials": 5
+    },
+    "interactive_ms": {
+     "median": 365.0,
+     "low": 346.0,
+     "high": 469.0,
+     "trials": 5
+    },
+    "cabin_ready_ms": {
+     "median": 394.0,
+     "low": 378.0,
+     "high": 418.0,
+     "trials": 5
+    },
+    "everything_ms": {
+     "median": 502.0,
+     "low": 461.0,
+     "high": 511.0,
+     "trials": 5
+    },
+    "models_ms": {
+     "median": 302.0,
+     "low": 287.0,
+     "high": 315.0,
+     "trials": 5
+    },
+    "textures_ms": {
+     "median": 300.0,
+     "low": 284.0,
+     "high": 316.0,
+     "trials": 5
+    },
+    "longest_task_ms": {
+     "median": 66.0,
+     "low": 64.0,
+     "high": 101.0,
+     "trials": 5
+    },
+    "blocked_ms": {
+     "median": 17.0,
+     "low": 14.0,
+     "high": 51.0,
+     "trials": 5
+    },
+    "transferred_mb": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 5
+    }
+   }
+  },
+  "final": {
+   "This computer | cold": {
+    "first_paint_ms": {
+     "median": 24.0,
+     "low": 20.0,
+     "high": 92.0,
+     "trials": 6
+    },
+    "car_visible_ms": {
+     "median": 301.0,
+     "low": 274.0,
+     "high": 437.0,
+     "trials": 6
+    },
+    "interactive_ms": {
+     "median": 301.0,
+     "low": 274.0,
+     "high": 517.0,
+     "trials": 6
+    },
+    "cabin_ready_ms": {
+     "median": 340.0,
+     "low": 325.0,
+     "high": 468.0,
+     "trials": 6
+    },
+    "everything_ms": {
+     "median": 421.0,
+     "low": 401.0,
+     "high": 556.0,
+     "trials": 6
+    },
+    "models_ms": {
+     "median": 387.0,
+     "low": 372.0,
+     "high": 476.0,
+     "trials": 6
+    },
+    "textures_ms": {
+     "median": 164.5,
+     "low": 160.0,
+     "high": 184.0,
+     "trials": 6
+    },
+    "longest_task_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 91.0,
+     "trials": 6
+    },
+    "blocked_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 41.0,
+     "trials": 6
+    },
+    "transferred_mb": {
+     "median": 3.97,
+     "low": 3.97,
+     "high": 3.97,
+     "trials": 6
+    }
+   },
+   "This computer | warm": {
+    "first_paint_ms": {
+     "median": 36.0,
+     "low": 24.0,
+     "high": 52.0,
+     "trials": 6
+    },
+    "car_visible_ms": {
+     "median": 231.5,
+     "low": 216.0,
+     "high": 269.0,
+     "trials": 6
+    },
+    "interactive_ms": {
+     "median": 231.5,
+     "low": 216.0,
+     "high": 269.0,
+     "trials": 6
+    },
+    "cabin_ready_ms": {
+     "median": 268.0,
+     "low": 265.0,
+     "high": 293.0,
+     "trials": 6
+    },
+    "everything_ms": {
+     "median": 347.5,
+     "low": 327.0,
+     "high": 360.0,
+     "trials": 6
+    },
+    "models_ms": {
+     "median": 297.0,
+     "low": 259.0,
+     "high": 318.0,
+     "trials": 6
+    },
+    "textures_ms": {
+     "median": 143.0,
+     "low": 137.0,
+     "high": 150.0,
+     "trials": 6
+    },
+    "longest_task_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 6
+    },
+    "blocked_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 6
+    },
+    "transferred_mb": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 6
+    }
+   },
+   "10 megabits a second | cold": {
+    "first_paint_ms": {
+     "median": 154.0,
+     "low": 152.0,
+     "high": 160.0,
+     "trials": 4
+    },
+    "car_visible_ms": {
+     "median": 1624.0,
+     "low": 1616.0,
+     "high": 1663.0,
+     "trials": 4
+    },
+    "interactive_ms": {
+     "median": 1624.0,
+     "low": 1616.0,
+     "high": 1663.0,
+     "trials": 4
+    },
+    "cabin_ready_ms": {
+     "median": 2541.5,
+     "low": 2517.0,
+     "high": 2579.0,
+     "trials": 4
+    },
+    "everything_ms": {
+     "median": 3489.0,
+     "low": 3475.0,
+     "high": 3542.0,
+     "trials": 4
+    },
+    "models_ms": {
+     "median": 3406.5,
+     "low": 3396.0,
+     "high": 3460.0,
+     "trials": 4
+    },
+    "textures_ms": {
+     "median": 1915.5,
+     "low": 1904.0,
+     "high": 1922.0,
+     "trials": 4
+    },
+    "longest_task_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 78.0,
+     "trials": 4
+    },
+    "blocked_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 28.0,
+     "trials": 4
+    },
+    "transferred_mb": {
+     "median": 3.97,
+     "low": 3.97,
+     "high": 3.97,
+     "trials": 4
+    }
+   },
+   "10 megabits a second | warm": {
+    "first_paint_ms": {
+     "median": 74.0,
+     "low": 68.0,
+     "high": 84.0,
+     "trials": 4
+    },
+    "car_visible_ms": {
+     "median": 269.0,
+     "low": 262.0,
+     "high": 285.0,
+     "trials": 4
+    },
+    "interactive_ms": {
+     "median": 269.0,
+     "low": 262.0,
+     "high": 285.0,
+     "trials": 4
+    },
+    "cabin_ready_ms": {
+     "median": 352.5,
+     "low": 346.0,
+     "high": 368.0,
+     "trials": 4
+    },
+    "everything_ms": {
+     "median": 435.0,
+     "low": 428.0,
+     "high": 449.0,
+     "trials": 4
+    },
+    "models_ms": {
+     "median": 356.5,
+     "low": 350.0,
+     "high": 371.0,
+     "trials": 4
+    },
+    "textures_ms": {
+     "median": 228.0,
+     "low": 226.0,
+     "high": 230.0,
+     "trials": 4
+    },
+    "longest_task_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 4
+    },
+    "blocked_ms": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 4
+    },
+    "transferred_mb": {
+     "median": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "trials": 4
+    }
+   }
+  }
+ },
+ "clicks": {
+  "baseline": {
+   "Click the headlight": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.2,
+    "p95_ms": 27.8
+   },
+   "Click a wheel": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.2,
+    "p95_ms": 22.8
+   },
+   "Open an information panel": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.2,
+    "p95_ms": 22.9
+   },
+   "Camera starts moving to a part": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.3,
+    "p95_ms": 22.8
+   },
+   "Enter the exploded view": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 21.8,
+    "p95_ms": 22.9
+   },
+   "Return to the whole car": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 37.7,
+    "p95_ms": 38.5
+   },
+   "Apply a paint colour": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 21.8,
+    "p95_ms": 22.4
+   },
+   "Change the paint finish": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 37.4,
+    "p95_ms": 43.8
+   },
+   "Change the seat leather": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 21.4,
+    "p95_ms": 22.1
+   },
+   "Open the bonnet": {
+    "tries": 12,
+    "answered": 0,
+    "median_ms": null,
+    "p95_ms": null
+   },
+   "Type a colour code": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 30.8,
+    "p95_ms": 36.2
+   }
+  },
+  "final": {
+   "Click the headlight": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.6,
+    "p95_ms": 28.9
+   },
+   "Click a wheel": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.3,
+    "p95_ms": 23.0
+   },
+   "Open an information panel": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.8,
+    "p95_ms": 23.3
+   },
+   "Camera starts moving to a part": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.4,
+    "p95_ms": 22.6
+   },
+   "Enter the exploded view": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.2,
+    "p95_ms": 22.8
+   },
+   "Return to the whole car": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 38.0,
+    "p95_ms": 38.6
+   },
+   "Apply a paint colour": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.1,
+    "p95_ms": 22.5
+   },
+   "Change the paint finish": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 37.8,
+    "p95_ms": 38.2
+   },
+   "Change the seat leather": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.1,
+    "p95_ms": 22.4
+   },
+   "Open the bonnet": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 22.6,
+    "p95_ms": 23.8
+   },
+   "Type a colour code": {
+    "tries": 12,
+    "answered": 12,
+    "median_ms": 31.4,
+    "p95_ms": 34.9
+   }
+  }
+ },
+ "facts": {
+  "date": "2026-12-23",
+  "build": "index-Ci0M7DIj.js",
+  "parts": 251,
+  "selectable": 250,
+  "movable": 14,
+  "turning": 1,
+  "paints": 18,
+  "finishes": 8,
+  "wheels": 4,
+  "wheel_finishes": 5,
+  "leathers": 8,
+  "trims": 8,
+  "stitching": 6,
+  "ambient": 6,
+  "carpets": 5,
+  "headliners": 4,
+  "calipers": 6,
+  "brightwork": 4,
+  "vertices": 461298,
+  "triangles": 521038,
+  "triangles_by_file": {
+   "exterior": 179641,
+   "interior": 90987,
+   "mechanical": 105354,
+   "wheels": 145056
+  },
+  "draw_batches": 77,
+  "materials": 67,
+  "illustrative": 57,
+  "shipped_mb": {
+   "Car models, full detail": 5.753,
+   "Car models, light version": 3.708,
+   "Program code": 1.707,
+   "Textures": 0.455,
+   "Studio lighting (HDRI)": 4.741,
+   "Fonts, pictures, icons": 0.253
+  },
+  "first_visit_models_mb": 3.101,
+  "first_visit_code_mb": 0.435,
+  "file_mb": {
+   "exterior": 1.44,
+   "interior": 1.829,
+   "mechanical": 2.146,
+   "wheels": 0.338
+  },
+  "blender_master_mb": 60.936,
+  "blender_renders_mb": 72.818,
+  "textures": {
+   "ash.webp": "1024 x 1024",
+   "carpet-normal.webp": "512 x 512",
+   "contact.webp": "900 x 500",
+   "fabric-normal.webp": "512 x 512",
+   "leather-normal.webp": "512 x 512",
+   "walnut.webp": "1024 x 1024"
+  },
+  "browser_checks": 130
+ }
+}

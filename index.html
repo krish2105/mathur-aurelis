@@ -8,9 +8,15 @@
     <meta name="theme-color" content="#14110f" />
     <meta name="description" content="Explore, configure and take apart the Mathur Aurelis, an original concept car, in 3D." />
     <link rel="icon" type="image/svg+xml" href="./icons/mathur.svg" />
+    <script>
+      // ask for the car while the program is still arriving. The simpler car is only used when someone chose "Performance" before
+      try { var q = (JSON.parse(localStorage.getItem('mathur-aurelis')) || {}).quality } catch (e) { q = '' }
+      ;['exterior', 'wheels'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = './models/' + f + (q === 'performance' ? '-lite' : '') + '.glb'; document.head.appendChild(l) })
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- the loading screen, shown before the program has arrived. The app draws the same one over it -->
+    <div id="root"><div class="loading" role="status" aria-label="Loading the car"><svg viewBox="-70 -56 140 110" width="72" height="56.6" aria-hidden="true"><path d="M66 50V-50H47L0 10L-47 -50H-66V50H-46V-12L0 44L46 -12V50Z" fill="currentColor" /><path d="M0 -52L17 -30L0 -8L-17 -30Z" fill="#d9b37c" /></svg><div class="bar"><i style="width:0"></i></div><p>Bringing the car in</p></div></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

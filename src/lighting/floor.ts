@@ -1,4 +1,4 @@
-import { CircleGeometry, Color, HalfFloatType, LinearFilter, LinearMipmapLinearFilter, Matrix4, Mesh, PerspectiveCamera, PlaneGeometry, Scene, ShaderMaterial, ShadowMaterial, SphereGeometry, BackSide, TextureLoader, Vector3, WebGLRenderTarget, BufferGeometry, BufferAttribute, LineSegments, type WebGLRenderer } from 'three'
+import { CircleGeometry, Color, HalfFloatType, LinearFilter, LinearMipmapLinearFilter, Matrix4, Mesh, PerspectiveCamera, PlaneGeometry, Scene, ShaderMaterial, ShadowMaterial, SphereGeometry, BackSide, TextureLoader, Vector3, WebGLRenderTarget, BufferGeometry, BufferAttribute, LineSegments, type Object3D, type WebGLRenderer } from 'three'
 import type { Studio } from './studios'
 
 const TONE = '\n#include <tonemapping_fragment>\n#include <colorspace_fragment>'
@@ -68,8 +68,11 @@ export class Ground {
           float b = -vW.x - 2.55; col += uTail * smoothstep(-.05, .3, b) * exp(-max(b, 0.) * 2.2) * exp(-vW.z * vW.z * .9) * vec3(.8, .02, .015) * (uFloor + .03) * 1.6;
           if (uHasMirror > .5) {
             vec2 uv = vM.xy / vM.w;
-            float puddle = mix(1., smoothstep(.30, .62, noise(vW.xz * .9) * .7 + noise(vW.xz * 2.7) * .3), uWet);
-            uv += uWet * drops(vW.xz, uTime) * .012;
+            float puddle = 1.;
+            if (uWet > .001) { // only the rainy studio pays for puddles and ripples
+              puddle = mix(1., smoothstep(.30, .62, noise(vW.xz * .9) * .7 + noise(vW.xz * 2.7) * .3), uWet);
+              uv += uWet * drops(vW.xz, uTime) * .012;
+            }
             float lod = mix(uLod + 1.4 * uWet, uLod, puddle) + gap * mix(1.25, .25, uWet);
             // a few taps spread out like a soft gloss
             vec4 m = vec4(0.); float a = hash(gl_FragCoord.xy * .013) * 6.283;
@@ -143,6 +146,11 @@ ${TONE}
       this.floor.material.uniforms.uMirrorMap.value = this.target.texture
     }
     this.floor.material.uniforms.uHasMirror.value = size ? 1 : 0
+  }
+  /** Start building the programs the reflection needs for these parts. */
+  prepare(gl: WebGLRenderer, scene: Scene, parts: Object3D[]) {
+    if (!this.target) return
+    this.eye.layers.set(1); gl.setRenderTarget(this.target); for (const p of parts) gl.compile(p, this.eye, scene); gl.setRenderTarget(null)
   }
   /** Draw the car upside down below the floor. Only the outside of the car is drawn. */
   reflect(gl: WebGLRenderer, scene: Scene, camera: PerspectiveCamera) {

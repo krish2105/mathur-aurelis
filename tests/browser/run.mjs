@@ -51,6 +51,14 @@ class Check {
   rest() { return this.run(() => T.rest()) }
   shot(file) { return this.page.screenshot({ path: `${OUT}/${file}.webp`.replace('.webp', '.png') }) }
 }
+/** Every menu in the bar under the car opens fully on screen, and tall enough to use. */
+const menus = async (t) => {
+  for (const name of ['View', 'Open', 'Lights', 'Studio']) {
+    await t.page.locator('.dock button.pop').filter({ hasText: name }).first().click(); await t.page.waitForTimeout(420)
+    const r = await t.run(() => { const e = document.querySelector('.pop-body'), b = e.getBoundingClientRect(), want = Math.min(e.scrollHeight, parseFloat(getComputedStyle(e).maxHeight)) - 4; return { top: Math.round(b.top), bottom: Math.round(b.bottom), left: Math.round(b.left), right: Math.round(b.right), ok: b.top >= document.querySelector('header').getBoundingClientRect().bottom && b.bottom <= innerHeight && b.left >= 0 && b.right <= innerWidth && b.height >= Math.min(want, 180) } })
+    t.ok(`The "${name}" menu opens fully on the screen`, r.ok, JSON.stringify(r)); await t.page.keyboard.press('Escape'); await t.page.waitForTimeout(60)
+  }
+}
 const mode = async (t, m) => { await t.page.getByRole('navigation', { name: 'Main' }).getByRole('button', { name: m }).click(); await t.page.waitForFunction((x) => T.s().mode === x, m.toLowerCase()) }
 
 /** What the front door looks like once the paint has finished changing. */
@@ -258,10 +266,17 @@ group('quality', DESK, async (t) => {
   t.ok('Changing quality again and again does not use more and more memory', mem[2].geometries <= mem[0].geometries && mem[2].textures <= mem[0].textures, mem.map((m) => `${m.geometries}/${m.textures}`).join(' '))
 })
 
+group('menus', DESK, async (t) => {
+  await mode(t, 'Configure'); await t.page.waitForTimeout(700); await menus(t)
+  await t.page.locator('.dock button.pop').filter({ hasText: 'Open' }).first().click(); await t.page.waitForTimeout(400)
+  const q = await t.page.locator('.menu').getByText('Bonnet', { exact: true }).boundingBox(); await t.page.mouse.click(q.x + q.width / 2, q.y + q.height / 2)
+  t.ok('A real click on "Bonnet" in the menu opens it', await t.run(() => T.until(() => T.st().rig.nodes.get('bonnet').open > 0.5, 3000)))
+})
+
 group('phone', PHONE, async (t) => {
   const wide = () => t.run(() => document.documentElement.scrollWidth <= innerWidth)
   await t.page.waitForTimeout(1300); t.ok('Story fits the screen', await wide()); await t.shot('phone-story')
-  await mode(t, 'Configure'); await t.page.waitForTimeout(900); t.ok('Configurator fits the screen', await wide()); await t.shot('phone-configure')
+  await mode(t, 'Configure'); await t.page.waitForTimeout(900); t.ok('Configurator fits the screen', await wide()); await t.shot('phone-configure'); await menus(t)
   const small = await t.run(() => [...document.querySelectorAll('button, select, input')].filter((b) => b.offsetParent && b.getBoundingClientRect().width > 0 && !b.closest('.labels')).filter((b) => { const r = (b.closest('label') ?? b).getBoundingClientRect(); return r.height < 40 }).map((b) => (b.getAttribute('aria-label') || b.textContent || b.className).slice(0, 24)))
   t.ok('Buttons are at least 40 px high for a finger', small.length === 0, small.slice(0, 6).join(', '))
   await t.page.locator('.paint-grid').first().locator('button').nth(9).tap(); t.ok('A tap changes the paint', (await t.state('config.paint.body.name')) !== 'Arctic Pearl White')

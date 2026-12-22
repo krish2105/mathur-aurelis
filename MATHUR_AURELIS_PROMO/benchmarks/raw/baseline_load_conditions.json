@@ -1,0 +1,16 @@
+{
+ "label": "baseline",
+ "part": "load",
+ "other_load": 13.6,
+ "date": "2026-12-22T22:18:35.011Z",
+ "chrome": "159.0.8154.113",
+ "power": "mains",
+ "battery": 28,
+ "chip": "Apple M4 Pro",
+ "memory_gb": 24,
+ "os": "macOS 27.3",
+ "viewport": "1440 x 900, 2 pixels per point",
+ "build": "index-C2OYwrRR.js",
+ "seconds": 20,
+ "order": "old and new by turns"
+}

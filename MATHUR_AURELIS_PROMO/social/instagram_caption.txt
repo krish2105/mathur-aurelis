@@ -1,0 +1,11 @@
+Mathur Aurelis. The art of redefining luxury.
+
+An original concept saloon that lives entirely in 3D, and invites you to take it apart.
+
+Open the doors. Lift the bonnet. Select any of 250 parts to see what it does. Choose from 18 paints, or mix a colour of your own. Then watch the whole car come apart and return to one.
+
+The cinematic shots are rendered in Blender. The rest is filmed in the real configurator, which holds 60 frames a second in all ten test scenes.*
+
+Concept & digital experience by Krishna Mathur.
+
+*Measured in Chrome on a MacBook Pro with Apple M4 Pro. The brand and the car are fictional: a design study, not a production car, with no link to any car maker. Narration by a computer voice.

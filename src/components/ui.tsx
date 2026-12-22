@@ -78,7 +78,7 @@ export function Popover({ label, icon, children, align = 'start', side = 'top', 
   return (
     <div className="popover" ref={ref} data-open={open}>
       <button ref={btn} type="button" className="btn quiet pop" aria-expanded={open} aria-haspopup="true" onClick={() => setOpen(!open)} aria-label={value ? `${label}: ${value}` : label}><Icon name={icon} /><span>{label}</span></button>
-      {open && <div className={`pop-body ${align} ${side}`} role="group" aria-label={label}>{typeof children === 'function' ? children(() => setOpen(false)) : children}</div>}
+      {open && <div className={`pop-body align-${align} side-${side}`} role="group" aria-label={label}>{typeof children === 'function' ? children(() => setOpen(false)) : children}</div>}
     </div>
   )
 }

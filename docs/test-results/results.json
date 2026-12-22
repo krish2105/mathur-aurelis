@@ -1,96 +1,133 @@
 {
- "date": "2026-12-22T21:06:55.734Z",
+ "date": "2026-12-22T23:29:07.868Z",
  "system": "darwin 27.3.0, Apple M4 Pro",
- "build": "index-C2OYwrRR.js",
+ "build": "index-Ci0M7DIj.js",
  "speed": {
-  "emptyPage": 30,
-  "Browser held back": {
-   "fps": 30,
-   "median": 33.3,
-   "p95": 33.4,
-   "worst": 33.5,
-   "dpr": 1.64,
-   "calls": 86,
-   "triangles": 533263,
-   "programs": 21,
-   "textures": 151,
-   "geometries": 87,
-   "level": "high",
-   "beat": 33.3,
-   "frames": 193,
-   "batches": 67,
-   "parts": 135
-  },
+  "emptyPage": 60,
   "Computer, 1440 x 810, turning the car": {
-   "fps": 244,
-   "median": 4.4,
-   "p95": 5.3,
-   "worst": 17.7,
+   "fps": 60,
+   "median": 16.7,
+   "p95": 16.8,
+   "worst": 16.8,
    "dpr": 2,
    "calls": 86,
    "triangles": 533263,
-   "programs": 21,
+   "programs": 23,
    "textures": 151,
    "geometries": 87,
    "level": "high",
    "beat": 16.7,
-   "frames": 1517,
+   "frames": 375,
    "batches": 67,
    "parts": 135
   },
   "Computer, 1440 x 810, turning the car taken apart": {
-   "fps": 207,
-   "median": 4.9,
-   "p95": 5.7,
-   "worst": 17.8,
+   "fps": 60,
+   "median": 16.7,
+   "p95": 16.8,
+   "worst": 16.8,
    "dpr": 2,
    "calls": 103,
-   "triangles": 599232,
-   "programs": 21,
+   "triangles": 602917,
+   "programs": 23,
    "textures": 151,
    "geometries": 87,
    "level": "high",
    "beat": 16.7,
-   "frames": 2647,
+   "frames": 704,
    "batches": 67,
    "parts": 250
   },
   "Phone size, 390 x 844 (emulated), turning the car": {
-   "fps": 474,
-   "median": 2,
-   "p95": 2.7,
-   "worst": 17.7,
+   "fps": 60,
+   "median": 16.7,
+   "p95": 16.7,
+   "worst": 16.8,
    "dpr": 1.5,
    "calls": 86,
    "triangles": 533263,
-   "programs": 21,
+   "programs": 23,
    "textures": 151,
    "geometries": 87,
    "level": "balanced",
    "beat": 16.7,
-   "frames": 2862,
+   "frames": 376,
    "batches": 67,
    "parts": 135
   },
   "Phone size, 390 x 844 (emulated), turning the car taken apart": {
-   "fps": 431,
-   "median": 2.2,
-   "p95": 3.6,
-   "worst": 17.9,
+   "fps": 60,
+   "median": 16.7,
+   "p95": 16.7,
+   "worst": 16.8,
    "dpr": 1.5,
-   "calls": 104,
-   "triangles": 580877,
-   "programs": 21,
+   "calls": 85,
+   "triangles": 492346,
+   "programs": 23,
    "textures": 151,
    "geometries": 87,
    "level": "balanced",
    "beat": 16.7,
-   "frames": 4948,
+   "frames": 705,
    "batches": 67,
    "parts": 250
   }
  },
  "results": [
+  {
+   "group": "story",
+   "what": "Opens on the story with the car in Arctic Pearl White",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "story",
+   "what": "Cabin section opens the doors and moves the camera inside",
+   "pass": true,
+   "note": "door 0.93"
+  },
+  {
+   "group": "story",
+   "what": "Engineering section opens the bonnet",
+   "pass": true,
+   "note": "0.93"
+  },
+  {
+   "group": "story",
+   "what": "Exploded section takes the car apart",
+   "pass": true,
+   "note": "0.92"
+  },
+  {
+   "group": "story",
+   "what": "Ten sections each draw a different picture",
+   "pass": true,
+   "note": "10"
+  },
+  {
+   "group": "story",
+   "what": "The car can be turned by hand during the story",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "story",
+   "what": "\"Explore freely\" leaves the story",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "story",
+   "what": "The way back returns to the same section",
+   "pass": true,
+   "note": "5"
+  },
+  {
+   "group": "story",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
   {
    "group": "two-tone",
    "what": "Eight finishes of one colour all look different",
@@ -224,6 +261,84 @@
    "note": ""
   },
   {
+   "group": "paint",
+   "what": "Factory white looks white, not grey, cream or burnt out",
+   "pass": true,
+   "note": "rgb 200,197,191 clipped 0.0%"
+  },
+  {
+   "group": "paint",
+   "what": "18 factory paints are offered",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "Each of the 18 paints changes the car on screen",
+   "pass": true,
+   "note": "18"
+  },
+  {
+   "group": "paint",
+   "what": "Undo and redo step through paints",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "HEX, RGB and HSV fields agree for #284C7D",
+   "pass": true,
+   "note": "40,76,125,215,68,49"
+  },
+  {
+   "group": "paint",
+   "what": "The car shows the colour while it is being mixed",
+   "pass": true,
+   "note": "rgb 7,39,73"
+  },
+  {
+   "group": "paint",
+   "what": "A colour without a name is refused",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "The new colour is saved and applied",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "Cancel leaves the car as it was",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "A saved colour can be renamed and changed",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "Compare draws two different cars side by side, with names",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "A saved colour can be removed",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "paint",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
    "group": "saving",
    "what": "The car and saved cars survive a reload",
    "pass": true,
@@ -279,84 +394,6 @@
   },
   {
    "group": "saving",
-   "what": "No errors in the console",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "Factory white looks white, not grey, cream or burnt out",
-   "pass": true,
-   "note": "rgb 200,197,191 clipped 0.0%"
-  },
-  {
-   "group": "paint",
-   "what": "18 factory paints are offered",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "Each of the 18 paints changes the car on screen",
-   "pass": true,
-   "note": "18"
-  },
-  {
-   "group": "paint",
-   "what": "Undo and redo step through paints",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "HEX, RGB and HSV fields agree for #284C7D",
-   "pass": true,
-   "note": "40,76,125,215,68,49"
-  },
-  {
-   "group": "paint",
-   "what": "The car shows the colour while it is being mixed",
-   "pass": true,
-   "note": "rgb 8,40,74"
-  },
-  {
-   "group": "paint",
-   "what": "A colour without a name is refused",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "The new colour is saved and applied",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "Cancel leaves the car as it was",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "A saved colour can be renamed and changed",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "Compare draws two different cars side by side, with names",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
-   "what": "A saved colour can be removed",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "paint",
    "what": "No errors in the console",
    "pass": true,
    "note": ""
@@ -464,6 +501,60 @@
    "note": ""
   },
   {
+   "group": "quality",
+   "what": "Performance draws under half the triangles of High",
+   "pass": true,
+   "note": "533263 / 533263 / 119076"
+  },
+  {
+   "group": "quality",
+   "what": "Changing quality again and again does not use more and more memory",
+   "pass": true,
+   "note": "97/152 97/152 97/152"
+  },
+  {
+   "group": "quality",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "menus",
+   "what": "The \"View\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":439,\"bottom\":734,\"left\":16,\"right\":453,\"ok\":true}"
+  },
+  {
+   "group": "menus",
+   "what": "The \"Open\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":232,\"bottom\":734,\"left\":107,\"right\":387,\"ok\":true}"
+  },
+  {
+   "group": "menus",
+   "what": "The \"Lights\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":448,\"bottom\":734,\"left\":201,\"right\":481,\"ok\":true}"
+  },
+  {
+   "group": "menus",
+   "what": "The \"Studio\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":254,\"bottom\":734,\"left\":298,\"right\":598,\"ok\":true}"
+  },
+  {
+   "group": "menus",
+   "what": "A real click on \"Bonnet\" in the menu opens it",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "group": "menus",
+   "what": "No errors in the console",
+   "pass": true,
+   "note": ""
+  },
+  {
    "group": "studios",
    "what": "Eight studios draw eight different pictures",
    "pass": true,
@@ -483,24 +574,6 @@
   },
   {
    "group": "studios",
-   "what": "No errors in the console",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "quality",
-   "what": "Performance draws under half the triangles of High",
-   "pass": true,
-   "note": "533263 / 533263 / 119076"
-  },
-  {
-   "group": "quality",
-   "what": "Changing quality again and again does not use more and more memory",
-   "pass": true,
-   "note": "97/152 97/152 97/152"
-  },
-  {
-   "group": "quality",
    "what": "No errors in the console",
    "pass": true,
    "note": ""
@@ -552,6 +625,30 @@
    "what": "Configurator fits the screen",
    "pass": true,
    "note": ""
+  },
+  {
+   "group": "phone",
+   "what": "The \"View\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":70,\"bottom\":371,\"left\":21,\"right\":369,\"ok\":true}"
+  },
+  {
+   "group": "phone",
+   "what": "The \"Open\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":70,\"bottom\":371,\"left\":21,\"right\":369,\"ok\":true}"
+  },
+  {
+   "group": "phone",
+   "what": "The \"Lights\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":85,\"bottom\":371,\"left\":21,\"right\":369,\"ok\":true}"
+  },
+  {
+   "group": "phone",
+   "what": "The \"Studio\" menu opens fully on the screen",
+   "pass": true,
+   "note": "{\"top\":70,\"bottom\":371,\"left\":21,\"right\":369,\"ok\":true}"
   },
   {
    "group": "phone",
@@ -629,7 +726,7 @@
    "group": "movement",
    "what": "The left indicator blinks and the right one stays off",
    "pass": true,
-   "note": "{\"l\":[0,0.999987197531118],\"r\":0}"
+   "note": "{\"l\":[0,0.9999802372255007],\"r\":0}"
   },
   {
    "group": "movement",
@@ -723,101 +820,41 @@
   },
   {
    "group": "speed",
-   "what": "Detail stays high when a battery saver limits the browser",
-   "pass": true,
-   "note": "empty page 30, car 30 frames a second, high, 1.64 pixels per point"
-  },
-  {
-   "group": "speed",
    "what": "Computer, 1440 x 810: turning the car is smooth",
    "pass": true,
-   "note": "244 frames a second, 95% within 5.3 ms, 533,263 triangles, 86 draw calls, high, with the browser's 30-a-second battery limit lifted"
+   "note": "60 frames a second, 95% within 16.8 ms, 533,263 triangles, 86 draw calls, high"
   },
   {
    "group": "speed",
    "what": "Computer, 1440 x 810: turning the car taken apart is smooth",
    "pass": true,
-   "note": "207 frames a second, 95% within 5.7 ms, 599,232 triangles, 103 draw calls, high, with the browser's 30-a-second battery limit lifted"
+   "note": "60 frames a second, 95% within 16.8 ms, 602,917 triangles, 103 draw calls, high"
   },
   {
    "group": "speed",
    "what": "Computer, 1440 x 810: the car is on screen quickly from this computer",
    "pass": true,
-   "note": "263 ms"
+   "note": "283 ms"
   },
   {
    "group": "speed",
    "what": "Phone size, 390 x 844 (emulated): turning the car is smooth",
    "pass": true,
-   "note": "474 frames a second, 95% within 2.7 ms, 533,263 triangles, 86 draw calls, balanced, with the browser's 30-a-second battery limit lifted"
+   "note": "60 frames a second, 95% within 16.7 ms, 533,263 triangles, 86 draw calls, balanced"
   },
   {
    "group": "speed",
    "what": "Phone size, 390 x 844 (emulated): turning the car taken apart is smooth",
    "pass": true,
-   "note": "431 frames a second, 95% within 3.6 ms, 580,877 triangles, 104 draw calls, balanced, with the browser's 30-a-second battery limit lifted"
+   "note": "60 frames a second, 95% within 16.7 ms, 492,346 triangles, 85 draw calls, balanced"
   },
   {
    "group": "speed",
    "what": "Phone size, 390 x 844 (emulated): the car is on screen quickly from this computer",
    "pass": true,
-   "note": "236 ms"
-  },
-  {
-   "group": "story",
-   "what": "Opens on the story with the car in Arctic Pearl White",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "story",
-   "what": "Cabin section opens the doors and moves the camera inside",
-   "pass": true,
-   "note": "door 0.93"
-  },
-  {
-   "group": "story",
-   "what": "Engineering section opens the bonnet",
-   "pass": true,
-   "note": "0.92"
-  },
-  {
-   "group": "story",
-   "what": "Exploded section takes the car apart",
-   "pass": true,
-   "note": "0.92"
-  },
-  {
-   "group": "story",
-   "what": "Ten sections each draw a different picture",
-   "pass": true,
-   "note": "10"
-  },
-  {
-   "group": "story",
-   "what": "The car can be turned by hand during the story",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "story",
-   "what": "\"Explore freely\" leaves the story",
-   "pass": true,
-   "note": ""
-  },
-  {
-   "group": "story",
-   "what": "The way back returns to the same section",
-   "pass": true,
-   "note": "5"
-  },
-  {
-   "group": "story",
-   "what": "No errors in the console",
-   "pass": true,
-   "note": ""
+   "note": "271 ms"
   }
  ],
- "passed": 121,
+ "passed": 130,
  "failed": 0
 }

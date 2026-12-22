@@ -1,10 +1,24 @@
 # Test report
 
-Run on 2026-12-22 (darwin 27.3.0, Apple M4 Pro) in Chrome, against the production build.
+Run on 2026-12-23 (darwin 27.3.0, Apple M4 Pro) in Chrome, against the production build.
 
-**121 of 121 browser checks passed.** Phone checks use Chrome's phone emulation on this computer. They were not run on a real phone.
+**130 of 130 browser checks passed.** Phone checks use Chrome's phone emulation on this computer. They were not run on a real phone.
 
 Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run test:browser`. Screenshots are in [test-results](test-results/).
+
+## Story
+
+| Check | Result | Measured |
+|---|---|---|
+| Opens on the story with the car in Arctic Pearl White | Pass |  |
+| Cabin section opens the doors and moves the camera inside | Pass | door 0.93 |
+| Engineering section opens the bonnet | Pass | 0.93 |
+| Exploded section takes the car apart | Pass | 0.92 |
+| Ten sections each draw a different picture | Pass | 10 |
+| The car can be turned by hand during the story | Pass |  |
+| "Explore freely" leaves the story | Pass |  |
+| The way back returns to the same section | Pass | 5 |
+| No errors in the console | Pass |  |
 
 ## Two-tone
 
@@ -38,6 +52,24 @@ Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run te
 | "Show all" brings it back | Pass |  |
 | No errors in the console | Pass |  |
 
+## Paint
+
+| Check | Result | Measured |
+|---|---|---|
+| Factory white looks white, not grey, cream or burnt out | Pass | rgb 200,197,191 clipped 0.0% |
+| 18 factory paints are offered | Pass |  |
+| Each of the 18 paints changes the car on screen | Pass | 18 |
+| Undo and redo step through paints | Pass |  |
+| HEX, RGB and HSV fields agree for #284C7D | Pass | 40,76,125,215,68,49 |
+| The car shows the colour while it is being mixed | Pass | rgb 7,39,73 |
+| A colour without a name is refused | Pass |  |
+| The new colour is saved and applied | Pass |  |
+| Cancel leaves the car as it was | Pass |  |
+| A saved colour can be renamed and changed | Pass |  |
+| Compare draws two different cars side by side, with names | Pass |  |
+| A saved colour can be removed | Pass |  |
+| No errors in the console | Pass |  |
+
 ## Saving
 
 | Check | Result | Measured |
@@ -51,24 +83,6 @@ Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run te
 | Broken text is refused with a reason | Pass |  |
 | An exported car comes back exactly | Pass |  |
 | A saved car can be deleted | Pass |  |
-| No errors in the console | Pass |  |
-
-## Paint
-
-| Check | Result | Measured |
-|---|---|---|
-| Factory white looks white, not grey, cream or burnt out | Pass | rgb 200,197,191 clipped 0.0% |
-| 18 factory paints are offered | Pass |  |
-| Each of the 18 paints changes the car on screen | Pass | 18 |
-| Undo and redo step through paints | Pass |  |
-| HEX, RGB and HSV fields agree for #284C7D | Pass | 40,76,125,215,68,49 |
-| The car shows the colour while it is being mixed | Pass | rgb 8,40,74 |
-| A colour without a name is refused | Pass |  |
-| The new colour is saved and applied | Pass |  |
-| Cancel leaves the car as it was | Pass |  |
-| A saved colour can be renamed and changed | Pass |  |
-| Compare draws two different cars side by side, with names | Pass |  |
-| A saved colour can be removed | Pass |  |
 | No errors in the console | Pass |  |
 
 ## Interior
@@ -93,6 +107,25 @@ Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run te
 | Brightwork: 4 choices, each changes the car | Pass | 4 of 4 |
 | No errors in the console | Pass |  |
 
+## Quality
+
+| Check | Result | Measured |
+|---|---|---|
+| Performance draws under half the triangles of High | Pass | 533263 / 533263 / 119076 |
+| Changing quality again and again does not use more and more memory | Pass | 97/152 97/152 97/152 |
+| No errors in the console | Pass |  |
+
+## Menus
+
+| Check | Result | Measured |
+|---|---|---|
+| The "View" menu opens fully on the screen | Pass | {"top":439,"bottom":734,"left":16,"right":453,"ok":true} |
+| The "Open" menu opens fully on the screen | Pass | {"top":232,"bottom":734,"left":107,"right":387,"ok":true} |
+| The "Lights" menu opens fully on the screen | Pass | {"top":448,"bottom":734,"left":201,"right":481,"ok":true} |
+| The "Studio" menu opens fully on the screen | Pass | {"top":254,"bottom":734,"left":298,"right":598,"ok":true} |
+| A real click on "Bonnet" in the menu opens it | Pass |  |
+| No errors in the console | Pass |  |
+
 ## Studios
 
 | Check | Result | Measured |
@@ -100,14 +133,6 @@ Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run te
 | Eight studios draw eight different pictures | Pass |  |
 | White paint keeps its shading in every studio | Pass |  |
 | No loading errors | Pass |  |
-| No errors in the console | Pass |  |
-
-## Quality
-
-| Check | Result | Measured |
-|---|---|---|
-| Performance draws under half the triangles of High | Pass | 533263 / 533263 / 119076 |
-| Changing quality again and again does not use more and more memory | Pass | 97/152 97/152 97/152 |
 | No errors in the console | Pass |  |
 
 ## Care
@@ -127,6 +152,10 @@ Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run te
 |---|---|---|
 | Story fits the screen | Pass |  |
 | Configurator fits the screen | Pass |  |
+| The "View" menu opens fully on the screen | Pass | {"top":70,"bottom":371,"left":21,"right":369,"ok":true} |
+| The "Open" menu opens fully on the screen | Pass | {"top":70,"bottom":371,"left":21,"right":369,"ok":true} |
+| The "Lights" menu opens fully on the screen | Pass | {"top":85,"bottom":371,"left":21,"right":369,"ok":true} |
+| The "Studio" menu opens fully on the screen | Pass | {"top":70,"bottom":371,"left":21,"right":369,"ok":true} |
 | Buttons are at least 40 px high for a finger | Pass |  |
 | A tap changes the paint | Pass |  |
 | The panel folds away to show the car | Pass |  |
@@ -144,7 +173,7 @@ Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run te
 | Steering turns the front wheels only | Pass |  |
 | The wheels spin | Pass |  |
 | Headlights and brake lights switch on and off | Pass |  |
-| The left indicator blinks and the right one stays off | Pass | {"l":[0,0.999987197531118],"r":0} |
+| The left indicator blinks and the right one stays off | Pass | {"l":[0,0.9999802372255007],"r":0} |
 | Whole car: 250 parts stand apart inside the picture, with 14 labels | Pass | 0 outside |
 | Exterior: 63 parts stand apart inside the picture, with 14 labels | Pass | 0 outside |
 | Cabin: 55 parts stand apart inside the picture, with 14 labels | Pass | 0 outside |
@@ -170,27 +199,12 @@ Unit tests: run `npm test`. Browser tests: run `npm run build`, then `npm run te
 
 | Check | Result | Measured |
 |---|---|---|
-| Detail stays high when a battery saver limits the browser | Pass | empty page 30, car 30 frames a second, high, 1.64 pixels per point |
-| Computer, 1440 x 810: turning the car is smooth | Pass | 244 frames a second, 95% within 5.3 ms, 533,263 triangles, 86 draw calls, high, with the browser's 30-a-second battery limit lifted |
-| Computer, 1440 x 810: turning the car taken apart is smooth | Pass | 207 frames a second, 95% within 5.7 ms, 599,232 triangles, 103 draw calls, high, with the browser's 30-a-second battery limit lifted |
-| Computer, 1440 x 810: the car is on screen quickly from this computer | Pass | 263 ms |
-| Phone size, 390 x 844 (emulated): turning the car is smooth | Pass | 474 frames a second, 95% within 2.7 ms, 533,263 triangles, 86 draw calls, balanced, with the browser's 30-a-second battery limit lifted |
-| Phone size, 390 x 844 (emulated): turning the car taken apart is smooth | Pass | 431 frames a second, 95% within 3.6 ms, 580,877 triangles, 104 draw calls, balanced, with the browser's 30-a-second battery limit lifted |
-| Phone size, 390 x 844 (emulated): the car is on screen quickly from this computer | Pass | 236 ms |
-
-## Story
-
-| Check | Result | Measured |
-|---|---|---|
-| Opens on the story with the car in Arctic Pearl White | Pass |  |
-| Cabin section opens the doors and moves the camera inside | Pass | door 0.93 |
-| Engineering section opens the bonnet | Pass | 0.92 |
-| Exploded section takes the car apart | Pass | 0.92 |
-| Ten sections each draw a different picture | Pass | 10 |
-| The car can be turned by hand during the story | Pass |  |
-| "Explore freely" leaves the story | Pass |  |
-| The way back returns to the same section | Pass | 5 |
-| No errors in the console | Pass |  |
+| Computer, 1440 x 810: turning the car is smooth | Pass | 60 frames a second, 95% within 16.8 ms, 533,263 triangles, 86 draw calls, high |
+| Computer, 1440 x 810: turning the car taken apart is smooth | Pass | 60 frames a second, 95% within 16.8 ms, 602,917 triangles, 103 draw calls, high |
+| Computer, 1440 x 810: the car is on screen quickly from this computer | Pass | 283 ms |
+| Phone size, 390 x 844 (emulated): turning the car is smooth | Pass | 60 frames a second, 95% within 16.7 ms, 533,263 triangles, 86 draw calls, balanced |
+| Phone size, 390 x 844 (emulated): turning the car taken apart is smooth | Pass | 60 frames a second, 95% within 16.7 ms, 492,346 triangles, 85 draw calls, balanced |
+| Phone size, 390 x 844 (emulated): the car is on screen quickly from this computer | Pass | 271 ms |
 
 ## How to read this
 

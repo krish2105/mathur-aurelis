@@ -1,4 +1,4 @@
-import { DirectionalLight, MathUtils, NeutralToneMapping, PCFShadowMap, PointLight, Raycaster, Scene, Vector2, Vector3, type PerspectiveCamera, type WebGLRenderer } from 'three'
+import { DirectionalLight, MathUtils, NeutralToneMapping, PCFShadowMap, PointLight, Raycaster, Scene, Vector2, Vector3, type Object3D, type PerspectiveCamera, type WebGLRenderer } from 'three'
 import { CameraRig } from '../camera/rig'
 import { viewForPart, viewOf } from '../camera/views'
 import { PART, WHEEL_SOURCES } from '../data/parts'
@@ -67,6 +67,7 @@ export class Stage {
     this.screens = new Screens(invalidate)
     this.mats.onChange = invalidate
     gl.toneMapping = NeutralToneMapping
+    gl.debug.checkShaderErrors = import.meta.env.DEV // reading the error log makes the page wait for the graphics chip
     gl.shadowMap.enabled = true; gl.shadowMap.type = PCFShadowMap; gl.shadowMap.autoUpdate = false
     this.key.castShadow = true
     const s = this.key.shadow; s.mapSize.set(1024, 1024); s.radius = 5; s.bias = -0.0006; s.normalBias = 0.02
@@ -88,9 +89,12 @@ export class Stage {
     if (old) return old
     const gen = this.generation, lite = LEVELS[useApp.getState().level].lite
     const progress = (v: number) => { if (gen === this.generation) useApp.setState((s) => ({ loading: { ...s.loading, [file]: v } })) }
-    const job = loadPrims(file, lite, (id) => (file === 'wheels' ? WHEEL_SOURCES.some((w) => w.id === id) : PART.has(id)), progress).then((prims) => {
+    const job = loadPrims(file, lite, (id) => (file === 'wheels' ? WHEEL_SOURCES.some((w) => w.id === id) : PART.has(id)), progress).then(async (prims) => {
       if (gen !== this.generation) return
-      this.rig.add(file, prims)
+      const fresh = this.rig.add(file, prims)
+      await this.warm(fresh)
+      if (gen !== this.generation) return
+      this.rig.ready(fresh)
       if (file === 'interior') this.screens.attach(this.rig)
       this.rig.paintPanels(Object.keys(useApp.getState().config.paint.panels))
       progress(1)
@@ -102,6 +106,14 @@ export class Stage {
     })
     this.loads.set(file, job)
     return job
+  }
+  /** Let the browser build the paint, glass and leather programs in the background, so the page never freezes while the car arrives. */
+  private async warm(parts: Object3D[]) {
+    if (!this.gl.extensions.has('KHR_parallel_shader_compile')) return
+    this.ground.prepare(this.gl, this.scene, parts)
+    for (const p of parts) this.gl.compile(p, this.camera, this.scene)
+    const until = performance.now() + 4000, programs = () => (this.gl.info.programs ?? []) as unknown as { isReady(): boolean }[]
+    while (programs().some((p) => !p.isReady()) && performance.now() < until) await new Promise((r) => setTimeout(r, 8))
   }
   retry() { useApp.setState({ error: null }); for (const f of ['exterior', 'wheels', 'interior', 'mechanical'] as const) if (!this.rig.has(f)) void this.load(f) }
 

@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-23",
+ "build": "index-Ci0M7DIj.js",
+ "parts": 251,
+ "selectable": 250,
+ "movable": 14,
+ "turning": 1,
+ "paints": 18,
+ "finishes": 8,
+ "wheels": 4,
+ "wheel_finishes": 5,
+ "leathers": 8,
+ "trims": 8,
+ "stitching": 6,
+ "ambient": 6,
+ "carpets": 5,
+ "headliners": 4,
+ "calipers": 6,
+ "brightwork": 4,
+ "vertices": 461298,
+ "triangles": 521038,
+ "triangles_by_file": {
+  "exterior": 179641,
+  "interior": 90987,
+  "mechanical": 105354,
+  "wheels": 145056
+ },
+ "draw_batches": 77,
+ "materials": 67,
+ "illustrative": 57,
+ "shipped_mb": {
+  "Car models, full detail": 5.753,
+  "Car models, light version": 3.708,
+  "Program code": 1.707,
+  "Textures": 0.455,
+  "Studio lighting (HDRI)": 4.741,
+  "Fonts, pictures, icons": 0.253
+ },
+ "first_visit_models_mb": 3.101,
+ "first_visit_code_mb": 0.435,
+ "file_mb": {
+  "exterior": 1.44,
+  "interior": 1.829,
+  "mechanical": 2.146,
+  "wheels": 0.338
+ },
+ "blender_master_mb": 60.936,
+ "blender_renders_mb": 72.818,
+ "textures": {
+  "ash.webp": "1024 x 1024",
+  "carpet-normal.webp": "512 x 512",
+  "contact.webp": "900 x 500",
+  "fabric-normal.webp": "512 x 512",
+  "leather-normal.webp": "512 x 512",
+  "walnut.webp": "1024 x 1024"
+ },
+ "browser_checks": 130
+}

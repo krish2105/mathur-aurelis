@@ -36,7 +36,7 @@ npm run build && vercel deploy dist --prod --yes --project mathur-aurelis
 
 - **Story:** ten scroll sections. Leave at any point and return to the same place.
 - **Configure:** 18 paints in 8 finishes, your own paints, two-tone and single panels, 4 wheels in 5 finishes, brake calipers, 8 leathers, 8 trims, stitching, carpet, headliner, ambient light. Save, compare side by side, undo, export and import.
-- **Explore:** 244 clickable parts with their own descriptions, search, five exploded views, see-through body, and an animation that builds the car.
+- **Explore:** 250 clickable parts with their own descriptions, search, five exploded views, see-through body, and an animation that builds the car.
 - **Anywhere:** open doors, bonnet, boot and roof, use the lights, and choose from eight studios.
 
 ## Test it
@@ -77,6 +77,20 @@ On a Mac:
 
 The script picks OptiX on RTX cards and Metal on a Mac. The Mac path was used for the pictures here. The Windows file and OptiX have not been run yet.
 
+## Measure it
+
+The [technical report](MATHUR_AURELIS_PROMO/benchmarks/report/MATHUR_AURELIS_TECHNICAL_BENCHMARK_REPORT.md) has every number, how it was taken, and what got slower. To repeat it, build the site and run:
+
+```bash
+node tests/benchmark/run.mjs final load
+```
+
+Then use `frames`, `levels` and `clicks` in place of `load`. `tests/benchmark/analyse.py` draws the charts and `tests/benchmark/report.mjs` writes the report.
+
+## The film
+
+A 60-second portrait film and a 30-second cut are in [MATHUR_AURELIS_PROMO](MATHUR_AURELIS_PROMO/). Cinematic shots are rendered from the Blender master, the rest is the real app, filmed frame by frame. Everything that makes it is in `film/`. The [production notes](MATHUR_AURELIS_PROMO/documentation/production_notes.md) explain the steps.
+
 ## Where things are
 
 | Folder | Contents |
@@ -89,7 +103,9 @@ The script picks OptiX on RTX cards and Metal on a Mac. The Mac path was used fo
 | `src/paint-configurator`, `src/interior-configurator`, `src/wheels` | Configurator panels |
 | `src/scroll-experience`, `src/exploded-view`, `src/selection`, `src/popups` | Story, exploded views, part list, part information |
 | `src/camera`, `src/lighting`, `src/animation`, `src/hooks` | Camera, studios, motion, page behaviour |
-| `tests/` | Unit and browser tests |
+| `tests/` | Unit tests, browser tests and the benchmark |
+| `film/` | Shots, app filming, titles, music and editing |
+| `MATHUR_AURELIS_PROMO/` | The finished film, covers, benchmark report, captions and notes |
 | `docs/` | [Brand guide](docs/brand-guide.pdf), [drawings](docs/drawings/drawing-sheet.pdf), [sizes](docs/spec.json), [design spec](docs/design-spec.md), [research](docs/research-register.md), [credits](docs/credits.md) |
 
 After a change to the car, `node scripts/make-docs.mjs` updates the sizes, drawings, brand guide and test report.
@@ -98,13 +114,14 @@ After a change to the car, `node scripts/make-docs.mjs` updates the sizes, drawi
 
 - Parts that share a material are drawn together: about 86 draw calls for a car of roughly 530,000 triangles.
 - Nothing is drawn while the picture is still.
-- Cabin and engine load after the exterior is on screen.
+- The loading screen is part of the page itself, and the page asks for the car before the program has arrived.
+- Cabin and engine load after the exterior is on screen. Their materials are prepared in the background, so the page never freezes.
 - Three quality levels. "Automatic" lowers resolution first and detail second if a device struggles. It recognises battery savers that limit the browser to 30 frames a second and keeps the detail.
 
 ## Known limits
 
-- Phone results come from Chrome's phone emulation, not a real phone.
+- Phone test results come from Chrome's phone emulation. The owner found the car smooth on their own phone, but no frame times were recorded there.
 - The centre rear seat is narrow, about 250 mm wide.
 - Some hidden parts overlap by a few millimetres. You may notice it in see-through or exploded views.
 - Seat frames, airbags and display electronics are not modelled.
-- Drei was considered but is not included. The one helper that fitted, preparing materials ahead of time, made no measurable difference.
+- Drei was considered but is not included. The programs for paint, glass and leather are prepared in the background with a few lines of the project's own code.

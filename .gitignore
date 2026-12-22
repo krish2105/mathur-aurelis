@@ -8,3 +8,8 @@ build/
 .DS_Store
 __pycache__/
 docs/source/.*.html
+
+# too big for GitHub: the archive master and raw footage stay on the computer that made them
+MATHUR_AURELIS_PROMO/video/*ARCHIVAL_MASTER*
+MATHUR_AURELIS_PROMO/footage/
+MATHUR_AURELIS_PROMO/video/*.log*

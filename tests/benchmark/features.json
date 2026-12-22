@@ -1,0 +1,248 @@
+[
+ {
+  "area": "Exterior",
+  "feature": "Turn and zoom the car",
+  "state": "Tested",
+  "evidence": "Dragging turns the car and the mouse wheel zooms"
+ },
+ {
+  "area": "Exterior",
+  "feature": "18 factory paints",
+  "state": "Tested",
+  "evidence": "Each of the 18 paints changes the car on screen"
+ },
+ {
+  "area": "Exterior",
+  "feature": "8 paint finishes",
+  "state": "Tested",
+  "evidence": "Eight finishes of one colour all look different"
+ },
+ {
+  "area": "Exterior",
+  "feature": "Mix any colour (HEX, RGB, HSV)",
+  "state": "Tested",
+  "evidence": "HEX, RGB and HSV fields agree for #284C7D"
+ },
+ {
+  "area": "Exterior",
+  "feature": "Two-tone paint and accents",
+  "state": "Tested",
+  "evidence": "Roof, mirror caps and accents take their own paint"
+ },
+ {
+  "area": "Exterior",
+  "feature": "Paint one panel",
+  "state": "Tested",
+  "evidence": "One panel can be painted by itself"
+ },
+ {
+  "area": "Exterior",
+  "feature": "4 wheel designs",
+  "state": "Tested",
+  "evidence": "Four wheel designs swap the wheel shape"
+ },
+ {
+  "area": "Exterior",
+  "feature": "Brake caliper colours",
+  "state": "Tested",
+  "evidence": "Brake calipers: 6 choices, each changes the car"
+ },
+ {
+  "area": "Exterior",
+  "feature": "Brightwork choices",
+  "state": "Tested",
+  "evidence": "Brightwork: 4 choices, each changes the car"
+ },
+ {
+  "area": "Interior",
+  "feature": "8 leathers, 5 areas",
+  "state": "Tested",
+  "evidence": "Seat leather: 8 choices, each changes the car"
+ },
+ {
+  "area": "Interior",
+  "feature": "Trim, stitching, carpet, headliner",
+  "state": "Tested",
+  "evidence": "Trim: 8 choices, each changes the car"
+ },
+ {
+  "area": "Interior",
+  "feature": "Ambient light",
+  "state": "Tested",
+  "evidence": "Ambient light: 6 choices, each changes the car"
+ },
+ {
+  "area": "Interior",
+  "feature": "Ready-made cabins",
+  "state": "Tested",
+  "evidence": "The ready-made cabins draw different cabins"
+ },
+ {
+  "area": "Explore",
+  "feature": "Click a part for its description",
+  "state": "Tested",
+  "evidence": "All 250 selectable parts open an information panel and move the camera"
+ },
+ {
+  "area": "Explore",
+  "feature": "Search the parts",
+  "state": "Tested",
+  "evidence": "Search finds the turbocharger"
+ },
+ {
+  "area": "Explore",
+  "feature": "Hide a part or show it alone",
+  "state": "Tested",
+  "evidence": "\"Show on its own\" leaves one part"
+ },
+ {
+  "area": "Explore",
+  "feature": "Doors, bonnet, boot and roof open",
+  "state": "Tested",
+  "evidence": "14 hinged and sliding parts open, and close exactly where they started"
+ },
+ {
+  "area": "Explore",
+  "feature": "Steering and spinning wheels",
+  "state": "Tested",
+  "evidence": "Steering turns the front wheels only"
+ },
+ {
+  "area": "Explore",
+  "feature": "Working lamps and indicators",
+  "state": "Tested",
+  "evidence": "Headlights and brake lights switch on and off"
+ },
+ {
+  "area": "Explore",
+  "feature": "5 exploded views with labels",
+  "state": "Tested",
+  "evidence": "Whole car: 250 parts stand apart inside the picture, with 14 labels"
+ },
+ {
+  "area": "Explore",
+  "feature": "Building animation",
+  "state": "Tested",
+  "evidence": "The building animation runs and finishes"
+ },
+ {
+  "area": "Explore",
+  "feature": "8 studios",
+  "state": "Tested",
+  "evidence": "Eight studios draw eight different pictures"
+ },
+ {
+  "area": "Story",
+  "feature": "10-section scroll story",
+  "state": "Tested",
+  "evidence": "Ten sections each draw a different picture"
+ },
+ {
+  "area": "Story",
+  "feature": "Return to the same section",
+  "state": "Tested",
+  "evidence": "The way back returns to the same section"
+ },
+ {
+  "area": "Saving",
+  "feature": "Save, load and delete cars",
+  "state": "Tested",
+  "evidence": "A saved car loads"
+ },
+ {
+  "area": "Saving",
+  "feature": "Compare two cars",
+  "state": "Tested",
+  "evidence": "A saved car can be compared, listing what differs"
+ },
+ {
+  "area": "Saving",
+  "feature": "Export and import a car",
+  "state": "Tested",
+  "evidence": "An exported car comes back exactly"
+ },
+ {
+  "area": "Saving",
+  "feature": "Undo and redo",
+  "state": "Tested",
+  "evidence": "Undo and redo step through paints"
+ },
+ {
+  "area": "Care",
+  "feature": "Phone and tablet layout",
+  "state": "Tested",
+  "evidence": "Configurator fits the screen"
+ },
+ {
+  "area": "Care",
+  "feature": "Menus fit every window",
+  "state": "Tested",
+  "evidence": "The \"Open\" menu opens fully on the screen"
+ },
+ {
+  "area": "Care",
+  "feature": "3 quality levels",
+  "state": "Tested",
+  "evidence": "Performance draws under half the triangles of High"
+ },
+ {
+  "area": "Care",
+  "feature": "Help when 3D is off or a file fails",
+  "state": "Tested",
+  "evidence": "\"Try again\" loads the missing part"
+ },
+ {
+  "area": "Care",
+  "feature": "Less movement on request",
+  "state": "Tested",
+  "evidence": "With reduced motion the camera cuts instead of flying"
+ },
+ {
+  "area": "Care",
+  "feature": "Safari and Firefox",
+  "state": "Built, not fully verified",
+  "evidence": "Uses only standard features, but every check here ran in Chrome"
+ },
+ {
+  "area": "Care",
+  "feature": "Screen reader journey",
+  "state": "Built, not fully verified",
+  "evidence": "Every control has a name and can be reached with Tab. Nobody has completed a full journey with a screen reader"
+ },
+ {
+  "area": "Care",
+  "feature": "Speed on real phones",
+  "state": "Built, not fully verified",
+  "evidence": "The owner found it smooth on their phone. No frame times were recorded on a phone"
+ },
+ {
+  "area": "Engineering",
+  "feature": "Engine, gearbox and chassis internals",
+  "state": "Illustration only",
+  "evidence": "Shapes and descriptions are drawn to be believable. Nothing is engineered or simulated"
+ },
+ {
+  "area": "Engineering",
+  "feature": "Power, weight and range figures",
+  "state": "Illustration only",
+  "evidence": "Invented concept values, marked as such in the app"
+ },
+ {
+  "area": "Engineering",
+  "feature": "Dashboard screens",
+  "state": "Illustration only",
+  "evidence": "The screens show moving pictures. They cannot be used"
+ },
+ {
+  "area": "Engineering",
+  "feature": "Sound inside the app",
+  "state": "Not built",
+  "evidence": "The film has sound, the app has none"
+ },
+ {
+  "area": "Saving",
+  "feature": "Shareable web link for a saved car",
+  "state": "Not built",
+  "evidence": "Cars are saved in the browser or as a file"
+ }
+]
