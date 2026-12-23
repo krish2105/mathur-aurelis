@@ -10,16 +10,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline import MAIN, CUT, FPS
 W, H = 1440, 2560; T = dict(main=MAIN, cut30=CUT)[sys.argv[1]]; FOOT, TITLES, SOUND, OUT = sys.argv[2:6]; part = next((a[7:] for a in sys.argv if a.startswith('frames=')), None)
 A, B = map(int, part.split('-')) if part else (0, T['frames'])
-BLEND = {c: 8 for c in T['chapters']}                      # chapters melt into each other over 8 frames; everything else is a straight cut
-LOOK = {'teaser': dict(), 'default': dict()}
+BLEND = {min((s['start'] for s in T['shots']), key=lambda x: abs(x - c)): 8 for c in T['chapters']}                   # chapters melt into each other over 8 frames; everything else is a straight cut
+WARM = np.array([1.085, 1.045, .985], np.float32)        # the Blender studio is a little cooler and darker than the app's: this brings both whites together
+INSIDE = np.array([.965, 1., 1.105], np.float32)       # lamps in the cabin are warm: this keeps ivory leather ivory
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); vig = 1 - .20 * np.clip(((xx / W - .5) / .74) ** 2 + ((yy / H - .46) / .70) ** 2, 0, 1.4) ** 1.5; vig = vig[..., None].astype(np.float32); del yy, xx
 titles = json.load(open(os.path.join(TITLES, 'list.json')))
 
+@lru_cache
 def clip_len(name):
     d = os.path.join(FOOT, name)
     if os.path.isdir(d): n = sorted(int(f[:-4]) for f in os.listdir(d) if f.endswith('.png')); assert n[-1] - n[0] + 1 == len(n), f'{name} has gaps'; return n[0], n[-1]
     return 0, int(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', d + '.mp4'], capture_output=True, text=True).stdout.strip().strip(',')) - 1
-LEN = {s['clip']: clip_len(s['clip']) for s in T['shots']}
 
 class Clip:
     """Frames of one app clip, read in order."""
@@ -33,13 +34,15 @@ class Clip:
 open_clips = {}
 def picture(shot, f):
     """Frame f of the film from this shot, 0 to 1."""
-    name, i = shot['clip'], shot['first'] + f - shot['start']; i = max(LEN[name][0], min(LEN[name][1], i)); d = os.path.join(FOOT, name)
+    name, i = shot['clip'], shot['first'] + f - shot['start']; lo, hi = clip_len(name); i = max(lo, min(hi, i)); d = os.path.join(FOOT, name)
     if os.path.isdir(d): return np.asarray(Image.open(f'{d}/{i:04d}.png').convert('RGB'), np.float32) / 255
     k = (name, shot['start'])
     if k not in open_clips: open_clips[k] = Clip(name, i)
     return open_clips[k].get(i)
 def grade(x, name):
     """One look for both sources: a soft shoulder keeps the white paint from burning out, shadows stay open and slightly warm."""
+    if name in ('cabin', 'seats', 'rear'): x = x * INSIDE
+    elif os.path.isdir(os.path.join(FOOT, name)): x = x * WARM
     y = x @ np.array([.2126, .7152, .0722], np.float32); y = y[..., None]
     x = y + (x - y) * 1.05; hi = .80; x = np.where(x > hi, hi + (1 - hi) * np.tanh((x - hi) / (1 - hi) * .92) / np.tanh(1.5), x)
     x = x + .045 * (x - .42) * (1 - np.abs(2 * x - 1)) * 2; return x * np.array([1.004, 1., .992], np.float32)
@@ -58,7 +61,8 @@ def piece(job):
     """Each worker makes one stretch of the film without losses; the stretches are joined and encoded once."""
     n, a, b, path = job; ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb48le', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv422p10le', '-c:v', 'prores_ks', '-profile:v', '3', '-vendor', 'apl0', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', path], stdin=subprocess.PIPE)
     for f in range(a, b): ff.stdin.write(frame(f))
-    ff.stdin.close(); ff.wait(); return path
+    for c in open_clips.values(): c.p.kill()      # stop reading clips the film doesn't use to the end
+    open_clips.clear(); ff.stdin.close(); assert ff.wait() == 0, path; return path
 if __name__ == '__main__':
     tmp = OUT + '.parts'; os.makedirs(tmp, exist_ok=True); k = int(os.environ.get('WORKERS', 4)); e = np.linspace(A, B, k + 1).astype(int)
     with ProcessPoolExecutor(k) as ex: parts = list(ex.map(piece, [(i, e[i], e[i + 1], f'{tmp}/{i}.mov') for i in range(k)]))

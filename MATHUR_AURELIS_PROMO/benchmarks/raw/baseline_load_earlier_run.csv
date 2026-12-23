@@ -1,0 +1,23 @@
+network,cache,trial,first_paint_ms,largest_paint_ms,car_visible_ms,interactive_ms,cabin_ready_ms,everything_ms,models_ms,textures_ms,longest_task_ms,blocked_ms,transferred_mb
+This computer,cold,1,88,88,369,369,410,533,321,257,117,67,3.97
+This computer,warm,1,40,40,278,278,310,407,274,220,97,47,0.00
+This computer,cold,2,72,72,349,349,392,511,304,243,105,55,3.97
+This computer,warm,2,48,48,279,279,314,415,280,223,97,47,0.00
+This computer,cold,3,76,76,358,358,393,509,312,235,101,51,3.97
+This computer,warm,3,32,32,276,276,313,413,276,223,96,46,0.00
+This computer,cold,4,84,84,369,369,406,521,312,248,79,29,3.97
+This computer,warm,4,36,36,295,295,330,430,289,235,70,20,0.00
+This computer,cold,5,76,76,353,353,389,509,296,233,105,55,3.97
+This computer,warm,5,40,40,284,284,316,415,273,221,97,47,0.00
+This computer,cold,6,76,76,363,363,403,523,298,238,104,54,3.97
+This computer,warm,6,40,40,298,298,336,428,288,238,101,51,0.00
+10 megabits a second,cold,1,520,520,1792,1792,2639,3628,3008,2347,64,14,3.97
+10 megabits a second,warm,1,92,92,378,469,418,511,315,316,66,17,0.00
+10 megabits a second,cold,2,512,512,1776,1776,2614,3594,2989,2334,66,16,3.97
+10 megabits a second,warm,2,92,92,346,346,378,461,287,288,101,51,0.00
+10 megabits a second,cold,3,504,504,1775,1775,2611,3590,2986,2330,65,15,3.97
+10 megabits a second,warm,3,88,88,366,366,399,502,295,300,64,14,0.00
+10 megabits a second,cold,4,516,516,1783,1783,2619,3600,2989,2332,66,16,3.97
+10 megabits a second,warm,4,88,88,352,352,384,489,304,284,96,46,0.00
+10 megabits a second,cold,5,568,568,1849,1849,2686,3677,3004,2345,76,47,3.97
+10 megabits a second,warm,5,88,88,365,365,394,503,302,306,65,15,0.00

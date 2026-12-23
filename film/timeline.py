@@ -17,8 +17,8 @@ EVENTS = {
 }
 MAIN = dict(name='main', frames=1800,
     shots=lay([('teaser', 0, 4), ('reveal', 0, 7), ('grille', 2, 2), ('lamp', 2, 2), ('shoulder', 2, 2), ('wheel', 2, 2), ('tail', 4, 2), ('tap_light', 0, 4), ('tap_wheel', 0, 2.5), ('tap_door', 0, 2.5), ('tap_dash', 0, 2.5),
-        ('doors', 0, 2.5), ('cabin', 0, 2.5), ('seats', 0, 2), ('rear', 0, 2), ('paint', 0, 11), ('engine', 0, 2.5), ('explode', 0, 5.5), ('scroll', 0, 8), ('xray', 0, 8), ('hero', 0, 9.3)]),
-    titles=[('vision', 30, 80), ('brand', 104, 226), ('explore', 455, 620), ('journey', 748, 868), ('colour', 880, 1094), ('surface', 1112, 1262), ('world', 1282, 1376), ('numbers', 1446, 1602), ('end', 1640, 1800)],
+        ('doors', 0, 2.5), ('cabin', 0, 2.5), ('seats', 0, 2), ('rear', 0, 2), ('paint', 0, 11), ('engine', 0, 2.5), ('explode', 0, 5.5), ('scroll_a', 0, 4), ('scroll_b', 0, 1.5), ('scroll_c', 0, 2.5), ('xray', 0, 8), ('hero', 0, 9.3)]),
+    titles=[('vision', 30, 80), ('brand', 104, 226), ('explore', 452, 542), ('journey', 748, 868), ('colour', 880, 1094), ('surface', 1112, 1262), ('world', 1277, 1336), ('numbers', 1446, 1602), ('end', 1640, 1800)],
     voice=[('introducing', 92), ('every', 268), ('explored', 448), ('journey', 700), ('choose', 878), ('create', 1016), ('beneath', 1106), ('world', 1284), ('realtime', 1448), ('experience', 1622), ('created', 1712)],
     chapters=[84, 231, 441, 683, 872, 1103, 1271, 1439, 1607], pulse=(441, 1439))
 CUT = dict(name='cut30', frames=900,

@@ -1140,9 +1140,118 @@ z
     <g id="ytick_7">
      <g id="line2d_17"/>
      <g id="text_12">
-      <!-- Longest freeze while loading -->
-      <g style="fill: #1b1815" transform="translate(101.504141 296.277696) scale(0.115 -0.115)">
+      <!-- Longest pause while loading -->
+      <g style="fill: #1b1815" transform="translate(102.828437 296.277696) scale(0.115 -0.115)">
        <defs>
+        <path id="HankenGrotesk-Regular-6a" d="M 448 -1306 
+L 448 3155 
+L 1030 3155 
+L 1030 2227 
+L 851 2323 
+Q 934 2611 1100 2809 
+Q 1267 3008 1500 3107 
+Q 1734 3206 2022 3206 
+Q 2451 3206 2771 2992 
+Q 3091 2778 3267 2410 
+Q 3443 2042 3443 1574 
+Q 3443 1082 3251 714 
+Q 3059 346 2736 147 
+Q 2413 -51 2022 -51 
+Q 1728 -51 1494 54 
+Q 1261 160 1101 355 
+Q 941 550 870 806 
+L 1030 928 
+L 1030 -1306 
+L 448 -1306 
+z
+M 1914 480 
+Q 2189 480 2403 617 
+Q 2618 755 2736 1001 
+Q 2854 1248 2854 1574 
+Q 2854 1901 2736 2147 
+Q 2618 2394 2403 2531 
+Q 2189 2669 1914 2669 
+Q 1632 2669 1424 2531 
+Q 1216 2394 1097 2147 
+Q 979 1901 979 1574 
+Q 979 1248 1097 1001 
+Q 1216 755 1424 617 
+Q 1632 480 1914 480 
+z
+" transform="scale(0.015625)"/>
+        <path id="HankenGrotesk-Regular-71" d="M 1523 -51 
+Q 1171 -51 921 86 
+Q 672 224 541 496 
+Q 410 768 410 1165 
+L 410 3155 
+L 992 3155 
+L 992 1357 
+Q 992 1056 1065 854 
+Q 1139 653 1296 553 
+Q 1453 454 1690 454 
+Q 1952 454 2128 585 
+Q 2304 717 2393 979 
+Q 2483 1242 2483 1638 
+L 2483 3155 
+L 3066 3155 
+L 3066 0 
+L 2483 0 
+L 2483 672 
+L 2611 666 
+Q 2477 307 2185 128 
+Q 1894 -51 1523 -51 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#HankenGrotesk-Regular-1f"/>
+       <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(48.6875 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-60" transform="translate(106.28125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-50" transform="translate(161.28125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(211.875 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(265.875 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(312.875 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(347.78125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-6a" transform="translate(373.78125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-3d" transform="translate(432.28125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-71" transform="translate(486.375 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(541.375 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(588.375 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(642.375 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-77" transform="translate(668.375 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-51" transform="translate(743.28125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-52" transform="translate(798.28125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-5d" transform="translate(821.1875 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(847.890625 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(901.890625 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-5d" transform="translate(927.890625 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(954.59375 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-3d" transform="translate(1012.1875 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-48" transform="translate(1066.28125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-52" transform="translate(1124.78125 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-60" transform="translate(1147.6875 0)"/>
+       <use xlink:href="#HankenGrotesk-Regular-50" transform="translate(1202.6875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18"/>
+     <g id="text_13">
+      <!-- Finishing a frame, median of 10 scenes -->
+      <g style="fill: #1b1815" transform="translate(48.568203 327.061544) scale(0.115 -0.115)">
+       <defs>
+        <path id="HankenGrotesk-Regular-14" d="M 493 0 
+L 493 4461 
+L 3430 4461 
+L 3430 3917 
+L 1101 3917 
+L 1101 2547 
+L 3117 2547 
+L 3117 2003 
+L 1101 2003 
+L 1101 0 
+L 493 0 
+z
+" transform="scale(0.015625)"/>
         <path id="HankenGrotesk-Regular-4f" d="M 704 0 
 L 704 2701 
 L 64 2701 
@@ -1165,72 +1274,6 @@ L 2016 2701
 L 1286 2701 
 L 1286 0 
 L 704 0 
-z
-" transform="scale(0.015625)"/>
-        <path id="HankenGrotesk-Regular-7c" d="M 237 0 
-L 237 410 
-L 2189 2822 
-L 2221 2682 
-L 320 2682 
-L 320 3155 
-L 2758 3155 
-L 2758 2720 
-L 819 294 
-L 794 480 
-L 2746 480 
-L 2746 0 
-L 237 0 
-z
-" transform="scale(0.015625)"/>
-       </defs>
-       <use xlink:href="#HankenGrotesk-Regular-1f"/>
-       <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(48.6875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-60" transform="translate(106.28125 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-50" transform="translate(161.28125 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(211.875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(265.875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(312.875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(347.78125 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-4f" transform="translate(373.78125 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-6d" transform="translate(407.484375 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(445.6875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(499.6875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-7c" transform="translate(553.6875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(599.890625 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(653.890625 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-77" transform="translate(679.890625 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-51" transform="translate(754.796875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-52" transform="translate(809.796875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-5d" transform="translate(832.703125 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-4a" transform="translate(859.40625 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(913.40625 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-5d" transform="translate(939.40625 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(966.109375 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-3d" transform="translate(1023.703125 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-48" transform="translate(1077.796875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-52" transform="translate(1136.296875 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-60" transform="translate(1159.203125 0)"/>
-       <use xlink:href="#HankenGrotesk-Regular-50" transform="translate(1214.203125 0)"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_8">
-     <g id="line2d_18"/>
-     <g id="text_13">
-      <!-- Finishing a frame, median of 10 scenes -->
-      <g style="fill: #1b1815" transform="translate(48.568203 327.061544) scale(0.115 -0.115)">
-       <defs>
-        <path id="HankenGrotesk-Regular-14" d="M 493 0 
-L 493 4461 
-L 3430 4461 
-L 3430 3917 
-L 1101 3917 
-L 1101 2547 
-L 3117 2547 
-L 3117 2003 
-L 1101 2003 
-L 1101 0 
-L 493 0 
 z
 " transform="scale(0.015625)"/>
        </defs>
@@ -1280,44 +1323,6 @@ z
      <g id="text_14">
       <!-- Click response, median of 10 actions -->
       <g style="fill: #1b1815" transform="translate(57.964062 357.845392) scale(0.115 -0.115)">
-       <defs>
-        <path id="HankenGrotesk-Regular-6a" d="M 448 -1306 
-L 448 3155 
-L 1030 3155 
-L 1030 2227 
-L 851 2323 
-Q 934 2611 1100 2809 
-Q 1267 3008 1500 3107 
-Q 1734 3206 2022 3206 
-Q 2451 3206 2771 2992 
-Q 3091 2778 3267 2410 
-Q 3443 2042 3443 1574 
-Q 3443 1082 3251 714 
-Q 3059 346 2736 147 
-Q 2413 -51 2022 -51 
-Q 1728 -51 1494 54 
-Q 1261 160 1101 355 
-Q 941 550 870 806 
-L 1030 928 
-L 1030 -1306 
-L 448 -1306 
-z
-M 1914 480 
-Q 2189 480 2403 617 
-Q 2618 755 2736 1001 
-Q 2854 1248 2854 1574 
-Q 2854 1901 2736 2147 
-Q 2618 2394 2403 2531 
-Q 2189 2669 1914 2669 
-Q 1632 2669 1424 2531 
-Q 1216 2394 1097 2147 
-Q 979 1901 979 1574 
-Q 979 1248 1097 1001 
-Q 1216 755 1424 617 
-Q 1632 480 1914 480 
-z
-" transform="scale(0.015625)"/>
-       </defs>
        <use xlink:href="#HankenGrotesk-Regular-b"/>
        <use xlink:href="#HankenGrotesk-Regular-5d" transform="translate(70.5 0)"/>
        <use xlink:href="#HankenGrotesk-Regular-52" transform="translate(97.203125 0)"/>
@@ -1360,48 +1365,48 @@ z
    </g>
    <g id="patch_3">
     <path d="M 639.431133 112.289216 
-L 408.233934 112.289216 
-L 408.233934 99.36 
+L 411.080274 112.289216 
+L 411.080274 99.36 
 L 639.431133 99.36 
 z
 " clip-path="url(#p5facbdc52a)" style="fill: #b0843a"/>
    </g>
    <g id="patch_4">
     <path d="M 639.431133 143.073064 
-L 610.04317 143.073064 
-L 610.04317 130.143848 
+L 610.822915 143.073064 
+L 610.822915 130.143848 
 L 639.431133 130.143848 
 z
 " clip-path="url(#p5facbdc52a)" style="fill: #b0843a"/>
    </g>
    <g id="patch_5">
     <path d="M 639.431133 173.856912 
-L 629.269952 173.856912 
-L 629.269952 160.927696 
+L 629.696566 173.856912 
+L 629.696566 160.927696 
 L 639.431133 160.927696 
 z
 " clip-path="url(#p5facbdc52a)" style="fill: #b0843a"/>
    </g>
    <g id="patch_6">
     <path d="M 639.431133 204.64076 
-L 585.039087 204.64076 
-L 585.039087 191.711544 
+L 598.959858 204.64076 
+L 598.959858 191.711544 
 L 639.431133 191.711544 
 z
 " clip-path="url(#p5facbdc52a)" style="fill: #b0843a"/>
    </g>
    <g id="patch_7">
     <path d="M 639.431133 235.424608 
-L 578.757835 235.424608 
-L 578.757835 222.495392 
+L 580.308881 235.424608 
+L 580.308881 222.495392 
 L 639.431133 222.495392 
 z
 " clip-path="url(#p5facbdc52a)" style="fill: #b0843a"/>
    </g>
    <g id="patch_8">
     <path d="M 639.431133 266.208456 
-L 585.829333 266.208456 
-L 585.829333 253.27924 
+L 536.473117 266.208456 
+L 536.473117 253.27924 
 L 639.431133 253.27924 
 z
 " clip-path="url(#p5facbdc52a)" style="fill: #b0843a"/>
@@ -1436,17 +1441,8 @@ L 639.431133 86.4
 " clip-path="url(#p5facbdc52a)" style="fill: none; stroke: #645d55; stroke-linecap: square"/>
    </g>
    <g id="text_15">
-    <!-- -70% -->
-    <g style="fill: #1b1815" transform="translate(378.082298 109.832358) scale(0.115 -0.115)">
-     <use xlink:href="#HankenGrotesk-Regular-bb"/>
-     <use xlink:href="#HankenGrotesk-Regular-8b" transform="translate(32.703125 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(88.703125 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-f0" transform="translate(144.703125 0)"/>
-    </g>
-   </g>
-   <g id="text_16">
-    <!-- 516 to 154 ms -->
-    <g style="fill: #645d55" transform="translate(721.119964 109.658108) scale(0.11 -0.11)">
+    <!-- -69% -->
+    <g style="fill: #1b1815" transform="translate(380.928637 109.832358) scale(0.115 -0.115)">
      <defs>
       <path id="HankenGrotesk-Regular-8a" d="M 2362 4461 
 L 1222 2662 
@@ -1482,47 +1478,6 @@ Q 2387 2170 2169 2291
 Q 1952 2413 1677 2413 
 z
 " transform="scale(0.015625)"/>
-      <path id="HankenGrotesk-Regular-88" d="M 2195 0 
-L 2195 1062 
-L 96 1062 
-L 96 1517 
-L 2246 4461 
-L 2778 4461 
-L 2778 1606 
-L 3494 1606 
-L 3494 1062 
-L 2778 1062 
-L 2778 0 
-L 2195 0 
-z
-M 576 1402 
-L 538 1606 
-L 2195 1606 
-L 2195 3821 
-L 2266 3770 
-L 576 1402 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#HankenGrotesk-Regular-89"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(112 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(168 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(194 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(227.90625 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(285.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(311.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(367.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-88" transform="translate(423.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(479.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(505.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(588.5 0)"/>
-    </g>
-   </g>
-   <g id="text_17">
-    <!-- -9% -->
-    <g style="fill: #1b1815" transform="translate(586.331533 140.616206) scale(0.115 -0.115)">
-     <defs>
       <path id="HankenGrotesk-Regular-8d" d="M 1107 0 
 L 2240 1798 
 L 2310 1709 
@@ -1559,13 +1514,14 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#HankenGrotesk-Regular-bb"/>
-     <use xlink:href="#HankenGrotesk-Regular-8d" transform="translate(32.703125 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-f0" transform="translate(88.703125 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(32.703125 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8d" transform="translate(88.703125 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-f0" transform="translate(144.703125 0)"/>
     </g>
    </g>
-   <g id="text_18">
-    <!-- 1783 to 1624 ms -->
-    <g style="fill: #645d55" transform="translate(708.799964 140.441956) scale(0.11 -0.11)">
+   <g id="text_16">
+    <!-- 508 to 156 ms -->
+    <g style="fill: #645d55" transform="translate(721.119964 109.658108) scale(0.11 -0.11)">
      <defs>
       <path id="HankenGrotesk-Regular-8c" d="M 1792 -51 
 Q 1389 -51 1030 99 
@@ -1615,6 +1571,77 @@ Q 1043 2963 1254 2777
 Q 1466 2592 1805 2592 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#HankenGrotesk-Regular-89"/>
+     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(56 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8c" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(168 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(194 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(227.90625 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(285.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(311.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(367.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(423.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(479.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(505.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(588.5 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- -9% -->
+    <g style="fill: #1b1815" transform="translate(587.111278 140.616206) scale(0.115 -0.115)">
+     <use xlink:href="#HankenGrotesk-Regular-bb"/>
+     <use xlink:href="#HankenGrotesk-Regular-8d" transform="translate(32.703125 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-f0" transform="translate(88.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- 1774 to 1620 ms -->
+    <g style="fill: #645d55" transform="translate(708.799964 140.441956) scale(0.11 -0.11)">
+     <defs>
+      <path id="HankenGrotesk-Regular-88" d="M 2195 0 
+L 2195 1062 
+L 96 1062 
+L 96 1517 
+L 2246 4461 
+L 2778 4461 
+L 2778 1606 
+L 3494 1606 
+L 3494 1062 
+L 2778 1062 
+L 2778 0 
+L 2195 0 
+z
+M 576 1402 
+L 538 1606 
+L 2195 1606 
+L 2195 3821 
+L 2266 3770 
+L 576 1402 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#HankenGrotesk-Regular-85"/>
+     <use xlink:href="#HankenGrotesk-Regular-8b" transform="translate(56 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8b" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-88" transform="translate(168 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(224 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(250 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(283.90625 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(341.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(367.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(423.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(479.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(535.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(591.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(617.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(700.5 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- -3% -->
+    <g style="fill: #1b1815" transform="translate(605.98493 171.400054) scale(0.115 -0.115)">
+     <defs>
       <path id="HankenGrotesk-Regular-87" d="M 1760 -51 
 Q 1274 -51 915 125 
 Q 557 301 355 621 
@@ -1660,38 +1687,18 @@ Q 2234 -51 1760 -51
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#HankenGrotesk-Regular-85"/>
-     <use xlink:href="#HankenGrotesk-Regular-8b" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8c" transform="translate(112 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(168 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(224 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(250 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(283.90625 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(341.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(367.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(423.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(479.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-88" transform="translate(535.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(591.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(617.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(700.5 0)"/>
-    </g>
-   </g>
-   <g id="text_19">
-    <!-- -3% -->
-    <g style="fill: #1b1815" transform="translate(605.558315 171.400054) scale(0.115 -0.115)">
      <use xlink:href="#HankenGrotesk-Regular-bb"/>
      <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(32.703125 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-f0" transform="translate(88.703125 0)"/>
     </g>
    </g>
    <g id="text_20">
-    <!-- 3600 to 3489 ms -->
+    <!-- 3589 to 3483 ms -->
     <g style="fill: #645d55" transform="translate(708.799964 171.225804) scale(0.11 -0.11)">
      <use xlink:href="#HankenGrotesk-Regular-87"/>
-     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(112 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(168 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(56 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8c" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8d" transform="translate(168 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(224 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(250 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(283.90625 0)"/>
@@ -1699,34 +1706,34 @@ z
      <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(367.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-88" transform="translate(423.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-8c" transform="translate(479.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8d" transform="translate(535.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(535.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(591.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(617.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(700.5 0)"/>
     </g>
    </g>
    <g id="text_21">
-    <!-- -17% -->
-    <g style="fill: #1b1815" transform="translate(554.88745 202.183902) scale(0.115 -0.115)">
+    <!-- -12% -->
+    <g style="fill: #1b1815" transform="translate(568.808221 202.183902) scale(0.115 -0.115)">
      <use xlink:href="#HankenGrotesk-Regular-bb"/>
      <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(32.703125 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8b" transform="translate(88.703125 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(88.703125 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-f0" transform="translate(144.703125 0)"/>
     </g>
    </g>
    <g id="text_22">
-    <!-- 361 to 301 ms -->
+    <!-- 314 to 275 ms -->
     <g style="fill: #645d55" transform="translate(721.119964 202.009652) scale(0.11 -0.11)">
      <use xlink:href="#HankenGrotesk-Regular-87"/>
-     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(56 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-88" transform="translate(112 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(168 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(194 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(227.90625 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(285.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(311.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(367.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(423.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(311.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8b" transform="translate(367.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(423.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(479.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(505.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(588.5 0)"/>
@@ -1734,7 +1741,7 @@ z
    </g>
    <g id="text_23">
     <!-- -18% -->
-    <g style="fill: #1b1815" transform="translate(548.606198 232.96775) scale(0.115 -0.115)">
+    <g style="fill: #1b1815" transform="translate(550.157245 232.96775) scale(0.115 -0.115)">
      <use xlink:href="#HankenGrotesk-Regular-bb"/>
      <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(32.703125 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-8c" transform="translate(88.703125 0)"/>
@@ -1742,17 +1749,17 @@ z
     </g>
    </g>
    <g id="text_24">
-    <!-- 516 to 421 ms -->
+    <!-- 452 to 371 ms -->
     <g style="fill: #645d55" transform="translate(721.119964 232.7935) scale(0.11 -0.11)">
-     <use xlink:href="#HankenGrotesk-Regular-89"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-88"/>
+     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(56 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(112 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(168 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(194 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(227.90625 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(285.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-88" transform="translate(311.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(367.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(311.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8b" transform="translate(367.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(423.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(479.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(505.5 0)"/>
@@ -1760,27 +1767,27 @@ z
     </g>
    </g>
    <g id="text_25">
-    <!-- -16% -->
-    <g style="fill: #1b1815" transform="translate(555.677696 263.751598) scale(0.115 -0.115)">
+    <!-- -31% -->
+    <g style="fill: #1b1815" transform="translate(506.32148 263.751598) scale(0.115 -0.115)">
      <use xlink:href="#HankenGrotesk-Regular-bb"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(32.703125 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(88.703125 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(32.703125 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(88.703125 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-f0" transform="translate(144.703125 0)"/>
     </g>
    </g>
    <g id="text_26">
-    <!-- 415 to 348 ms -->
+    <!-- 383 to 263 ms -->
     <g style="fill: #645d55" transform="translate(721.119964 263.577348) scale(0.11 -0.11)">
-     <use xlink:href="#HankenGrotesk-Regular-88"/>
-     <use xlink:href="#HankenGrotesk-Regular-85" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-87"/>
+     <use xlink:href="#HankenGrotesk-Regular-8c" transform="translate(56 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(112 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(168 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(194 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(227.90625 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(285.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(311.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-88" transform="translate(367.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-8c" transform="translate(423.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(311.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(367.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(423.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(479.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(505.5 0)"/>
      <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(588.5 0)"/>
@@ -1797,19 +1804,18 @@ z
     </g>
    </g>
    <g id="text_28">
-    <!-- 105 to 0 ms -->
-    <g style="fill: #645d55" transform="translate(733.439964 294.361196) scale(0.11 -0.11)">
-     <use xlink:href="#HankenGrotesk-Regular-85"/>
-     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(112 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(168 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(194 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(227.90625 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(285.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(311.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(367.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(393.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(476.5 0)"/>
+    <!-- 96 to 0 ms -->
+    <g style="fill: #645d55" transform="translate(739.599964 294.361196) scale(0.11 -0.11)">
+     <use xlink:href="#HankenGrotesk-Regular-8d"/>
+     <use xlink:href="#HankenGrotesk-Regular-8a" transform="translate(56 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(138 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(171.90625 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(229.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-84" transform="translate(255.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(311.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(337.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(420.5 0)"/>
     </g>
    </g>
    <g id="text_29">
@@ -1874,19 +1880,23 @@ z
     </g>
    </g>
    <g id="text_32">
-    <!-- 22 to 23 ms -->
-    <g style="fill: #645d55" transform="translate(733.439964 355.928892) scale(0.11 -0.11)">
+    <!-- 22.2 to 22.5 ms -->
+    <g style="fill: #645d55" transform="translate(715.839964 355.928892) scale(0.11 -0.11)">
      <use xlink:href="#HankenGrotesk-Regular-86"/>
      <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(56 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(112 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(138 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(171.90625 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(229.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(255.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-87" transform="translate(311.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(367.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(393.5 0)"/>
-     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(476.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-ac" transform="translate(112 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(136 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(192 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-70" transform="translate(218 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-62" transform="translate(251.90625 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(309.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(335.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-86" transform="translate(391.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-ac" transform="translate(447.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-89" transform="translate(471.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-a9" transform="translate(527.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-5f" transform="translate(553.5 0)"/>
+     <use xlink:href="#HankenGrotesk-Regular-6e" transform="translate(636.5 0)"/>
     </g>
    </g>
   </g>
@@ -2451,31 +2461,6 @@ z
   <g id="text_36">
    <!-- Change in waiting time. Shorter is better. Same computer, browser, window and steps. -->
    <g style="fill: #645d55" transform="translate(37.584 66.27625) scale(0.125 -0.125)">
-    <defs>
-     <path id="HankenGrotesk-Regular-71" d="M 1523 -51 
-Q 1171 -51 921 86 
-Q 672 224 541 496 
-Q 410 768 410 1165 
-L 410 3155 
-L 992 3155 
-L 992 1357 
-Q 992 1056 1065 854 
-Q 1139 653 1296 553 
-Q 1453 454 1690 454 
-Q 1952 454 2128 585 
-Q 2304 717 2393 979 
-Q 2483 1242 2483 1638 
-L 2483 3155 
-L 3066 3155 
-L 3066 0 
-L 2483 0 
-L 2483 672 
-L 2611 666 
-Q 2477 307 2185 128 
-Q 1894 -51 1523 -51 
-z
-" transform="scale(0.015625)"/>
-    </defs>
     <use xlink:href="#HankenGrotesk-Regular-b"/>
     <use xlink:href="#HankenGrotesk-Regular-51" transform="translate(70.5 0)"/>
     <use xlink:href="#HankenGrotesk-Regular-3d" transform="translate(125.5 0)"/>

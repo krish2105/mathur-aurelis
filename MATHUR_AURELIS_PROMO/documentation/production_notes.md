@@ -7,12 +7,13 @@ How the film was made, and how to make it again. All commands run from the proje
 - **Cinematic shots** are Cycles renders of `blender/Mathur_Aurelis_Master.blend`. The master file itself is never changed: `film/shots.py` sets lights, camera and moving parts in memory.
 - **App shots** are the real configurator, with real taps on real controls. `film/capture.mjs` moves the page's clock by hand, so each frame is finished before it is photographed.
 - **Changed for the camera:** `film/capture.css` hides the buttons under the panel, shortens the panel and enlarges the labels, so the picture fits a phone. The ring that marks a tap is drawn by the script. Nothing else is added.
+- **The scroll story** is shown in three stretches, cut on the beat. Scrolled in one go, the camera flies through the bodywork on its way into the cabin.
 - No stock footage, no pictures of other cars and no AI-made images are used.
 
 ## How it moves
 
 - 30 frames a second throughout. Every frame was made at 1440 x 2560. Nothing is enlarged and no frames are invented between others.
-- Motion blur is real: Blender keeps the shutter open for half a frame, and each app frame averages five moments within half a frame.
+- Motion blur is real: Blender keeps the shutter open for half a frame, and each app frame averages five to eight moments within half a frame.
 - Cuts fall on a beat of 21 frames (about 86 beats a minute), or half of one. Chapters melt into each other over 8 frames.
 
 ## Colour
@@ -34,6 +35,10 @@ One light grade for both sources: a soft limit at the top so the white paint kee
 | 1.6 s to see the car | Benchmark, first visit with an empty cache at 10 megabits a second, median of 6 |
 
 The [technical report](../benchmarks/report/MATHUR_AURELIS_TECHNICAL_BENCHMARK_REPORT.md) has the method and the limits. The numbers are stored in `film/numbers.json`.
+
+## Broken frames
+
+Blender sometimes wrote black or torn pictures without an error, most likely when the computer ran short of graphics memory. The first render had more than 50 of them. `film/shots.py` now compares each frame with the one before, throws a broken one away and starts again. All 852 rendered frames were then checked once more, whole and in blocks.
 
 ## Make it again
 

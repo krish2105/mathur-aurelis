@@ -6,16 +6,18 @@ SRC, V = sys.argv[1], 'MATHUR_AURELIS_PROMO/video'; os.makedirs(V, exist_ok=True
 BT = ['-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv']
 def encode(src, dst, w, h, rate, frames):
     """Two passes, so the bits go where the picture needs them. Closed groups of one second, constant 30 a second."""
-    vf = ['-vf', f'scale={w}:{h}:flags=lanczos,format=yuv420p,setsar=1']; log = dst + '.log'
+    vf = ['-vf', f'scale={w}:{h}:flags=lanczos,format=yuv420p,setsar=1,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv']; log = dst + '.log'
     x = ['-c:v', 'libx264', '-profile:v', 'high', '-preset', 'slow', '-b:v', f'{rate}M', '-maxrate', '24M', '-bufsize', '24M', '-r', '30', '-fps_mode', 'cfr', '-g', '30', '-keyint_min', '15', '-bf', '2', '-flags', '+cgop', '-x264-params', 'open-gop=0:aq-mode=3:aq-strength=0.9', *BT, '-passlogfile', log]
     a = run('ffmpeg', '-y', '-v', 'error', '-i', src, *vf, *x, '-pass', '1', '-an', '-f', 'null', '/dev/null'); b = run('ffmpeg', '-y', '-v', 'error', '-i', src, *vf, *x, '-pass', '2', '-frames:v', str(frames), '-c:a', 'aac_at', '-b:a', '256k', '-ar', '48000', '-ac', '2', '-map_metadata', '-1', '-fflags', '+bitexact', '-movflags', '+faststart', dst)
     for f in os.listdir(V):
         if '.log' in f: os.remove(f'{V}/{f}')
     if a.returncode or b.returncode: print(a.stderr[-400:], b.stderr[-400:]); sys.exit(1)
 JOBS = [('main', 'MATHUR_AURELIS_INSTAGRAM_REEL_1440x2560_30FPS', 1440, 2560, 12, 1800), ('main', 'MATHUR_AURELIS_INSTAGRAM_REEL_1080x1920_30FPS', 1080, 1920, 9, 1800), ('cut30', 'MATHUR_AURELIS_30S_CUT_1080x1920_30FPS', 1080, 1920, 10, 900)]
-for s, n, w, h, r, f in JOBS: encode(f'{SRC}/{s}_ARCHIVE.mov', f'{V}/{n}.mp4', w, h, r, f)
+just = next((a[5:] for a in sys.argv if a.startswith('only=')), None)      # only=cut30 makes that file again and keeps the others
+for s, n, w, h, r, f in JOBS:
+    if just in (None, s): encode(f'{SRC}/{s}_ARCHIVE.mov', f'{V}/{n}.mp4', w, h, r, f)
 arch = f'{V}/MATHUR_AURELIS_ARCHIVAL_MASTER_1440x2560.mp4'
-run('ffmpeg', '-y', '-v', 'error', '-i', f'{SRC}/main_ARCHIVE.mov', '-c:v', 'libx264', '-profile:v', 'high422', '-pix_fmt', 'yuv422p10le', '-preset', 'medium', '-crf', '12', '-g', '30', *BT, '-c:a', 'aac_at', '-b:a', '320k', '-map_metadata', '-1', '-fflags', '+bitexact', '-movflags', '+faststart', arch)
+if just != 'cut30': run('ffmpeg', '-y', '-v', 'error', '-i', f'{SRC}/main_ARCHIVE.mov', '-vf', 'setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv', '-c:v', 'libx264', '-profile:v', 'high422', '-pix_fmt', 'yuv422p10le', '-preset', 'medium', '-crf', '12', '-g', '30', *BT, '-c:a', 'aac_at', '-b:a', '320k', '-map_metadata', '-1', '-fflags', '+bitexact', '-movflags', '+faststart', arch)
 report = []
 for p, w, h, f in [(f'{V}/{n}.mp4', w, h, f) for _, n, w, h, _, f in JOBS] + [(arch, 1440, 2560, 1800)]:
     d = json.loads(run('ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-show_format', '-of', 'json', p).stdout); v = next(s for s in d['streams'] if s['codec_type'] == 'video'); a = next(s for s in d['streams'] if s['codec_type'] == 'audio')

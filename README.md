@@ -115,7 +115,7 @@ After a change to the car, `node scripts/make-docs.mjs` updates the sizes, drawi
 - Parts that share a material are drawn together: about 86 draw calls for a car of roughly 530,000 triangles.
 - Nothing is drawn while the picture is still.
 - The loading screen is part of the page itself, and the page asks for the car before the program has arrived.
-- Cabin and engine load after the exterior is on screen. Their materials are prepared in the background, so the page never freezes.
+- Cabin and engine load after the exterior is on screen. Their materials are prepared in the background, so the page keeps answering meanwhile.
 - Three quality levels. "Automatic" lowers resolution first and detail second if a device struggles. It recognises battery savers that limit the browser to 30 frames a second and keeps the detail.
 
 ## Known limits

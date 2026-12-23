@@ -23,7 +23,7 @@ An original concept car and its real-time 3D configurator. The car, the brand an
 - **All ten scenes hold 60 frames a second** at High quality, before and after. 60 is the limit of the test screen, not of the car.
 - **A frame is finished in ${n1(done('final'))} ms** (median of ten scenes, before: ${n1(done('baseline'))} ms). There are 16.7 ms available.
 - **The first visit is quicker.** At 10 megabits a second the car appears after ${(ld('final', slow, 'car_visible_ms') / 1000).toFixed(2)} s (before: ${(ld('baseline', slow, 'car_visible_ms') / 1000).toFixed(2)} s), and everything is there after ${(ld('final', slow, 'everything_ms') / 1000).toFixed(2)} s (before: ${(ld('baseline', slow, 'everything_ms') / 1000).toFixed(2)} s).
-- **The page no longer freezes while the car arrives.** The longest freeze was ${n0(ld('baseline', here, 'longest_task_ms'))} ms. ${ld('final', here, 'longest_task_ms') ? `Now it is ${n0(ld('final', here, 'longest_task_ms'))} ms.` : 'Now nothing blocks the page for 50 ms or longer, the shortest pause the browser reports.'}
+- **The page no longer freezes while the car arrives.** In a typical first visit the longest pause was ${n0(ld('baseline', here, 'longest_task_ms'))} ms. ${ld('final', here, 'longest_task_ms') ? `Now it is ${n0(ld('final', here, 'longest_task_ms'))} ms.` : 'Now no visit had a pause of 50 ms or longer, the shortest one the browser reports. An earlier run on a busier computer had pauses of 50 to 91 ms in 3 of 10 first visits.'}
 - **The benchmark found a real fault.** The View, Open, Lights and Studio menus were cut off at the edge of the screen. They now open fully, and a test watches them.
 
 ## How it was measured
@@ -39,6 +39,7 @@ An original concept car and its real-time 3D configurator. The car, the brand an
 - Each scene ran ${T.frames} times for 3 seconds in a fresh page, while the camera, paint, parts or scroll position kept changing. The quality levels ran 3 times. Page loads ran ${T.load} times each. Each click ran 12 times.
 - Before and after used the same computer, browser, window, steps and test program. Files were sent compressed, the way the live site sends them.
 - For movement and loading, the old and the new version took turns, run by run. A first attempt measured all old runs and then all new ones. It was thrown away, because other programs on the computer had slowed one half more than the other.
+- An earlier loading run ended before all visits were done, so it was repeated in full. The report uses the full run. The earlier rows are kept in \`raw/*_load_earlier_run.csv\` and agree with it: the car appeared after 1.62 s in both.
 - Chrome ran without a visible window. Other programs were open on the computer (load ${eb.other_load} before, ${env.other_load} after, on 12 cores), so differences under about 1 ms mean nothing.
 - A finer timer for the graphics chip alone was tried and left out. It reported 20 to 47 ms while frames arrived every 16.7 ms, so it could not be right.
 
@@ -72,7 +73,7 @@ Draw calls and triangles cover every pass of one frame: the shadow when somethin
 
 ![Loading](../charts/loading_performance.png)
 
-${table(['Moment', '10 megabits, before', 'After', 'No delay, before', 'After', 'Second visit, before', 'After'], [['Loading screen', 'first_paint_ms'], ['Car on screen', 'car_visible_ms'], ['Answers to clicks', 'interactive_ms'], ['Cabin added', 'cabin_ready_ms'], ['Everything loaded', 'everything_ms'], ['Longest freeze', 'longest_task_ms']].map(([t, k]) => [t, ...[slow, here, again].flatMap((w) => ['baseline', 'final'].map((s) => n0(ld(s, w, k)) + ' ms'))]))}
+${table(['Moment', '10 megabits, before', 'After', 'No delay, before', 'After', 'Second visit, before', 'After'], [['Loading screen', 'first_paint_ms'], ['Car on screen', 'car_visible_ms'], ['Answers to clicks', 'interactive_ms'], ['Cabin added', 'cabin_ready_ms'], ['Everything loaded', 'everything_ms'], ['Longest pause', 'longest_task_ms']].map(([t, k]) => [t, ...[slow, here, again].flatMap((w) => ['baseline', 'final'].map((s) => n0(ld(s, w, k)) + ' ms'))]))}
 A first visit receives ${n1(ld('final', here, 'transferred_mb'))} MB. A second visit receives almost nothing. No studio photo is needed for the first picture. Each of the three outdoor studios adds about 1.6 MB when it is chosen.
 
 ## Clicks
@@ -86,7 +87,7 @@ ${table(['Action', 'Before, median', 'After, median', 'After, 95 of 100', 'Answe
 | Finding | Fix | Result |
 |---|---|---|
 | The dock menus had the same style name as the page header, which squeezed them to 68 pixels and pushed them off the screen | Own names, and a height that fits above the bar on phones | Opening the bonnet from the menu: ${D.clicks.baseline['Open the bonnet'].answered} of 12 tries before, ${D.clicks.final['Open the bonnet'].answered} of 12 now |
-| The page stood still while the browser built the programs for paint, glass and leather | They are now built in the background, and parts appear when theirs are ready | Longest freeze ${n0(ld('baseline', here, 'longest_task_ms'))} ms before, ${ld('final', here, 'longest_task_ms') ? n0(ld('final', here, 'longest_task_ms')) + ' ms' : 'under 50 ms'} now |
+| The page stood still while the browser built the programs for paint, glass and leather | They are now built in the background, and parts appear when theirs are ready | Longest pause in a typical first visit: ${n0(ld('baseline', here, 'longest_task_ms'))} ms before, ${ld('final', here, 'longest_task_ms') ? n0(ld('final', here, 'longest_task_ms')) + ' ms' : 'under 50 ms'} now |
 | The model was read one number at a time | It is read straight from memory. A test proves the shape is the same | Everything loaded, second visit: ${n0(ld('baseline', again, 'everything_ms'))} ms before, ${n0(ld('final', again, 'everything_ms'))} ms now |
 | Nothing was shown until the program had arrived | The loading screen is part of the page itself | First sign of the page at 10 megabits: ${n0(ld('baseline', slow, 'first_paint_ms'))} ms before, ${n0(ld('final', slow, 'first_paint_ms'))} ms now |
 | The car was only requested after the program had arrived | The page asks for it at once | Car on screen at 10 megabits: ${n0(ld('baseline', slow, 'car_visible_ms'))} ms before, ${n0(ld('final', slow, 'car_visible_ms'))} ms now |

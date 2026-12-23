@@ -52,17 +52,17 @@
    "load": {
     "label": "baseline",
     "part": "load",
-    "other_load": 13.6,
-    "date": "2026-12-22T22:18:35.011Z",
+    "other_load": 14.7,
+    "date": "2026-12-23T02:07:39.180Z",
     "chrome": "159.0.8154.113",
     "power": "mains",
-    "battery": 28,
+    "battery": 67,
     "chip": "Apple M4 Pro",
     "memory_gb": 24,
     "os": "macOS 27.3",
     "viewport": "1440 x 900, 2 pixels per point",
     "build": "index-C2OYwrRR.js",
-    "seconds": 20,
+    "seconds": 117,
     "order": "old and new by turns"
    },
    "clicks": {
@@ -133,17 +133,17 @@
    "load": {
     "label": "final",
     "part": "load",
-    "other_load": 13.6,
-    "date": "2026-12-22T22:18:35.011Z",
+    "other_load": 14.7,
+    "date": "2026-12-23T02:07:39.180Z",
     "chrome": "159.0.8154.113",
     "power": "mains",
-    "battery": 28,
+    "battery": 67,
     "chip": "Apple M4 Pro",
     "memory_gb": 24,
     "os": "macOS 27.3",
     "viewport": "1440 x 900, 2 pixels per point",
     "build": "index-Ci0M7DIj.js",
-    "seconds": 20,
+    "seconds": 117,
     "order": "old and new by turns"
    },
    "clicks": {
@@ -1077,57 +1077,57 @@
   "baseline": {
    "This computer | cold": {
     "first_paint_ms": {
-     "median": 76.0,
-     "low": 72.0,
+     "median": 64.0,
+     "low": 64.0,
      "high": 88.0,
      "trials": 6
     },
     "car_visible_ms": {
-     "median": 360.5,
-     "low": 349.0,
-     "high": 369.0,
+     "median": 313.5,
+     "low": 308.0,
+     "high": 365.0,
      "trials": 6
     },
     "interactive_ms": {
-     "median": 360.5,
-     "low": 349.0,
-     "high": 369.0,
+     "median": 313.5,
+     "low": 308.0,
+     "high": 365.0,
      "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 398.0,
-     "low": 389.0,
-     "high": 410.0,
+     "median": 347.5,
+     "low": 339.0,
+     "high": 396.0,
      "trials": 6
     },
     "everything_ms": {
-     "median": 516.0,
-     "low": 509.0,
-     "high": 533.0,
+     "median": 451.5,
+     "low": 446.0,
+     "high": 509.0,
      "trials": 6
     },
     "models_ms": {
-     "median": 308.0,
-     "low": 296.0,
-     "high": 321.0,
+     "median": 267.0,
+     "low": 258.0,
+     "high": 303.0,
      "trials": 6
     },
     "textures_ms": {
-     "median": 240.5,
-     "low": 233.0,
-     "high": 257.0,
+     "median": 211.5,
+     "low": 202.0,
+     "high": 243.0,
      "trials": 6
     },
     "longest_task_ms": {
-     "median": 104.5,
-     "low": 79.0,
-     "high": 117.0,
+     "median": 96.0,
+     "low": 93.0,
+     "high": 115.0,
      "trials": 6
     },
     "blocked_ms": {
-     "median": 54.5,
-     "low": 29.0,
-     "high": 67.0,
+     "median": 46.0,
+     "low": 43.0,
+     "high": 65.0,
      "trials": 6
     },
     "transferred_mb": {
@@ -1139,57 +1139,57 @@
    },
    "This computer | warm": {
     "first_paint_ms": {
-     "median": 40.0,
+     "median": 38.0,
      "low": 32.0,
-     "high": 48.0,
+     "high": 40.0,
      "trials": 6
     },
     "car_visible_ms": {
-     "median": 281.5,
-     "low": 276.0,
-     "high": 298.0,
+     "median": 264.5,
+     "low": 253.0,
+     "high": 276.0,
      "trials": 6
     },
     "interactive_ms": {
-     "median": 281.5,
-     "low": 276.0,
-     "high": 298.0,
+     "median": 264.5,
+     "low": 253.0,
+     "high": 276.0,
      "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 315.0,
-     "low": 310.0,
-     "high": 336.0,
+     "median": 293.5,
+     "low": 288.0,
+     "high": 302.0,
      "trials": 6
     },
     "everything_ms": {
-     "median": 415.0,
-     "low": 407.0,
-     "high": 430.0,
+     "median": 382.5,
+     "low": 374.0,
+     "high": 387.0,
      "trials": 6
     },
     "models_ms": {
-     "median": 278.0,
-     "low": 273.0,
-     "high": 289.0,
+     "median": 250.5,
+     "low": 235.0,
+     "high": 257.0,
      "trials": 6
     },
     "textures_ms": {
-     "median": 223.0,
-     "low": 220.0,
-     "high": 238.0,
+     "median": 201.0,
+     "low": 199.0,
+     "high": 205.0,
      "trials": 6
     },
     "longest_task_ms": {
-     "median": 97.0,
-     "low": 70.0,
-     "high": 101.0,
+     "median": 75.5,
+     "low": 62.0,
+     "high": 94.0,
      "trials": 6
     },
     "blocked_ms": {
-     "median": 47.0,
-     "low": 20.0,
-     "high": 51.0,
+     "median": 25.5,
+     "low": 12.0,
+     "high": 44.0,
      "trials": 6
     },
     "transferred_mb": {
@@ -1201,126 +1201,126 @@
    },
    "10 megabits a second | cold": {
     "first_paint_ms": {
-     "median": 516.0,
+     "median": 508.0,
      "low": 504.0,
-     "high": 568.0,
-     "trials": 5
+     "high": 512.0,
+     "trials": 6
     },
     "car_visible_ms": {
-     "median": 1783.0,
-     "low": 1775.0,
-     "high": 1849.0,
-     "trials": 5
+     "median": 1774.0,
+     "low": 1766.0,
+     "high": 1781.0,
+     "trials": 6
     },
     "interactive_ms": {
-     "median": 1783.0,
-     "low": 1775.0,
-     "high": 1849.0,
-     "trials": 5
+     "median": 1774.0,
+     "low": 1766.0,
+     "high": 1781.0,
+     "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 2619.0,
-     "low": 2611.0,
-     "high": 2686.0,
-     "trials": 5
+     "median": 2612.0,
+     "low": 2606.0,
+     "high": 2621.0,
+     "trials": 6
     },
     "everything_ms": {
-     "median": 3600.0,
-     "low": 3590.0,
-     "high": 3677.0,
-     "trials": 5
+     "median": 3588.5,
+     "low": 3583.0,
+     "high": 3601.0,
+     "trials": 6
     },
     "models_ms": {
-     "median": 2989.0,
-     "low": 2986.0,
-     "high": 3008.0,
-     "trials": 5
+     "median": 2987.5,
+     "low": 2985.0,
+     "high": 2997.0,
+     "trials": 6
     },
     "textures_ms": {
-     "median": 2334.0,
+     "median": 2332.0,
      "low": 2330.0,
-     "high": 2347.0,
-     "trials": 5
+     "high": 2342.0,
+     "trials": 6
     },
     "longest_task_ms": {
-     "median": 66.0,
-     "low": 64.0,
-     "high": 76.0,
-     "trials": 5
+     "median": 62.5,
+     "low": 60.0,
+     "high": 63.0,
+     "trials": 6
     },
     "blocked_ms": {
-     "median": 16.0,
-     "low": 14.0,
-     "high": 47.0,
-     "trials": 5
+     "median": 12.5,
+     "low": 10.0,
+     "high": 13.0,
+     "trials": 6
     },
     "transferred_mb": {
      "median": 3.97,
      "low": 3.97,
      "high": 3.97,
-     "trials": 5
+     "trials": 6
     }
    },
    "10 megabits a second | warm": {
     "first_paint_ms": {
-     "median": 88.0,
-     "low": 88.0,
+     "median": 86.0,
+     "low": 80.0,
      "high": 92.0,
-     "trials": 5
+     "trials": 6
     },
     "car_visible_ms": {
-     "median": 365.0,
-     "low": 346.0,
-     "high": 378.0,
-     "trials": 5
+     "median": 344.0,
+     "low": 330.0,
+     "high": 353.0,
+     "trials": 6
     },
     "interactive_ms": {
-     "median": 365.0,
-     "low": 346.0,
-     "high": 469.0,
-     "trials": 5
+     "median": 344.0,
+     "low": 330.0,
+     "high": 353.0,
+     "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 394.0,
-     "low": 378.0,
-     "high": 418.0,
-     "trials": 5
+     "median": 374.0,
+     "low": 364.0,
+     "high": 383.0,
+     "trials": 6
     },
     "everything_ms": {
-     "median": 502.0,
-     "low": 461.0,
-     "high": 511.0,
-     "trials": 5
+     "median": 475.5,
+     "low": 463.0,
+     "high": 488.0,
+     "trials": 6
     },
     "models_ms": {
-     "median": 302.0,
-     "low": 287.0,
-     "high": 315.0,
-     "trials": 5
+     "median": 282.5,
+     "low": 278.0,
+     "high": 301.0,
+     "trials": 6
     },
     "textures_ms": {
-     "median": 300.0,
-     "low": 284.0,
-     "high": 316.0,
-     "trials": 5
+     "median": 282.0,
+     "low": 277.0,
+     "high": 286.0,
+     "trials": 6
     },
     "longest_task_ms": {
-     "median": 66.0,
-     "low": 64.0,
-     "high": 101.0,
-     "trials": 5
+     "median": 60.0,
+     "low": 59.0,
+     "high": 94.0,
+     "trials": 6
     },
     "blocked_ms": {
-     "median": 17.0,
-     "low": 14.0,
-     "high": 51.0,
-     "trials": 5
+     "median": 10.0,
+     "low": 9.0,
+     "high": 44.0,
+     "trials": 6
     },
     "transferred_mb": {
      "median": 0.0,
      "low": 0.0,
      "high": 0.0,
-     "trials": 5
+     "trials": 6
     }
    }
   },
@@ -1329,55 +1329,55 @@
     "first_paint_ms": {
      "median": 24.0,
      "low": 20.0,
-     "high": 92.0,
+     "high": 32.0,
      "trials": 6
     },
     "car_visible_ms": {
-     "median": 301.0,
-     "low": 274.0,
-     "high": 437.0,
+     "median": 275.0,
+     "low": 268.0,
+     "high": 283.0,
      "trials": 6
     },
     "interactive_ms": {
-     "median": 301.0,
-     "low": 274.0,
-     "high": 517.0,
+     "median": 275.0,
+     "low": 268.0,
+     "high": 283.0,
      "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 340.0,
-     "low": 325.0,
-     "high": 468.0,
+     "median": 300.0,
+     "low": 294.0,
+     "high": 310.0,
      "trials": 6
     },
     "everything_ms": {
-     "median": 421.0,
-     "low": 401.0,
-     "high": 556.0,
+     "median": 370.5,
+     "low": 362.0,
+     "high": 378.0,
      "trials": 6
     },
     "models_ms": {
-     "median": 387.0,
-     "low": 372.0,
-     "high": 476.0,
+     "median": 342.5,
+     "low": 337.0,
+     "high": 354.0,
      "trials": 6
     },
     "textures_ms": {
-     "median": 164.5,
-     "low": 160.0,
-     "high": 184.0,
+     "median": 140.5,
+     "low": 138.0,
+     "high": 141.0,
      "trials": 6
     },
     "longest_task_ms": {
      "median": 0.0,
      "low": 0.0,
-     "high": 91.0,
+     "high": 0.0,
      "trials": 6
     },
     "blocked_ms": {
      "median": 0.0,
      "low": 0.0,
-     "high": 41.0,
+     "high": 0.0,
      "trials": 6
     },
     "transferred_mb": {
@@ -1389,45 +1389,45 @@
    },
    "This computer | warm": {
     "first_paint_ms": {
-     "median": 36.0,
+     "median": 24.0,
      "low": 24.0,
-     "high": 52.0,
+     "high": 28.0,
      "trials": 6
     },
     "car_visible_ms": {
-     "median": 231.5,
-     "low": 216.0,
-     "high": 269.0,
+     "median": 227.5,
+     "low": 213.0,
+     "high": 230.0,
      "trials": 6
     },
     "interactive_ms": {
-     "median": 231.5,
-     "low": 216.0,
-     "high": 269.0,
+     "median": 227.5,
+     "low": 213.0,
+     "high": 230.0,
      "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 268.0,
-     "low": 265.0,
-     "high": 293.0,
+     "median": 257.5,
+     "low": 244.0,
+     "high": 267.0,
      "trials": 6
     },
     "everything_ms": {
-     "median": 347.5,
-     "low": 327.0,
-     "high": 360.0,
+     "median": 263.0,
+     "low": 256.0,
+     "high": 317.0,
      "trials": 6
     },
     "models_ms": {
-     "median": 297.0,
-     "low": 259.0,
-     "high": 318.0,
+     "median": 237.0,
+     "low": 232.0,
+     "high": 247.0,
      "trials": 6
     },
     "textures_ms": {
-     "median": 143.0,
-     "low": 137.0,
-     "high": 150.0,
+     "median": 119.5,
+     "low": 115.0,
+     "high": 127.0,
      "trials": 6
     },
     "longest_task_ms": {
@@ -1451,126 +1451,126 @@
    },
    "10 megabits a second | cold": {
     "first_paint_ms": {
-     "median": 154.0,
-     "low": 152.0,
-     "high": 160.0,
-     "trials": 4
+     "median": 156.0,
+     "low": 148.0,
+     "high": 156.0,
+     "trials": 6
     },
     "car_visible_ms": {
-     "median": 1624.0,
-     "low": 1616.0,
-     "high": 1663.0,
-     "trials": 4
+     "median": 1620.0,
+     "low": 1619.0,
+     "high": 1636.0,
+     "trials": 6
     },
     "interactive_ms": {
-     "median": 1624.0,
-     "low": 1616.0,
-     "high": 1663.0,
-     "trials": 4
+     "median": 1620.0,
+     "low": 1619.0,
+     "high": 1636.0,
+     "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 2541.5,
-     "low": 2517.0,
-     "high": 2579.0,
-     "trials": 4
+     "median": 2536.0,
+     "low": 2520.0,
+     "high": 2547.0,
+     "trials": 6
     },
     "everything_ms": {
-     "median": 3489.0,
-     "low": 3475.0,
-     "high": 3542.0,
-     "trials": 4
+     "median": 3482.5,
+     "low": 3474.0,
+     "high": 3492.0,
+     "trials": 6
     },
     "models_ms": {
-     "median": 3406.5,
-     "low": 3396.0,
-     "high": 3460.0,
-     "trials": 4
+     "median": 3407.5,
+     "low": 3400.0,
+     "high": 3417.0,
+     "trials": 6
     },
     "textures_ms": {
-     "median": 1915.5,
+     "median": 1917.5,
      "low": 1904.0,
-     "high": 1922.0,
-     "trials": 4
+     "high": 1927.0,
+     "trials": 6
     },
     "longest_task_ms": {
      "median": 0.0,
      "low": 0.0,
-     "high": 78.0,
-     "trials": 4
+     "high": 0.0,
+     "trials": 6
     },
     "blocked_ms": {
      "median": 0.0,
      "low": 0.0,
-     "high": 28.0,
-     "trials": 4
+     "high": 0.0,
+     "trials": 6
     },
     "transferred_mb": {
      "median": 3.97,
      "low": 3.97,
      "high": 3.97,
-     "trials": 4
+     "trials": 6
     }
    },
    "10 megabits a second | warm": {
     "first_paint_ms": {
-     "median": 74.0,
+     "median": 68.0,
      "low": 68.0,
-     "high": 84.0,
-     "trials": 4
+     "high": 72.0,
+     "trials": 6
     },
     "car_visible_ms": {
-     "median": 269.0,
-     "low": 262.0,
-     "high": 285.0,
-     "trials": 4
+     "median": 267.0,
+     "low": 264.0,
+     "high": 286.0,
+     "trials": 6
     },
     "interactive_ms": {
-     "median": 269.0,
-     "low": 262.0,
-     "high": 285.0,
-     "trials": 4
+     "median": 267.0,
+     "low": 264.0,
+     "high": 286.0,
+     "trials": 6
     },
     "cabin_ready_ms": {
-     "median": 352.5,
-     "low": 346.0,
-     "high": 368.0,
-     "trials": 4
+     "median": 349.0,
+     "low": 331.0,
+     "high": 369.0,
+     "trials": 6
     },
     "everything_ms": {
-     "median": 435.0,
-     "low": 428.0,
-     "high": 449.0,
-     "trials": 4
+     "median": 427.0,
+     "low": 410.0,
+     "high": 446.0,
+     "trials": 6
     },
     "models_ms": {
-     "median": 356.5,
-     "low": 350.0,
-     "high": 371.0,
-     "trials": 4
+     "median": 354.0,
+     "low": 330.0,
+     "high": 374.0,
+     "trials": 6
     },
     "textures_ms": {
-     "median": 228.0,
-     "low": 226.0,
-     "high": 230.0,
-     "trials": 4
+     "median": 221.0,
+     "low": 213.0,
+     "high": 241.0,
+     "trials": 6
     },
     "longest_task_ms": {
      "median": 0.0,
      "low": 0.0,
      "high": 0.0,
-     "trials": 4
+     "trials": 6
     },
     "blocked_ms": {
      "median": 0.0,
      "low": 0.0,
      "high": 0.0,
-     "trials": 4
+     "trials": 6
     },
     "transferred_mb": {
      "median": 0.0,
      "low": 0.0,
      "high": 0.0,
-     "trials": 4
+     "trials": 6
     }
    }
   }

@@ -8,8 +8,8 @@ An original concept car and its real-time 3D configurator. The car, the brand an
 
 - **All ten scenes hold 60 frames a second** at High quality, before and after. 60 is the limit of the test screen, not of the car.
 - **A frame is finished in 5.7 ms** (median of ten scenes, before: 6.3 ms). There are 16.7 ms available.
-- **The first visit is quicker.** At 10 megabits a second the car appears after 1.62 s (before: 1.78 s), and everything is there after 3.49 s (before: 3.60 s).
-- **The page no longer freezes while the car arrives.** The longest freeze was 105 ms. Now nothing blocks the page for 50 ms or longer, the shortest pause the browser reports.
+- **The first visit is quicker.** At 10 megabits a second the car appears after 1.62 s (before: 1.77 s), and everything is there after 3.48 s (before: 3.59 s).
+- **The page no longer freezes while the car arrives.** In a typical first visit the longest pause was 96 ms. Now no visit had a pause of 50 ms or longer, the shortest one the browser reports. An earlier run on a busier computer had pauses of 50 to 91 ms in 3 of 10 first visits.
 - **The benchmark found a real fault.** The View, Open, Lights and Studio menus were cut off at the edge of the screen. They now open fully, and a test watches them.
 
 ## How it was measured
@@ -25,6 +25,7 @@ An original concept car and its real-time 3D configurator. The car, the brand an
 - Each scene ran 4 times for 3 seconds in a fresh page, while the camera, paint, parts or scroll position kept changing. The quality levels ran 3 times. Page loads ran 6 times each. Each click ran 12 times.
 - Before and after used the same computer, browser, window, steps and test program. Files were sent compressed, the way the live site sends them.
 - For movement and loading, the old and the new version took turns, run by run. A first attempt measured all old runs and then all new ones. It was thrown away, because other programs on the computer had slowed one half more than the other.
+- An earlier loading run ended before all visits were done, so it was repeated in full. The report uses the full run. The earlier rows are kept in `raw/*_load_earlier_run.csv` and agree with it: the car appeared after 1.62 s in both.
 - Chrome ran without a visible window. Other programs were open on the computer (load 12.3 before, 12.3 after, on 12 cores), so differences under about 1 ms mean nothing.
 - A finer timer for the graphics chip alone was tried and left out. It reported 20 to 47 ms while frames arrived every 16.7 ms, so it could not be right.
 
@@ -107,12 +108,12 @@ Draw calls and triangles cover every pass of one frame: the shadow when somethin
 
 | Moment | 10 megabits, before | After | No delay, before | After | Second visit, before | After |
 |---|---|---|---|---|---|---|
-| Loading screen | 516 ms | 154 ms | 76 ms | 24 ms | 40 ms | 36 ms |
-| Car on screen | 1,783 ms | 1,624 ms | 361 ms | 301 ms | 282 ms | 232 ms |
-| Answers to clicks | 1,783 ms | 1,624 ms | 361 ms | 301 ms | 282 ms | 232 ms |
-| Cabin added | 2,619 ms | 2,542 ms | 398 ms | 340 ms | 315 ms | 268 ms |
-| Everything loaded | 3,600 ms | 3,489 ms | 516 ms | 421 ms | 415 ms | 348 ms |
-| Longest freeze | 66 ms | 0 ms | 105 ms | 0 ms | 97 ms | 0 ms |
+| Loading screen | 508 ms | 156 ms | 64 ms | 24 ms | 38 ms | 24 ms |
+| Car on screen | 1,774 ms | 1,620 ms | 314 ms | 275 ms | 265 ms | 228 ms |
+| Answers to clicks | 1,774 ms | 1,620 ms | 314 ms | 275 ms | 265 ms | 228 ms |
+| Cabin added | 2,612 ms | 2,536 ms | 348 ms | 300 ms | 294 ms | 258 ms |
+| Everything loaded | 3,589 ms | 3,483 ms | 452 ms | 371 ms | 383 ms | 263 ms |
+| Longest pause | 63 ms | 0 ms | 96 ms | 0 ms | 76 ms | 0 ms |
 
 A first visit receives 4.0 MB. A second visit receives almost nothing. No studio photo is needed for the first picture. Each of the three outdoor studios adds about 1.6 MB when it is chosen.
 
@@ -140,15 +141,15 @@ A first visit receives 4.0 MB. A second visit receives almost nothing. No studio
 | Finding | Fix | Result |
 |---|---|---|
 | The dock menus had the same style name as the page header, which squeezed them to 68 pixels and pushed them off the screen | Own names, and a height that fits above the bar on phones | Opening the bonnet from the menu: 0 of 12 tries before, 12 of 12 now |
-| The page stood still while the browser built the programs for paint, glass and leather | They are now built in the background, and parts appear when theirs are ready | Longest freeze 105 ms before, under 50 ms now |
-| The model was read one number at a time | It is read straight from memory. A test proves the shape is the same | Everything loaded, second visit: 415 ms before, 348 ms now |
-| Nothing was shown until the program had arrived | The loading screen is part of the page itself | First sign of the page at 10 megabits: 516 ms before, 154 ms now |
-| The car was only requested after the program had arrived | The page asks for it at once | Car on screen at 10 megabits: 1,783 ms before, 1,624 ms now |
+| The page stood still while the browser built the programs for paint, glass and leather | They are now built in the background, and parts appear when theirs are ready | Longest pause in a typical first visit: 96 ms before, under 50 ms now |
+| The model was read one number at a time | It is read straight from memory. A test proves the shape is the same | Everything loaded, second visit: 383 ms before, 263 ms now |
+| Nothing was shown until the program had arrived | The loading screen is part of the page itself | First sign of the page at 10 megabits: 508 ms before, 156 ms now |
+| The car was only requested after the program had arrived | The page asks for it at once | Car on screen at 10 megabits: 1,774 ms before, 1,620 ms now |
 | The floor worked out rain ripples in dry studios too | Only the rainy studio does | No difference that can be measured on this computer. It saves work on slower ones |
 
 ![Before and after](../charts/before_after.png)
 
-**What got slower.** The last car file arrives a little later, because the browser now builds the paint programs in the same moments. The car, the cabin and the finished scene still appear sooner. In numbers: this computer, cold, last car file: 308 to 387 ms; this computer, warm, last car file: 278 to 297 ms; 10 megabits a second, cold, last car file: 2989 to 3406.5 ms; 10 megabits a second, warm, last car file: 302 to 356.5 ms; Front close-up, slowest 1% of frames finished: 8.2 to 9.3 ms. The detail, the materials and the picture sizes are unchanged. Nothing was removed.
+**What got slower.** The last car file arrives a little later, because the browser now builds the paint programs in the same moments. The car, the cabin and the finished scene still appear sooner. In numbers: this computer, cold, last car file: 267 to 342.5 ms; 10 megabits a second, cold, last car file: 2987.5 to 3407.5 ms; 10 megabits a second, warm, last car file: 282.5 to 354 ms; Front close-up, slowest 1% of frames finished: 8.2 to 9.3 ms. The detail, the materials and the picture sizes are unchanged. Nothing was removed.
 
 ## The car as files
 

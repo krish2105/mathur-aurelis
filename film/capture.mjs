@@ -10,7 +10,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { chromium } from 'playwright-core'
 
-const [out, want = 'all', extra = ''] = process.argv.slice(2), FPS = 30, SUB = 5, BASE = process.env.BASE ?? 'http://localhost:5318/'
+const [out, want = 'all', extra = ''] = process.argv.slice(2), FPS = 30, SUB = Number(process.env.SUB ?? 5), BASE = process.env.BASE ?? 'http://localhost:5318/'
 const still = extra.startsWith('still=') ? extra.slice(6).split(',').map(Number) : null
 mkdirSync(out, { recursive: true })
 const CSS = readFileSync(new URL('./capture.css', import.meta.url), 'utf8')
@@ -64,8 +64,12 @@ S.paint = { n: 240, bottom: 0.3, state: { mode: 'configure' }, view: { target: [
   each: (p, i) => p.evaluate(([y, d]) => steer({ yaw: y, logd: Math.log(d) }), [30 + 118 * ease(i / 150) - 100 * ease((i - 150) / 90), 17.4 + 3.4 * Math.sin((Math.PI * Math.min(i, 150)) / 150) + 3.8 * Math.sin((Math.PI * Math.max(0, i - 150)) / 90) ** 0.8 + 1.4 * ease((i - 150) / 90)]) }
 S.explode = { n: 130, bottom: 0.12, css: '.app .panel { visibility: hidden !important; inset: 860px 48px auto !important }', inset: 28, state: { mode: 'explore', labels: true }, view: { target: [0.1, 0.72, 0], yaw: 28, pitch: 9, dist: 16.6, fov: 28 },
   each: (p, i) => p.evaluate(([y, q, d, h, e]) => { S().set({ explode: e }); steer({ yaw: y, pitch: q, logd: Math.log(d), y: h }) }, [28 + i * 0.16, 9 + 6 * ease(i / 80), 16.6 + 8.2 * ease((i - 4) / 80), 0.72 + 0.5 * ease((i - 4) / 80), ease((i - 6) / 74)]) }
-S.scroll = { n: 175, bottom: 0.3, story: true, state: { mode: 'story' }, each: (p, i, n) => p.evaluate((k) => { const e = document.querySelector('.scroller'); e.scrollTop = ((e.scrollHeight - e.clientHeight) * k) / 9 }, scrollAt(i / (n - 1))) }
-const scrollAt = (t) => { const stops = [[0, 0], [0.09, 0.06], [0.27, 1], [0.34, 1.05], [0.5, 3], [0.58, 3.06], [0.76, 5], [0.82, 5.05], [1, 8]]; const i = stops.findIndex((s) => t <= s[0]); if (i <= 0) return 0; const [a, b] = [stops[i - 1], stops[i]]; return a[1] + (b[1] - a[1]) * ease((t - a[0]) / (b[0] - a[0])) }
+// the scroll story in three stretches, cut on the beat: scrolled in one go, the camera flies through the bodywork on its way into the cabin
+const story = (n, stops) => { const at = (t) => { const i = Math.max(1, stops.findIndex((s) => t <= s[0])), [a, b] = [stops[i - 1], stops[i]]; return a[1] + (b[1] - a[1]) * ease((t - a[0]) / (b[0] - a[0])) }; return { n, bottom: 0.3, story: stops[0][1], state: { mode: 'story' }, each: (p, i) => scrollTo(p, at(i)) } }
+const scrollTo = (p, k) => p.evaluate((k) => { const e = document.querySelector('.scroller'); e.scrollTop = ((e.scrollHeight - e.clientHeight) * k) / 9 }, k)
+S.scroll_a = story(90, [[0, 0], [36, 0.04], [62, 1], [90, 1.06]])
+S.scroll_b = story(40, [[0, 2.94], [18, 3], [40, 3.05]])
+S.scroll_c = story(60, [[0, 4.97], [14, 5.02], [48, 8], [60, 8.03]])
 // the see-through car stands low, so the numbers above it have a quiet background
 S.xray = { n: 210, bottom: -0.44, css: '.app .panel { visibility: hidden !important }', state: { mode: 'explore', xray: true, labels: false }, view: { target: [0, 0.66, 0], yaw: 36, pitch: 8, dist: 20.5, fov: 28 }, each: (p, i) => p.evaluate((y) => steer({ yaw: y }), 36 + i * 0.3) }
 
@@ -82,7 +86,7 @@ async function shoot(name, b) {
   await p.evaluate(() => { aurelis.app.getState().set({ quality: 'high' }); window.ring = (x, y) => { const e = document.createElement('i'); e.className = 'tap'; e.style.left = x + 'px'; e.style.top = y + 'px'; document.body.append(e) } })
   await setup(p, s.state, s.view, s.bottom); if (s.inset) await p.evaluate((d) => { const st = aurelis.stage, was = st.project; st.project = (v) => { const q = was.call(st, v); if (q) q.x -= d; return q } }, s.inset) // the labels stand a little in from the edge
   if (s.inside) await p.evaluate((v) => S().go(v), s.inside)
-  if (s.story) await p.evaluate(() => { document.querySelector('.scroller').scrollTop = 0 })
+  if (s.story !== undefined) await scrollTo(p, s.story)
   await p.waitForTimeout(1800); await p.evaluate(() => { film.start() }); for (let i = 0; i < 12; i++) await p.evaluate(() => film.step(33))
   const d = await c.newCDPSession(p), shot = () => d.send('Page.captureScreenshot', { format: 'png', optimizeForSpeed: true, clip: { x: 0, y: 0, width: 720, height: 1280, scale: 2 } }).then((r) => { beat = Date.now(); return Buffer.from(r.data, 'base64') })
   const ff = still ? null : spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS * SUB), '-c:v', 'png', '-i', '-', '-vf', `tmix=frames=${SUB},select='eq(mod(n\\,${SUB})\\,${SUB - 1})',setpts=N/${FPS}/TB,format=yuv444p10le`, '-r', String(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '8', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', join(out, name + '.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] })

@@ -24,7 +24,7 @@ const TITLES = {
   journey: lines(204, [['Crafted around', 42, .07], ['every journey', 42, .07]]),
   colour: lines(204, [['Your vision', 44, .08], ['Your colour', 44, .08]]),
   surface: lines(204, [['Beyond the surface', 44, .06]]),
-  world: lines(200, [['One vehicle', 44, .08], ['An entire interactive world', 29, .05]]),
+  world: { ...lines(500, [['One vehicle', 44, .08], ['An entire interactive world', 29, .05]]), clear: true },
 }
 const esc = (s) => s.replace(/&/g, '&amp;')
 function text(t, a, b, f) {
@@ -35,18 +35,20 @@ const EMBLEM = (o, y, w) => `<svg style="left:${360 - w / 2}px;top:${y}px;opacit
 window.draw = (id, a, b, f) => {
   const inn = S((f - a) / 14), out = S((b - f) / 11); let h = ''
   if (id === 'numbers') {
+    const q = b - a < 100 ? 2 : 1, g = (i) => (f - a) * q - i * 13   // in the short cut the digits rise twice as fast
     h += `<div id="scrim" style="height:900px;background:linear-gradient(180deg, rgb(8 6 5 / .66), rgb(8 6 5 / .6) 72%, transparent);opacity:${(inn * out).toFixed(3)}"></div>`
-    window.NUMBERS.forEach((n, i) => { const p = E((f - a - 4 - i * 13) / 26), v = n.value * p; h += `<div class="n" style="top:${352 + i * 148}px;opacity:${(S((f - a - 2 - i * 13) / 12) * out).toFixed(3)};clip-path:inset(0 ${((1 - E((f - a - i * 13) / 22)) * 100).toFixed(2)}% 0 0)"><b>${v.toFixed(n.digits ?? 0)}${n.unit ? `<i>${n.unit}</i>` : ''}</b><p>${n.text}<small>${n.note}</small></p></div>` })
+    window.NUMBERS.forEach((n, i) => { const p = E((g(i) - 4) / 26), v = n.value * p; h += `<div class="n" style="top:${352 + i * 148}px;opacity:${(S((g(i) - 2) / 12) * out).toFixed(3)};clip-path:inset(0 ${((1 - E(g(i) / 22)) * 100).toFixed(2)}% 0 0)"><b>${v.toFixed(n.digits ?? 0)}${n.unit ? `<i>${n.unit}</i>` : ''}</b><p>${n.text}<small>${n.note}</small></p></div>` })
     h += `<div class="t" style="top:226px"><span class="l" style="font-size:36px;letter-spacing:.08em;opacity:${(E((f - a) / 18) * out).toFixed(3)}">Real-time 3D</span></div>`
   } else if (id === 'end') {
-    const L = b - a, dark = S((f - a - L * .42) / 26); h += `<div id="full" style="opacity:${dark.toFixed(3)}"></div>`
+    const L = b - a, go = a + Math.round(L * .30), dark = S((f - go - 1) / 22);   // the name slides down while the picture goes dark, then emblem and credit appear
+    h += `<div id="full" style="opacity:${dark.toFixed(3)}"></div>`
     h += `<div id="scrim" style="opacity:${((1 - dark) * inn).toFixed(3)}"></div>`
-    const last = Math.min(1, (b - f) / 1), y = (p, d) => ((1 - p) * d).toFixed(2), p0 = E((f - a) / 22), p1 = E((f - a - 9) / 22), p2 = E((f - a - L * .46) / 20), p3 = E((f - a - L * .50) / 20), shift = 214 * S((f - a - L * .40) / 30)
+    const last = Math.min(1, (b - f) / 1), y = (p, d) => ((1 - p) * d).toFixed(2), p0 = E((f - a) / 22), p1 = E((f - a - 9) / 22), p2 = E((f - go - 20) / 20), p3 = E((f - go - 23) / 20), shift = 214 * S((f - go) / 24)
     h += EMBLEM(p2.toFixed(3), 262, 104)
     h += `<div class="t" style="top:${196 + shift}px"><span class="l" style="font-size:60px;letter-spacing:.06em;text-indent:.06em;opacity:${p0.toFixed(3)};transform:translateY(${y(p0, 18)}px)">Mathur Aurelis</span><span class="l s" style="margin-top:8px;opacity:${p1.toFixed(3)};transform:translateY(${y(p1, 14)}px)">A new expression of luxury</span></div>`
     h += `<div class="t" style="top:612px;opacity:${p3.toFixed(3)};transform:translateY(${y(p3, 12)}px)"><i style="display:block;width:64px;height:1px;margin:0 auto 24px;background:#e3cfa8"></i><span class="l s" style="font-size:19px;letter-spacing:.11em;text-indent:.11em;color:#d8cdbf">Concept &amp; digital experience by</span><span class="l" style="font-size:33px;letter-spacing:.09em;margin-top:6px">Krishna Mathur</span><span class="l s" style="margin-top:26px;font-size:18px;color:#b9ae9f">Mathur Automotive</span></div>`
   } else {
-    const t = TITLES[id]; h += `<div id="scrim" style="opacity:${(inn * out).toFixed(3)}"></div><div class="t" style="top:${t.top}px">${text(t, a, b, f)}</div>`
+    const t = TITLES[id]; h += `${t.clear ? '' : `<div id="scrim" style="opacity:${(inn * out).toFixed(3)}"></div>`}<div class="t" style="top:${t.top}px">${text(t, a, b, f)}</div>`
   }
   if (window.last !== h) { document.body.innerHTML = h; window.last = h }
   return h

@@ -6,6 +6,7 @@ Pictures are portrait, 9 by 16, 30 a second, with real motion blur (half-frame s
 import math, os, sys, time
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'blender', 'scripts')); sys.dont_write_bytecode = True
 import bpy
+import numpy as np
 from mathutils import Matrix, Vector
 from aurelis import scene
 
@@ -83,7 +84,7 @@ SHOTS = {
     'wheel': dict(n=48, a=C((1.6, .85, .46), 74, 3, 3.5, 60, 6.3), b=C((1.6, .85, .44), 60, 3, 3.2, 60, 6.3), exposure=.85),
     'tail': dict(n=54, a=C((-2.25, .34, .78), 136, 7, 4.5, 54, 6.3), b=C((-2.30, .08, .80), 160, 6, 4.2, 54, 6.3), exposure=.40),
     'doors': dict(n=60, a=C((-.10, .30, .86), 62, 9, 10.8, 40), b=C((-.10, .30, .84), 54, 8, 9.2, 40), exposure=.42),
-    'cabin': dict(n=60, a=P((-.78, .02, 1.13), (.9, .02, .80), 15), b=P((-.52, .02, 1.12), (.9, .04, .78), 15), exposure=.10, cabin=9),
+    'cabin': dict(n=60, a=P((-.74, .02, 1.14), (.9, .02, .27), 15), b=P((-.50, .02, 1.13), (.9, .03, .40), 15), exposure=.10, cabin=9),
     'seats': dict(n=54, a=P((.42, -.30, 1.14), (-.30, .34, .74), 20, 0), b=P((.36, -.12, 1.13), (-.30, .36, .72), 20, 0), exposure=.10, cabin=9),
     'rear': dict(n=54, a=P((.14, -.20, 1.17), (-1.5, .10, .72), 15), b=P((-.02, .04, 1.15), (-1.5, 0, .74), 15), exposure=.10, cabin=9),
     'engine': dict(n=60, a=C((1.35, 0, .82), 24, 15, 8.4, 46), b=C((1.50, 0, .80), 20, 33, 5.0, 46), exposure=.24),
@@ -98,6 +99,11 @@ def between(a, b, t):
 
 cam = scene.camera((9, 0, 1), (0, 0, .7), 40); cam.data.sensor_fit = 'AUTO'; cam.data.sensor_width = 36; cam.data.clip_start = .01; cam.data.clip_end = 200; cam.rotation_mode = 'QUATERNION'
 
+def small(path):
+    im = bpy.data.images.load(path); im.scale(45, 80); q = np.empty(45 * 80 * 4, np.float32); im.pixels.foreach_get(q); bpy.data.images.remove(im); return q
+def whole(path, before):
+    """Blender can write black or torn pictures without saying so, most likely when graphics memory runs short. They jump away from the frame before."""
+    return not os.path.exists(before) or float(np.abs(small(path) - small(before)).mean()) < .035
 for name in opt['only'].split(','):
     s = SHOTS[name]; n = s['n']; folder = os.path.join(out, name); os.makedirs(folder, exist_ok=True)
     cam.animation_data_clear(); last = None
@@ -122,3 +128,4 @@ for name in opt['only'].split(','):
         if name == 'engine': k = ease(ramp(t, .04, .70)); pose(group('bonnet'), k); bay.data.energy = 230 * k
         if name == 'hero': k = 1 - ease(ramp(t, .80, 1)); lights(mix(.05, 1, k), mix(.02, 1, k))
         sc.frame_set(i + 10); sc.render.filepath = path; t0 = time.time(); bpy.ops.render.render(write_still=True); print('FRAME', name, i, f'{time.time() - t0:.1f}s', flush=True)
+        if step == 1 and i and not whole(path, os.path.join(folder, f'{i - 1:04d}.png')): os.remove(path); print('FRAME', name, i, 'broken, thrown away; starting again', flush=True); os._exit(3)

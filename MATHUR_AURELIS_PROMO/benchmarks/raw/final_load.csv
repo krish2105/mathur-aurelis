@@ -1,21 +1,25 @@
 network,cache,trial,first_paint_ms,largest_paint_ms,car_visible_ms,interactive_ms,cabin_ready_ms,everything_ms,models_ms,textures_ms,longest_task_ms,blocked_ms,transferred_mb
-This computer,cold,1,24,72,304,304,337,415,385,164,0,0,3.97
-This computer,warm,1,36,36,236,236,266,327,259,139,0,0,0.00
-This computer,cold,2,20,68,298,298,325,406,372,160,0,0,3.97
-This computer,warm,2,24,40,260,260,270,342,266,137,0,0,0.00
-This computer,cold,3,24,64,274,274,326,401,374,160,0,0,3.97
-This computer,warm,3,36,36,218,218,266,349,310,148,0,0,0.00
-This computer,cold,4,92,148,437,517,468,556,476,184,50,0,3.97
-This computer,warm,4,36,36,227,227,293,360,284,150,0,0,0.00
-This computer,cold,5,24,64,314,438,347,478,443,165,91,41,3.97
-This computer,warm,5,28,44,269,269,275,357,318,138,0,0,0.00
-This computer,cold,6,36,72,284,284,343,427,389,168,0,0,3.97
-This computer,warm,6,52,52,216,216,265,346,313,147,0,0,0.00
-10 megabits a second,cold,1,152,816,1663,1663,2579,3542,3460,1904,78,28,3.97
-10 megabits a second,warm,1,84,84,266,266,350,433,352,227,0,0,0.00
-10 megabits a second,cold,2,160,816,1626,1626,2543,3492,3404,1922,0,0,3.97
-10 megabits a second,warm,2,68,84,262,262,346,428,350,226,0,0,0.00
-10 megabits a second,cold,3,156,808,1622,1622,2540,3486,3409,1920,0,0,3.97
-10 megabits a second,warm,3,72,88,285,285,368,449,371,229,0,0,0.00
-10 megabits a second,cold,4,152,808,1616,1616,2517,3475,3396,1911,0,0,3.97
-10 megabits a second,warm,4,76,92,272,272,355,437,361,230,0,0,0.00
+This computer,cold,1,24,60,274,274,299,367,342,141,0,0,3.97
+This computer,warm,1,24,40,228,228,267,267,242,127,0,0,0.00
+This computer,cold,2,24,60,268,268,294,362,337,138,0,0,3.97
+This computer,warm,2,28,44,227,227,259,259,234,115,0,0,0.00
+This computer,cold,3,24,60,272,272,296,364,340,139,0,0,3.97
+This computer,warm,3,24,44,224,224,256,256,232,115,0,0,0.00
+This computer,cold,4,32,68,276,276,301,374,343,140,0,0,3.97
+This computer,warm,4,24,40,228,228,253,317,247,127,0,0,0.00
+This computer,cold,5,24,64,283,283,310,378,354,141,0,0,3.97
+This computer,warm,5,24,32,213,213,259,259,237,121,0,0,0.00
+This computer,cold,6,20,64,281,281,308,378,351,141,0,0,3.97
+This computer,warm,6,28,48,230,230,244,300,237,118,0,0,0.00
+10 megabits a second,cold,1,156,812,1620,1620,2536,3479,3404,1917,0,0,3.97
+10 megabits a second,warm,1,72,88,270,270,336,417,330,225,0,0,0.00
+10 megabits a second,cold,2,156,816,1620,1620,2539,3491,3412,1918,0,0,3.97
+10 megabits a second,warm,2,68,84,267,267,349,427,354,219,0,0,0.00
+10 megabits a second,cold,3,148,816,1629,1629,2547,3492,3417,1927,0,0,3.97
+10 megabits a second,warm,3,68,84,267,267,350,427,354,223,0,0,0.00
+10 megabits a second,cold,4,156,808,1619,1619,2520,3474,3400,1913,0,0,3.97
+10 megabits a second,warm,4,68,84,266,266,349,428,354,213,0,0,0.00
+10 megabits a second,cold,5,156,808,1636,1636,2536,3486,3411,1927,0,0,3.97
+10 megabits a second,warm,5,68,84,264,264,331,410,336,216,0,0,0.00
+10 megabits a second,cold,6,156,812,1620,1620,2521,3478,3400,1904,0,0,3.97
+10 megabits a second,warm,6,72,88,286,286,369,446,374,241,0,0,0.00
